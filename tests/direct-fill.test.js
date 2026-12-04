@@ -58,7 +58,7 @@ function attachGoogleBehaviour(document) {
   }
 }
 
-function boot(html, { url = "https://docs.google.com/forms/d/e/test/viewform", store = {}, answer = null, dbComparison = undefined } = {}) {
+function boot(html, { url = "https://docs.google.com/forms/d/e/test/viewform", store = {}, answer = null, dbComparison = undefined, hang = false } = {}) {
   const dom = new JSDOM(`<!doctype html><html><body>${html}</body></html>`, { url });
   const attachShadow = dom.window.Element.prototype.attachShadow;
   dom.window.Element.prototype.attachShadow = function attachOpenShadow() {
@@ -89,6 +89,7 @@ function boot(html, { url = "https://docs.google.com/forms/d/e/test/viewform", s
       lastError: null,
       sendMessage(message, callback) {
         requests.push(message);
+        if (hang && message.type === "ANSWER") return; // permintaan menggantung: callback tidak pernah dipanggil
         callback(message.type === "ANSWER"
           ? { ok: true, result: { answer, confidence: 0.9, explanation: "tes", latencyMs: 1, dbComparison } }
           : { ok: true });
@@ -330,6 +331,17 @@ test("integrasi: mematikan Isi langsung berlaku segera pada tombol Isi ke form d
     [...panel.querySelectorAll("button")].find((b) => /Isi ke form/.test(b.textContent)).click();
     assert.ok(await waitFor(() => /tidak aktif/.test(panel.querySelector(".fillstatus")?.textContent || "")));
     assert.equal(env.document.querySelectorAll('[role="radio"]')[0].getAttribute("aria-checked"), "true", "pilihan pengguna tidak ditimpa");
+  } finally { await env.close(); }
+});
+
+test("integrasi: pemberitahuan 'Masih memproses…' hilang sendiri 2 detik setelah muncul saat Isi langsung aktif", async () => {
+  const env = boot(radios(["H2O", "CO2"]), { store: { directFill: true }, answer: null, hang: true });
+  try {
+    env.start();
+    await ask(env);
+    assert.ok(await waitFor(() => env.document.querySelector(".fh-answer-host"), 9500), "pemberitahuan muncul setelah 8 detik");
+    assert.match(env.document.querySelector(".fh-answer-host").testShadowRoot.textContent, /Masih memproses/);
+    assert.ok(await waitFor(() => !env.document.querySelector(".fh-answer-host"), 3000), "pemberitahuan hilang sekitar 2 detik kemudian");
   } finally { await env.close(); }
 });
 

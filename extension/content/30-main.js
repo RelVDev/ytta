@@ -47,10 +47,19 @@
     control.sentRequest = false;
     control.setState("loading");
     control.removePanel();
-    const pendingNotice = setTimeout(() => {
-      if (control.requestId === requestId && control.loading) {
-        control.showMessage("Masih memproses… tekan × untuk membatalkan.", false, () => handleAsk(control));
-      }
+    let noticeHideTimer = null;
+    const pendingNotice = setTimeout(async () => {
+      if (control.requestId !== requestId || !control.loading) return;
+      control.showMessage("Masih memproses… tekan × untuk membatalkan.", false, () => handleAsk(control));
+      // Isi langsung aktif: pemberitahuan ini cukup sekilas (2 detik); membatalkan tetap bisa lewat tombol bintang.
+      const notice = control.panel;
+      try {
+        const current = await getSettings();
+        if (isHebatQuizPage() || current.directFill !== true) return;
+      } catch { return; }
+      noticeHideTimer = setTimeout(() => {
+        if (control.panel === notice && control.requestId === requestId && control.loading) control.removePanel();
+      }, 2000);
     }, 8000);
     try {
       let question = global.FormHelperParser.parseQuestion(control.block);
@@ -124,6 +133,7 @@
       control.setState("error");
     } finally {
       clearTimeout(pendingNotice);
+      clearTimeout(noticeHideTimer);
       if (control.requestId === requestId) control.requestId = null;
       control.sentRequest = false;
     }
