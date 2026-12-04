@@ -98,12 +98,26 @@
       }
       const googleFillAvailable = !isHebatQuizPage() && settings.directFill === true
         && global.FormHelperFill && global.FormHelperFill.canFill(question.type);
-      control.showAnswer(response.result, question.type, {
+      const panelOptions = {
         pembahasanMode: settings.pembahasanMode === true,
         onFill: googleFillAvailable ? () => runDirectFill(control, response.result.answer) : null
-      });
-      control.setState("done");
-      if (googleFillAvailable) await runDirectFill(control, response.result.answer);
+      };
+      if (!googleFillAvailable) {
+        control.showAnswer(response.result, question.type, panelOptions);
+        control.setState("done");
+      } else {
+        // Isi langsung aktif: jawaban langsung diisi dan panel saran tidak dibuka; cukup label kecil
+        // "90% / DB" (atau NON-DB) di samping jawaban. Panel baru muncul bila pengisian gagal.
+        const fillResult = await attemptFill(control, response.result.answer);
+        if (control.requestId !== requestId) return;
+        if (fillResult.ok === true) {
+          control.showFillHint(fillHintText(response.result), fillResult.anchor);
+        } else {
+          control.showAnswer(response.result, question.type, panelOptions);
+          control.setFillStatus(fillResult);
+        }
+        control.setState("done");
+      }
     } catch (error) {
       if (control.requestId !== requestId) return;
       control.showMessage(friendlyError(error), true);
@@ -117,19 +131,28 @@
 
   // Pengisian langsung hanya Google Forms dan hanya bila pengguna mengaktifkannya (pengaturan `directFill`).
   // Pengaturan dibaca ulang saat eksekusi supaya mematikan toggle langsung berlaku.
-  async function runDirectFill(control, answer) {
+  async function attemptFill(control, answer) {
     try {
       const settings = await getSettings();
-      if (isHebatQuizPage() || settings.directFill !== true) {
-        control.setFillStatus({ ok: false, message: "Isi langsung tidak aktif." });
-        return;
-      }
-      control.setFillStatus({ ok: null, message: "Mengisi ke form…" });
+      if (isHebatQuizPage() || settings.directFill !== true) return { ok: false, message: "Isi langsung tidak aktif." };
       const fillResult = await global.FormHelperFill.fillAnswer(control.block, answer);
-      if (control.block.isConnected) control.setFillStatus(fillResult);
+      return control.block.isConnected ? fillResult : { ok: false, message: "Soal sudah berubah." };
     } catch (error) {
-      control.setFillStatus({ ok: false, message: `Pengisian gagal: ${error && error.message || "kesalahan tak dikenal"}` });
+      return { ok: false, message: `Pengisian gagal: ${error && error.message || "kesalahan tak dikenal"}` };
     }
+  }
+
+  // Dipakai tombol "Isi ke form" di panel (hanya muncul saat pengisian otomatis gagal).
+  async function runDirectFill(control, answer) {
+    control.setFillStatus({ ok: null, message: "Mengisi ke form…" });
+    const fillResult = await attemptFill(control, answer);
+    if (control.block.isConnected) control.setFillStatus(fillResult);
+  }
+
+  // "90% / DB": keyakinan model dan apakah DB menyetujui jawaban (cocok dengan AI); selain itu NON-DB.
+  function fillHintText(result) {
+    const percent = Math.round(Math.max(0, Math.min(1, Number(result && result.confidence) || 0)) * 100);
+    return `${percent}% / ${result && result.dbComparison && result.dbComparison.status === "match" ? "DB" : "NON-DB"}`;
   }
 
   function friendlyError(error) {
@@ -182,7 +205,7 @@
           controls.delete(block);
           continue;
         }
-        if (existing.host.isConnected && (existing.questionFingerprint === fingerprint || existing.loading || existing.panel)) {
+        if (existing.host.isConnected && (existing.questionFingerprint === fingerprint || existing.loading || existing.panel || existing.hintEl)) {
           existing.questionFingerprint = fingerprint;
           count += 1;
           continue;

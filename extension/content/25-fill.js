@@ -291,7 +291,43 @@
     return result(false, "Kisi gagal diisi.");
   }
 
+  // Elemen tempat label kecil (keyakinan/DB) ditaruh setelah pengisian berhasil: baris opsi yang terpilih,
+  // dropdown, atau kolom isian. Mengembalikan null bila tidak ditemukan (pemanggil memakai cadangan).
+  function findAnchor(block, question) {
+    const checkedSelector = '[role="radio"][aria-checked="true"], [role="checkbox"][aria-checked="true"]';
+    switch (question.type) {
+      case "multiple_choice":
+      case "checkbox":
+      case "linear_scale":
+      case "grid_mc":
+      case "grid_checkbox": {
+        const chosen = block.querySelector(checkedSelector);
+        if (!chosen) return null;
+        return question.type.startsWith("grid") ? chosen : (chosen.closest("label") || chosen);
+      }
+      case "dropdown": {
+        // Google membuat ulang isi kontainer dropdown setelah memilih; sisipan tepat di samping listbox ikut terhapus.
+        // Pembungkus luarnya stabil, jadi label ditaruh sebagai saudara pembungkus itu.
+        const listbox = block.querySelector('[role="listbox"]');
+        return listbox ? (listbox.parentElement || listbox) : null;
+      }
+      default:
+        return block.querySelector('textarea, input:not([type="hidden"])');
+    }
+  }
+
   async function fillAnswer(block, answer) {
+    const outcome = await fillAnswerCore(block, answer);
+    if (outcome && outcome.ok === true && block && block.isConnected) {
+      try {
+        const analyzed = global.FormHelperParser.analyzeQuestion(block);
+        outcome.anchor = analyzed ? findAnchor(block, analyzed.question) : null;
+      } catch { outcome.anchor = null; }
+    }
+    return outcome;
+  }
+
+  async function fillAnswerCore(block, answer) {
     if (!isGoogleForms() || !block || (block.matches && block.matches(".que"))) {
       return result(false, "Pengisian langsung hanya tersedia di Google Forms.");
     }

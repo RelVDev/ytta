@@ -58,7 +58,7 @@ function attachGoogleBehaviour(document) {
   }
 }
 
-function boot(html, { url = "https://docs.google.com/forms/d/e/test/viewform", store = {}, answer = null } = {}) {
+function boot(html, { url = "https://docs.google.com/forms/d/e/test/viewform", store = {}, answer = null, dbComparison = undefined } = {}) {
   const dom = new JSDOM(`<!doctype html><html><body>${html}</body></html>`, { url });
   const attachShadow = dom.window.Element.prototype.attachShadow;
   dom.window.Element.prototype.attachShadow = function attachOpenShadow() {
@@ -90,7 +90,7 @@ function boot(html, { url = "https://docs.google.com/forms/d/e/test/viewform", s
       sendMessage(message, callback) {
         requests.push(message);
         callback(message.type === "ANSWER"
-          ? { ok: true, result: { answer, confidence: 0.9, explanation: "tes", latencyMs: 1 } }
+          ? { ok: true, result: { answer, confidence: 0.9, explanation: "tes", latencyMs: 1, dbComparison } }
           : { ok: true });
       }
     }
@@ -255,27 +255,20 @@ test("fill: menolak HEBAT/Moodle dan host selain Google Forms", async () => {
 
 // ---------- integrasi: tombol bintang -> jawaban -> (opsional) isi langsung ----------
 
-async function askAndWait(env) {
+async function ask(env) {
   assert.ok(await waitFor(() => env.document.querySelector(".fh-question-host")), "tombol saran muncul");
-  const host = env.document.querySelector(".fh-question-host");
-  host.testShadowRoot.querySelector("button").click();
+  env.document.querySelector(".fh-question-host").testShadowRoot.querySelector("button").click();
+}
+
+async function askAndWait(env) {
+  await ask(env);
   assert.ok(await waitFor(() => env.document.querySelector(".fh-answer-host")), "panel jawaban muncul");
   return env.document.querySelector(".fh-answer-host").testShadowRoot;
 }
 
-test("integrasi: default (Isi langsung mati) hanya menampilkan saran dan tidak mengubah form", async () => {
-  const env = boot(radios(["H2O", "CO2"]), { answer: { keys: ["B"], texts: ["CO2"], display: "B. CO2", rows: null } });
-  try {
-    env.start();
-    const panel = await askAndWait(env);
-    assert.match(panel.textContent, /B\. CO2/);
-    assert.equal(panel.querySelector(".fillstatus"), null);
-    assert.ok(![...panel.querySelectorAll("button")].some((b) => /Isi ke form/.test(b.textContent)), "tidak ada tombol isi saat fitur mati");
-    assert.ok([...env.document.querySelectorAll('[role="radio"]')].every((r) => r.getAttribute("aria-checked") === "false"));
-  } finally { await env.close(); }
-});
+const hintOf = (env) => env.document.querySelector("[data-form-helper-hint]");
 
-test("integrasi: Isi langsung aktif mengisi radio, menampilkan status, dan tidak menyentuh navigasi", async () => {
+test("integrasi: Isi langsung aktif mengisi radio dengan label abu-abu kecil, tanpa panel saran", async () => {
   const env = boot(radios(["H2O", "CO2"], '<div role="button" id="next">Next</div>'), {
     store: { directFill: true }, answer: { keys: ["B"], texts: ["CO2"], display: "B. CO2", rows: null }
   });
@@ -283,25 +276,55 @@ test("integrasi: Isi langsung aktif mengisi radio, menampilkan status, dan tidak
     let nextClicks = 0;
     env.document.getElementById("next").addEventListener("click", () => { nextClicks += 1; });
     env.start();
-    const panel = await askAndWait(env);
-    assert.ok(await waitFor(() => /Terisi ke form/.test(panel.querySelector(".fillstatus")?.textContent || "")), "status terisi tampil");
+    await ask(env);
+    assert.ok(await waitFor(() => hintOf(env)), "label kecil tampil");
+    assert.equal(hintOf(env).textContent, "90% / NON-DB");
+    assert.equal(hintOf(env).tagName, "SPAN", "hanya teks, bukan panel/div khusus");
+    assert.match(hintOf(env).style.cssText, /color:\s*(#80868b|rgb\(128, 134, 139\))/);
+    // label ditaruh tepat setelah baris opsi yang terpilih, di luar elemen opsi
+    assert.equal(hintOf(env).previousElementSibling, env.document.querySelectorAll("label")[1]);
+    assert.equal(env.document.querySelector(".fh-answer-host"), null, "panel saran tidak dibuka");
     assert.deepEqual([...env.document.querySelectorAll('[role="radio"]')].map((r) => r.getAttribute("aria-checked")), ["false", "true"]);
     assert.equal(nextClicks, 0, "tombol Berikutnya/Kirim tidak pernah ditekan");
-    // tombol manual "Isi ke form" tersedia untuk mengisi ulang
-    const fillButton = [...panel.querySelectorAll("button")].find((b) => /Isi ke form/.test(b.textContent));
-    assert.ok(fillButton);
-    env.document.querySelectorAll('[role="radio"]')[0].click();
-    fillButton.click();
-    assert.ok(await waitFor(() => env.document.querySelectorAll('[role="radio"]')[1].getAttribute("aria-checked") === "true"));
+    // label hilang sendiri setelah 5 detik
+    await new Promise((resolve) => setTimeout(resolve, 5300));
+    assert.equal(hintOf(env), null, "label hilang setelah 5 detik");
+    assert.equal(env.document.querySelector(".fh-answer-host"), null);
   } finally { await env.close(); }
 });
 
-test("integrasi: mematikan Isi langsung berlaku segera, meski panel jawaban sudah terbuka", async () => {
-  const env = boot(radios(["H2O", "CO2"]), { store: { directFill: true }, answer: { keys: ["B"], texts: ["CO2"], display: "B. CO2", rows: null } });
+test("integrasi: label memakai DB bila DB cocok dengan AI dan tidak mengubah teks opsi yang dibaca parser", async () => {
+  const env = boot(radios(["H2O", "CO2"]), {
+    store: { directFill: true }, answer: { keys: ["B"], texts: ["CO2"], display: "B. CO2", rows: null },
+    dbComparison: { status: "match", dbName: "Fisika Dasar" }
+  });
+  try {
+    const before = JSON.stringify(global.FormHelperParser.parseQuestion(env.document.getElementById("q")));
+    env.start();
+    await ask(env);
+    assert.ok(await waitFor(() => hintOf(env)));
+    assert.equal(hintOf(env).textContent, "90% / DB");
+    assert.equal(JSON.stringify(global.FormHelperParser.parseQuestion(env.document.getElementById("q"))), before, "label tidak ikut terbaca sebagai soal/opsi");
+  } finally { await env.close(); }
+});
+
+test("integrasi: bila pengisian gagal, panel saran tampil dengan status dan tombol Isi ke form", async () => {
+  const env = boot(radios(["H2O", "CO2"]), { store: { directFill: true }, answer: { keys: ["Z"], texts: [""], display: "Z", rows: null } });
   try {
     env.start();
     const panel = await askAndWait(env);
-    assert.ok(await waitFor(() => /Terisi ke form/.test(panel.querySelector(".fillstatus")?.textContent || "")));
+    assert.ok(await waitFor(() => /tidak ditemukan/.test(panel.querySelector(".fillstatus")?.textContent || "")), "status gagal tampil");
+    assert.equal(hintOf(env), null);
+    assert.ok([...panel.querySelectorAll("button")].some((b) => /Isi ke form/.test(b.textContent)));
+  } finally { await env.close(); }
+});
+
+test("integrasi: mematikan Isi langsung berlaku segera pada tombol Isi ke form di panel", async () => {
+  const env = boot(radios(["H2O", "CO2"]), { store: { directFill: true }, answer: { keys: ["Z"], texts: [""], display: "Z", rows: null } });
+  try {
+    env.start();
+    const panel = await askAndWait(env);
+    assert.ok(await waitFor(() => /tidak ditemukan/.test(panel.querySelector(".fillstatus")?.textContent || "")));
     env.document.querySelectorAll('[role="radio"]')[0].click();
     env.settings.directFill = false; // pengguna mematikan fitur
     [...panel.querySelectorAll("button")].find((b) => /Isi ke form/.test(b.textContent)).click();

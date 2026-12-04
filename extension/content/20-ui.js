@@ -969,6 +969,30 @@
         if (control.panel) control.panel.remove();
         control.panel = null;
         control.fillStatusEl = null;
+        control.clearFillHint();
+      },
+      clearFillHint() {
+        if (control.hintTimer) clearTimeout(control.hintTimer);
+        control.hintTimer = null;
+        if (control.hintEl) control.hintEl.remove();
+        control.hintEl = null;
+      },
+      // Mode isi langsung: tanpa panel, hanya teks abu-abu kecil di samping jawaban yang terisi
+      // (mis. "90% / DB"), otomatis hilang setelah 5 detik. Disisipkan di luar elemen opsi supaya
+      // tidak ikut terbaca parser sebagai teks pilihan.
+      showFillHint(text, anchor) {
+        control.clearFillHint();
+        const target = anchor && anchor.isConnected ? anchor : control.host;
+        if (!target || !target.isConnected) return false;
+        const hint = document.createElement("span");
+        hint.setAttribute("data-form-helper-hint", "true");
+        hint.setAttribute("aria-hidden", "true");
+        hint.textContent = text;
+        hint.style.cssText = "color:#80868b;font:400 12px/1.2 Roboto,Arial,sans-serif;margin-left:8px;white-space:nowrap;vertical-align:middle;pointer-events:none;user-select:none;";
+        target.insertAdjacentElement("afterend", hint);
+        control.hintEl = hint;
+        control.hintTimer = setTimeout(() => control.clearFillHint(), 5000);
+        return true;
       },
       // Menampilkan hasil pengisian langsung (hanya dipakai di Google Forms saat "Isi langsung" aktif).
       setFillStatus(status) {
