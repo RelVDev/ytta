@@ -1,0 +1,5014 @@
+[
+ {
+  "q": "Di kabupaten mana Bandar Udara Internasional Juanda berada?",
+  "t": "Kabupaten Sidoarjo",
+  "x": [
+   "Sidoarjo",
+   "Sedati, Sidoarjo"
+  ],
+  "alt": [
+   "Bandara Juanda secara administratif terletak di kabupaten apa?",
+   "Wilayah kabupaten manakah yang menaungi Bandara Internasional Juanda?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Di kecamatan mana Bandara Internasional Juanda berlokasi?",
+  "t": "Sedati",
+  "x": [
+   "Kecamatan Sedati"
+  ],
+  "alt": [
+   "Bandara Juanda berada di wilayah kecamatan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Bandara apa yang berada di Sedati, Kabupaten Sidoarjo dan melayani Surabaya?",
+  "t": "Bandar Udara Internasional Juanda",
+  "x": [
+   "Bandara Juanda",
+   "Juanda International Airport"
+  ],
+  "alt": [
+   "Nama bandara internasional yang terletak di Kecamatan Sedati, Sidoarjo adalah ...",
+   "Bandara utama untuk Surabaya yang terletak di Sedati, Sidoarjo bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Apa kode IATA Bandar Udara Internasional Juanda?",
+  "t": "SUB",
+  "alt": [
+   "Kode IATA untuk Bandara Juanda Surabaya adalah ...",
+   "Bandara Juanda memiliki kode IATA apa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Apa kode ICAO Bandar Udara Internasional Juanda?",
+  "t": "WARR",
+  "alt": [
+   "Kode ICAO Bandara Juanda adalah ...",
+   "Bandara Juanda memiliki kode ICAO apa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Bandara manakah yang memiliki kode IATA SUB?",
+  "t": "Bandar Udara Internasional Juanda",
+  "x": [
+   "Bandara Juanda",
+   "Juanda"
+  ],
+  "alt": [
+   "Kode IATA SUB merupakan kode untuk bandara apa?",
+   "Bandara di Surabaya dengan kode IATA SUB bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Bandara manakah yang memiliki kode ICAO WARR?",
+  "t": "Bandar Udara Internasional Juanda",
+  "x": [
+   "Bandara Juanda",
+   "Juanda"
+  ],
+  "alt": [
+   "Kode ICAO WARR adalah milik bandara apa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Bandara Juanda diberi nama dari tokoh siapa?",
+  "t": "Djuanda Kartawidjaja",
+  "x": [
+   "Ir. Djuanda",
+   "Juanda",
+   "Djuanda"
+  ],
+  "alt": [
+   "Nama Bandara Internasional Juanda diambil dari nama siapa?",
+   "Tokoh yang namanya diabadikan sebagai nama bandara di Sedati, Sidoarjo adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Siapa perdana menteri terakhir Indonesia yang mengusulkan pembangunan bandara yang kini bernama Juanda?",
+  "t": "Djuanda Kartawidjaja",
+  "x": [
+   "Ir. Djuanda",
+   "Juanda"
+  ],
+  "alt": [
+   "Perdana Menteri Indonesia terakhir yang mengusulkan pembangunan Bandara Juanda adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Berapa kilometer kira-kira jarak Bandara Internasional Juanda dari Kota Surabaya?",
+  "t": "Sekitar 15 kilometer",
+  "x": [
+   "15 km",
+   "15 kilometer"
+  ],
+  "alt": [
+   "Bandara Juanda berjarak berapa kilometer dari pusat Kota Surabaya?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Bandara Juanda merupakan bandara tersibuk urutan ke berapa di Indonesia?",
+  "t": "Ketiga",
+  "x": [
+   "ke-3",
+   "ketiga tersibuk",
+   "3"
+  ],
+  "alt": [
+   "Urutan keberapakah Bandara Juanda di antara bandara tersibuk di Indonesia?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Bandara Juanda merupakan bandara tersibuk ketiga di Indonesia setelah bandara mana saja?",
+  "t": "Soekarno-Hatta dan Ngurah Rai",
+  "x": [
+   "Bandara Soekarno-Hatta dan Bandara Ngurah Rai"
+  ],
+  "alt": [
+   "Dua bandara yang lebih sibuk daripada Bandara Juanda di Indonesia adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Berapa panjang landasan pacu Bandara Internasional Juanda?",
+  "t": "3.000 meter",
+  "x": [
+   "3000 meter",
+   "3 km",
+   "3.000 m"
+  ],
+  "alt": [
+   "Landasan pacu Bandara Juanda memiliki panjang berapa meter?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Kapan pangkalan udara baru yang kini menjadi Juanda dibuka secara resmi oleh Presiden Sukarno sebagai Lanudal Djuanda?",
+  "t": "12 Agustus 1964",
+  "x": [
+   "12 Agustus 1964"
+  ],
+  "alt": [
+   "Tanggal berapa Lanudal Djuanda diresmikan oleh Presiden Sukarno?",
+   "Pada tanggal berapa Presiden Sukarno meresmikan Pangkalan Udara Angkatan Laut Djuanda?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Siapa presiden yang meresmikan Pangkalan Udara Angkatan Laut (Lanudal) Djuanda?",
+  "t": "Sukarno",
+  "x": [
+   "Soekarno",
+   "Presiden Sukarno"
+  ],
+  "alt": [
+   "Lanudal Djuanda dibuka secara resmi oleh presiden siapa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Apa nama proyek pembangunan pangkalan udara yang kemudian menjadi Bandara Juanda?",
+  "t": "Proyek Waru",
+  "alt": [
+   "Pembangunan pangkalan udara baru di sekitar Surabaya yang menjadi Bandara Juanda disebut proyek apa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Landasan udara peninggalan Belanda di dekat Pelabuhan Tanjung Perak yang digantikan Juanda terletak di mana?",
+  "t": "Morokrembangan",
+  "x": [
+   "Lapangan terbang Morokrembangan"
+  ],
+  "alt": [
+   "Bandara Juanda menggantikan lapangan terbang lama di kawasan mana dekat Tanjung Perak?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Institusi militer manakah yang tercatat sebagai pemilik Bandara Juanda?",
+  "t": "TNI Angkatan Laut",
+  "x": [
+   "Angkatan Laut",
+   "TNI AL"
+  ],
+  "alt": [
+   "Bandara Juanda dimiliki oleh angkatan apa dalam TNI?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Pada tahun berapa Bandara Juanda ditetapkan sebagai bandara internasional dengan peresmian terminal penerbangan internasional?",
+  "t": "1990",
+  "x": [
+   "24 Desember 1990"
+  ],
+  "alt": [
+   "Tahun berapa terminal penerbangan internasional Juanda diresmikan?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Pada tanggal berapa pengelolaan Bandara Juanda dialihkan kepada Perum Angkasa Pura I?",
+  "t": "1 Januari 1985",
+  "alt": [
+   "Kapan Perum Angkasa Pura I mulai mengelola Bandara Juanda?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Terminal manakah di Bandara Juanda yang dipakai untuk keberangkatan internasional?",
+  "t": "Terminal 2",
+  "x": [
+   "T2"
+  ],
+  "alt": [
+   "Keberangkatan internasional Bandara Juanda dilayani di terminal berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Terminal manakah di Bandara Juanda yang dipakai untuk keberangkatan domestik?",
+  "t": "Terminal 1",
+  "x": [
+   "T1"
+  ],
+  "alt": [
+   "Keberangkatan domestik di Bandara Juanda dilayani di terminal berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Pada tahun berapa Terminal 1 Bandara Juanda dibuka?",
+  "t": "2006",
+  "alt": [
+   "Terminal 1 Bandara Juanda mulai dibuka pada tahun berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Berapa luas lahan yang dibebaskan untuk membangun pangkalan udara Juanda?",
+  "t": "Sekitar 2.400 hektare",
+  "x": [
+   "2400 hektar",
+   "2.400 hektar"
+  ],
+  "alt": [
+   "Pembangunan landasan dan pangkalan udara Juanda membutuhkan pembebasan lahan seluas berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Bandar_Udara_Internasional_Juanda"
+ },
+ {
+  "q": "Di kecamatan mana Pelabuhan Tanjung Perak berada secara administratif?",
+  "t": "Pabean Cantian",
+  "x": [
+   "Kecamatan Pabean Cantian",
+   "Pabean Cantikan"
+  ],
+  "alt": [
+   "Pelabuhan Tanjung Perak termasuk wilayah kecamatan apa di Surabaya?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pelabuhan apa yang berada di Kelurahan Tanjung Perak, Kecamatan Pabean Cantian, Surabaya?",
+  "t": "Pelabuhan Tanjung Perak",
+  "alt": [
+   "Pelabuhan besar yang terletak di Kecamatan Pabean Cantian adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pelabuhan Tanjung Perak adalah pelabuhan terbesar dan tersibuk ke berapa di Indonesia?",
+  "t": "Kedua",
+  "x": [
+   "ke-2",
+   "kedua setelah Tanjung Priok"
+  ],
+  "alt": [
+   "Setelah Tanjung Priok, pelabuhan terbesar kedua di Indonesia adalah pelabuhan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pelabuhan Tanjung Perak berada di urutan kedua pelabuhan tersibuk Indonesia setelah pelabuhan mana?",
+  "t": "Pelabuhan Tanjung Priok",
+  "x": [
+   "Tanjung Priok"
+  ],
+  "alt": [
+   "Pelabuhan yang lebih besar dan lebih sibuk daripada Tanjung Perak adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Apa nama awal Pelabuhan Tanjung Perak sebelum dikenal dengan nama sekarang?",
+  "t": "Hujung Galuh",
+  "x": [
+   "Ujung Galuh"
+  ],
+  "alt": [
+   "Nama lama kawasan Tanjung Perak adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Hujung Galuh adalah nama awal dari pelabuhan apa di Surabaya?",
+  "t": "Pelabuhan Tanjung Perak",
+  "x": [
+   "Tanjung Perak"
+  ],
+  "alt": [
+   "Pelabuhan manakah yang awalnya bernama Hujung Galuh?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pada tahun berapa Pelabuhan Tanjung Perak mulai beroperasi?",
+  "t": "1925",
+  "alt": [
+   "Tanjung Perak mulai beroperasi pada tahun berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pelabuhan Ujung di sebelah timur Tanjung Perak melayani kapal feri menuju pelabuhan apa?",
+  "t": "Pelabuhan Kamal",
+  "x": [
+   "Kamal",
+   "Pelabuhan Kamal di Bangkalan"
+  ],
+  "alt": [
+   "Feri dari Pelabuhan Ujung Surabaya berlayar ke pelabuhan mana di Madura?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Terminal peti kemas bertaraf internasional di Tanjung Perak selesai dibangun pada tahun berapa?",
+  "t": "1992",
+  "alt": [
+   "Pembangunan fisik terminal petikemas Surabaya di Tanjung Perak selesai tahun berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Terminal antarpulau di Tanjung Perak yang selesai dibangun pada tahun 1983 diberi nama apa?",
+  "t": "Terminal Mirah",
+  "x": [
+   "Mirah"
+  ],
+  "alt": [
+   "Pada tahun 1983 selesai dibangun terminal antarpulau di Tanjung Perak yang bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pada tahun berapa pembangunan Terminal Mirah di Tanjung Perak diselesaikan?",
+  "t": "1983",
+  "alt": [
+   "Terminal Mirah di Pelabuhan Tanjung Perak selesai dibangun tahun berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Kapal samudera dahulu membongkar barang di Selat Madura lalu tongkang membawanya ke Jembatan Merah melalui sungai apa?",
+  "t": "Kali Mas",
+  "x": [
+   "Kalimas"
+  ],
+  "alt": [
+   "Melalui sungai apa tongkang dan perahu mengangkut barang menuju Jembatan Merah di jantung kota Surabaya?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Terminal penumpang di Tanjung Perak yang juga menjadi objek wisata Surabaya North Quay bernama apa?",
+  "t": "Gapura Surya Nusantara",
+  "x": [
+   "Terminal Penumpang Gapura Surya Nusantara"
+  ],
+  "alt": [
+   "Surabaya North Quay merupakan bagian dari terminal penumpang apa di Tanjung Perak?"
+  ],
+  "c": "transportasi",
+  "s": "Pelabuhan_Tanjung_Perak"
+ },
+ {
+  "q": "Pada tahun berapa Pemerintah Hindia Belanda memindahkan aktivitas Pelabuhan Kalimas ke Pelabuhan Tanjung Perak?",
+  "t": "1910",
+  "alt": [
+   "Kapan aktivitas Pelabuhan Kalimas dipindahkan ke Tanjung Perak oleh Pemerintah Hindia Belanda?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Jembatan_Merah"
+ },
+ {
+  "q": "Kapan Stasiun Surabaya Gubeng diresmikan?",
+  "t": "16 Mei 1878",
+  "x": [
+   "1878"
+  ],
+  "alt": [
+   "Pada tanggal berapa Stasiun Gubeng pertama kali diresmikan?",
+   "Stasiun Gubeng mulai diresmikan pada tahun berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Stasiun kereta api apa yang diresmikan pada 16 Mei 1878 sebagai bagian jalur Surabaya-Pasuruan dan kini menjadi stasiun utama lintas selatan?",
+  "t": "Stasiun Surabaya Gubeng",
+  "x": [
+   "Stasiun Gubeng"
+  ],
+  "alt": [
+   "Stasiun manakah yang diresmikan pada 16 Mei 1878 dalam proyek jalur Surabaya-Pasuruan?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Stasiun Gubeng secara administratif berada di kecamatan apa?",
+  "t": "Tambaksari",
+  "x": [
+   "Kecamatan Tambaksari"
+  ],
+  "alt": [
+   "Walaupun bernama Gubeng, stasiun ini secara administratif berada di kecamatan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Stasiun Surabaya Gubeng terletak di kelurahan apa?",
+  "t": "Pacar Keling",
+  "x": [
+   "Kelurahan Pacar Keling"
+  ],
+  "alt": [
+   "Kelurahan apakah lokasi Stasiun Gubeng?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Nama Stasiun Gubeng diambil dari nama apa?",
+  "t": "Kecamatan Gubeng",
+  "x": [
+   "Gubeng"
+  ],
+  "alt": [
+   "Stasiun Gubeng mengambil namanya dari nama wilayah mana?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Perusahaan kereta api apa yang awalnya memiliki Stasiun Surabaya Gubeng?",
+  "t": "Staatsspoorwegen",
+  "x": [
+   "SS",
+   "Staatsspoorwegen Oosterlijnen"
+  ],
+  "alt": [
+   "Stasiun Gubeng dahulu dibangun oleh perusahaan kereta api apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Apa gaya arsitektur bangunan lama Stasiun Surabaya Gubeng?",
+  "t": "Neoklasik dengan sentuhan chalet",
+  "x": [
+   "neoklasik",
+   "chalet"
+  ],
+  "alt": [
+   "Bangunan lama Stasiun Gubeng bergaya arsitektur apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Bangunan baru Stasiun Surabaya Gubeng di sisi timur rel selesai dibangun pada tanggal berapa?",
+  "t": "7 Juni 1996",
+  "x": [
+   "1996"
+  ],
+  "alt": [
+   "Kapan bangunan baru Stasiun Gubeng selesai dibangun?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Presiden pertama Indonesia pernah bekerja sebagai juru tulis di stasiun mana di Surabaya?",
+  "t": "Stasiun Surabaya Gubeng",
+  "x": [
+   "Stasiun Gubeng"
+  ],
+  "alt": [
+   "Soekarno pernah bekerja sebagai juru tulis administrasi di stasiun apa saat kuliah di Bandung?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Stasiun utama Surabaya mana yang menjadi keberangkatan utama untuk lintas selatan Pulau Jawa?",
+  "t": "Stasiun Surabaya Gubeng",
+  "x": [
+   "Stasiun Gubeng"
+  ],
+  "alt": [
+   "Keberangkatan kereta api antarkota lintas selatan Jawa dari Surabaya terutama dilayani di stasiun apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Gubeng"
+ },
+ {
+  "q": "Di jalan apa Stasiun Surabaya Pasarturi berada?",
+  "t": "Jalan Semarang",
+  "x": [
+   "Jl. Semarang No. 1"
+  ],
+  "alt": [
+   "Alamat Stasiun Pasar Turi berada di jalan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Stasiun Surabaya Pasarturi terletak di kecamatan apa?",
+  "t": "Bubutan",
+  "x": [
+   "Kecamatan Bubutan"
+  ],
+  "alt": [
+   "Stasiun Pasar Turi berada di wilayah kecamatan mana?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Stasiun Surabaya Pasarturi mulai beroperasi pada tanggal berapa?",
+  "t": "1 April 1900",
+  "x": [
+   "1900"
+  ],
+  "alt": [
+   "Kapan Stasiun Pasar Turi mulai dibuka?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Perusahaan kereta api swasta apa yang membangun Stasiun Surabaya Pasarturi?",
+  "t": "Nederlandsch-Indische Spoorweg Maatschappij",
+  "x": [
+   "NIS"
+  ],
+  "alt": [
+   "Stasiun Pasarturi dibangun oleh perusahaan kereta api swasta pertama di Hindia Belanda bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Stasiun Surabaya Pasarturi dikenal untuk keberangkatan antarkota lintas apa?",
+  "t": "Lintas utara Jawa",
+  "x": [
+   "Lintas utara",
+   "jalur utara Jawa"
+  ],
+  "alt": [
+   "Stasiun Pasar Turi menjadi keberangkatan utama kereta antarkota di lintas mana?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Mengapa Stasiun Surabaya Pasarturi diberi nama Pasar Turi?",
+  "t": "Karena ada pasar bernama Pasar Turi",
+  "x": [
+   "Karena terdapat pasar dengan nama yang sama"
+  ],
+  "alt": [
+   "Asal nama Stasiun Pasarturi berkaitan dengan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Monumen lokomotif uap apa yang berada di halaman depan Stasiun Surabaya Pasarturi?",
+  "t": "B1239",
+  "x": [
+   "lokomotif B1239"
+  ],
+  "alt": [
+   "Lokomotif uap yang dijadikan monumen di depan Stasiun Pasar Turi bernomor ..."
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Pasar_Turi"
+ },
+ {
+  "q": "Apa nama lain Stasiun Surabaya Kota yang lebih populer?",
+  "t": "Stasiun Semut",
+  "x": [
+   "Semut"
+  ],
+  "alt": [
+   "Stasiun Surabaya Kota lebih dikenal dengan sebutan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Stasiun Semut adalah nama populer dari stasiun apa?",
+  "t": "Stasiun Surabaya Kota",
+  "alt": [
+   "Stasiun Surabaya Kota juga disebut ..."
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Stasiun Surabaya Kota berada di kelurahan dan kecamatan mana?",
+  "t": "Bongkaran, Pabean Cantian",
+  "x": [
+   "Kelurahan Bongkaran, Kecamatan Pabean Cantian"
+  ],
+  "alt": [
+   "Stasiun Semut terletak di wilayah administratif apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Stasiun kereta api tertua di Jawa Timur adalah ...",
+  "t": "Stasiun Surabaya Kota",
+  "x": [
+   "Stasiun Semut"
+  ],
+  "alt": [
+   "Stasiun manakah yang disebut sebagai stasiun kereta api tertua di Jawa Timur?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Gedung pertama Stasiun Surabaya Kota diresmikan pada tanggal berapa?",
+  "t": "16 Mei 1878",
+  "x": [
+   "1878"
+  ],
+  "alt": [
+   "Kapan bangunan pertama Stasiun Semut diresmikan?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Pada tahun berapa bangunan stasiun lama Surabaya Kota dirobohkan dan diganti bangunan yang ada sekarang?",
+  "t": "1899",
+  "alt": [
+   "Bangunan kedua Stasiun Surabaya Kota dibangun pada tahun berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Satu-satunya kereta antarkota yang masih berangkat dari Stasiun Surabaya Kota adalah ...",
+  "t": "KA Sri Tanjung",
+  "x": [
+   "Sri Tanjung"
+  ],
+  "alt": [
+   "Kereta api antarkota apa yang melayani Stasiun Surabaya Kota?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Stasiun Surabaya Kota merupakan stasiun pertama milik perusahaan apa?",
+  "t": "Staatsspoorwegen",
+  "x": [
+   "SS"
+  ],
+  "alt": [
+   "Perusahaan kereta api milik Pemerintah Hindia Belanda yang pertama kali memiliki Stasiun Surabaya Kota bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Surabaya_Kota"
+ },
+ {
+  "q": "Stasiun Wonokromo terletak di kelurahan apa?",
+  "t": "Jagir",
+  "x": [
+   "Kelurahan Jagir"
+  ],
+  "alt": [
+   "Stasiun Wonokromo berada di kelurahan mana?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Wonokromo"
+ },
+ {
+  "q": "Stasiun Wonokromo berada di dekat terminal apa?",
+  "t": "Terminal Intermoda Joyoboyo",
+  "x": [
+   "Terminal Joyoboyo",
+   "TIJ"
+  ],
+  "alt": [
+   "Terminal manakah yang lokasinya dekat Stasiun Wonokromo?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Wonokromo"
+ },
+ {
+  "q": "Stasiun yang menjadi pintu gerbang kereta api dari arah Yogyakarta dan Malang ke Surabaya di bagian selatan kota adalah ...",
+  "t": "Stasiun Wonokromo",
+  "alt": [
+   "Pintu gerbang kereta api dari barat daya (Yogyakarta) dan selatan (Malang/Ketapang) ke Surabaya adalah stasiun apa?"
+  ],
+  "c": "transportasi",
+  "s": "Stasiun_Wonokromo"
+ },
+ {
+  "q": "Terminal Joyoboyo terletak di kelurahan dan kecamatan mana?",
+  "t": "Sawunggaling, Wonokromo",
+  "x": [
+   "Kelurahan Sawunggaling, Kecamatan Wonokromo"
+  ],
+  "alt": [
+   "Terminal Intermoda Joyoboyo berada di wilayah administratif apa?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Apa nama lain Terminal Joyoboyo?",
+  "t": "Terminal Intermoda Joyoboyo",
+  "x": [
+   "TIJ"
+  ],
+  "alt": [
+   "Terminal Joyoboyo juga disebut dengan nama ..."
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Nama Terminal Joyoboyo diambil dari nama penguasa Kerajaan Kadiri siapa?",
+  "t": "Prabu Jayabaya",
+  "x": [
+   "Jayabaya",
+   "Joyoboyo"
+  ],
+  "alt": [
+   "Joyoboyo pada nama terminal berasal dari tokoh raja Kadiri bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Terminal Joyoboyo diresmikan dan dibuka untuk umum pada tahun berapa?",
+  "t": "1970",
+  "alt": [
+   "Kapan Terminal Joyoboyo mulai dibuka untuk umum?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Terminal Joyoboyo berdekatan dengan bangunan penting apa saja?",
+  "t": "Stasiun Wonokromo, Kebun Binatang Surabaya, dan Darmo Trade Center",
+  "x": [
+   "Stasiun Wonokromo, KBS, dan DTC"
+  ],
+  "alt": [
+   "Bangunan penting apa yang berada dekat Terminal Joyoboyo?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Pada tahun berapa Terminal Purabaya di Bungurasih dibuka untuk umum sehingga bus antarkota dilarang masuk Joyoboyo?",
+  "t": "1991",
+  "alt": [
+   "Kapan Terminal Purabaya diresmikan dan dibuka untuk umum?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Terminal Purabaya dibangun di desa apa?",
+  "t": "Bungurasih",
+  "x": [
+   "Desa Bungurasih"
+  ],
+  "alt": [
+   "Terminal Purabaya terletak di desa mana?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Joyoboyo"
+ },
+ {
+  "q": "Terminal Bratang terletak di kecamatan apa?",
+  "t": "Gubeng",
+  "x": [
+   "Kecamatan Gubeng"
+  ],
+  "alt": [
+   "Terminal Bratang berada di wilayah kecamatan mana?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Bratang"
+ },
+ {
+  "q": "Terminal Bratang berada di kelurahan apa?",
+  "t": "Barata Jaya",
+  "x": [
+   "Baratajaya"
+  ],
+  "alt": [
+   "Kelurahan apakah lokasi Terminal Bratang?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Bratang"
+ },
+ {
+  "q": "Terminal Bratang berada di jalan apa?",
+  "t": "Jalan Raya Manyar",
+  "x": [
+   "Jl. Raya Manyar"
+  ],
+  "alt": [
+   "Alamat Terminal Bratang adalah di jalan ..."
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Bratang"
+ },
+ {
+  "q": "Terminal Bratang satu kompleks dengan pusat kendali lalu lintas apa?",
+  "t": "Surabaya Intelligent Transport System",
+  "x": [
+   "SITS"
+  ],
+  "alt": [
+   "Pusat kendali lalu lintas apa yang berada satu kompleks dengan Terminal Bratang?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Bratang"
+ },
+ {
+  "q": "Trayek bus kota satu-satunya di Terminal Bratang menuju terminal besar mana?",
+  "t": "Terminal Purabaya (Bungurasih)",
+  "x": [
+   "Terminal Purabaya",
+   "Bungurasih"
+  ],
+  "alt": [
+   "Bus kota dari Terminal Bratang menuju terminal besar mana?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Bratang"
+ },
+ {
+  "q": "Apa nama lain Terminal Jembatan Merah?",
+  "t": "Terminal Jayengrono",
+  "x": [
+   "Pangkalan JMP",
+   "Jayengrono"
+  ],
+  "alt": [
+   "Terminal Jembatan Merah juga dikenal dengan nama apa?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Jembatan_Merah"
+ },
+ {
+  "q": "Terminal Jembatan Merah terletak di jalan apa?",
+  "t": "Jalan Rajawali",
+  "x": [
+   "Jl. Rajawali"
+  ],
+  "alt": [
+   "Alamat Terminal Jembatan Merah berada di jalan apa?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Jembatan_Merah"
+ },
+ {
+  "q": "Terminal Jembatan Merah dibangun pada periode PELITA I, yaitu antara tahun berapa?",
+  "t": "1969-1974",
+  "x": [
+   "1969 sampai 1974"
+  ],
+  "alt": [
+   "Kapan Terminal Jembatan Merah dibangun?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Jembatan_Merah"
+ },
+ {
+  "q": "Terminal Jembatan Merah ditutup pada tahun berapa karena penataan kawasan Kota Lama Surabaya?",
+  "t": "2024",
+  "alt": [
+   "Pada tahun berapa Terminal Jembatan Merah ditutup?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Jembatan_Merah"
+ },
+ {
+  "q": "Terminal yang diresmikan pada tahun 2016 untuk menggantikan fungsi Halte Jembatan Merah sebagai terminal angkutan kota adalah ...",
+  "t": "Terminal Kasuari",
+  "x": [
+   "Kasuari"
+  ],
+  "alt": [
+   "Terminal apa yang menggantikan Halte Jembatan Merah untuk angkutan kota pada tahun 2016?"
+  ],
+  "c": "transportasi",
+  "s": "Terminal_Jembatan_Merah"
+ },
+ {
+  "q": "Kapan Suroboyo Bus pertama kali diluncurkan?",
+  "t": "7 April 2018",
+  "x": [
+   "2018"
+  ],
+  "alt": [
+   "Suroboyo Bus pertama kali beroperasi pada tanggal berapa?",
+   "Pada tanggal berapa Suroboyo Bus diluncurkan?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Apa relasi rute pertama Suroboyo Bus (Rute 1)?",
+  "t": "Terminal Purabaya - Pelabuhan Tanjung Perak",
+  "x": [
+   "Purabaya-Tanjung Perak",
+   "Terminal Purabaya-Tanjung Perak"
+  ],
+  "alt": [
+   "Rute 1 Suroboyo Bus menghubungkan terminal mana dengan pelabuhan mana?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Berapa tarif umum Suroboyo Bus?",
+  "t": "Rp5.000",
+  "x": [
+   "Rp 5.000",
+   "5.000 rupiah"
+  ],
+  "alt": [
+   "Tarif untuk masyarakat umum naik Suroboyo Bus adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Berapa tarif khusus pelajar dan mahasiswa Suroboyo Bus?",
+  "t": "Rp2.500",
+  "x": [
+   "Rp 2.500",
+   "2.500 rupiah"
+  ],
+  "alt": [
+   "Tarif Suroboyo Bus untuk pelajar dan mahasiswa adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Suroboyo Bus unik karena penumpang dapat membayar tiket dengan apa?",
+  "t": "Sampah botol plastik",
+  "x": [
+   "Menukar sampah botol plastik",
+   "botol plastik bekas"
+  ],
+  "alt": [
+   "Keunikan sistem pembayaran Suroboyo Bus adalah ..."
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Penumpang Suroboyo Bus dapat membayar tiket dengan menukarkan sampah botol plastik. Berapa botol kecil (di bawah 600 ml) untuk satu tiket?",
+  "t": "10 botol",
+  "x": [
+   "10 botol kecil",
+   "sepuluh botol"
+  ],
+  "alt": [
+   "Satu tiket Suroboyo Bus ditukar dengan berapa botol kecil di bawah 600 ml?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Satu tiket Suroboyo Bus dapat ditukar dengan berapa botol besar 1.500 ml?",
+  "t": "3 botol",
+  "x": [
+   "3 botol besar",
+   "tiga botol"
+  ],
+  "alt": [
+   "Berapa botol besar 1.500 ml yang dibutuhkan untuk satu tiket Suroboyo Bus?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Satu tiket Suroboyo Bus dapat ditukar dengan berapa botol sedang 600 ml?",
+  "t": "5 botol",
+  "x": [
+   "5 botol sedang",
+   "lima botol"
+  ],
+  "alt": [
+   "Berapa botol sedang 600 ml yang dibutuhkan untuk satu tiket Suroboyo Bus?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Aplikasi apa yang digunakan untuk menukar poin setoran sampah dengan tiket Suroboyo Bus?",
+  "t": "Gobis",
+  "x": [
+   "aplikasi Gobis"
+  ],
+  "alt": [
+   "Poin member untuk naik Suroboyo Bus diperoleh melalui aplikasi apa?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Sistem tiket Suroboyo Bus mengadaptasi sistem moda transportasi di kota mana di Cina?",
+  "t": "Beijing",
+  "x": [
+   "Beijing Subway",
+   "Subway Beijing"
+  ],
+  "alt": [
+   "Skema pembelian tiket dengan sampah pada Suroboyo Bus meniru sistem di kota mana?"
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Rute Suroboyo Bus R5 menghubungkan Terminal Benowo dengan ...",
+  "t": "Tunjungan",
+  "alt": [
+   "Rute R5 Suroboyo Bus melayani relasi Terminal Benowo dan ..."
+  ],
+  "c": "transportasi",
+  "s": "Suroboyo_Bus"
+ },
+ {
+  "q": "Berapa kilometer jarak tempuh pulang-pergi Rute 1 Suroboyo Bus?",
+  "t": "39 kilometer",
+  "x": [
+   "39 km"
+  ],
+  "alt": [
+   "Rute 1 Suroboyo Bus memiliki jarak tempuh pulang pergi berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Rute_1_Suroboyo_Bus"
+ },
+ {
+  "q": "Apa nama layanan angkutan pengumpan (feeder) yang terintegrasi dengan Suroboyo Bus?",
+  "t": "Wirawiri Suroboyo",
+  "x": [
+   "Wirawiri"
+  ],
+  "alt": [
+   "Feeder Suroboyo Bus bernama ..."
+  ],
+  "c": "transportasi",
+  "s": "Wirawiri_Suroboyo"
+ },
+ {
+  "q": "Kapan layanan feeder Wirawiri Suroboyo dirilis?",
+  "t": "2 Maret 2023",
+  "x": [
+   "2023"
+  ],
+  "alt": [
+   "Wirawiri Suroboyo mulai beroperasi pada tanggal berapa?"
+  ],
+  "c": "transportasi",
+  "s": "Wirawiri_Suroboyo"
+ },
+ {
+  "q": "Layanan Wirawiri Suroboyo dirilis oleh wali kota di gedung apa?",
+  "t": "Gedung Siola",
+  "x": [
+   "Siola"
+  ],
+  "alt": [
+   "Peluncuran Wirawiri Suroboyo dilakukan di gedung mana?"
+  ],
+  "c": "transportasi",
+  "s": "Wirawiri_Suroboyo"
+ },
+ {
+  "q": "Berapa unit minivan yang dioperasikan pada awal layanan Wirawiri Suroboyo?",
+  "t": "52 unit",
+  "x": [
+   "52"
+  ],
+  "alt": [
+   "Pada tahap awal, Wirawiri Suroboyo mengoperasikan berapa unit kendaraan?"
+  ],
+  "c": "transportasi",
+  "s": "Wirawiri_Suroboyo"
+ },
+ {
+  "q": "Koridor feeder FD1 Wirawiri Suroboyo menghubungkan Terminal Benowo dengan ...",
+  "t": "Tunjungan",
+  "alt": [
+   "Rute FD1 Wirawiri Suroboyo melayani relasi Terminal Benowo dan ..."
+  ],
+  "c": "transportasi",
+  "s": "Wirawiri_Suroboyo"
+ },
+ {
+  "q": "Koridor feeder FD7 Wirawiri Suroboyo menghubungkan Terminal Bratang dengan ...",
+  "t": "Stasiun Surabaya Pasarturi",
+  "x": [
+   "Stasiun Pasar Turi"
+  ],
+  "alt": [
+   "Rute FD7 Wirawiri Suroboyo melayani relasi Terminal Bratang dan ..."
+  ],
+  "c": "transportasi",
+  "s": "Wirawiri_Suroboyo"
+ },
+ {
+  "q": "Tunjungan Plaza dimiliki dan dikembangkan oleh perusahaan apa?",
+  "t": "Pakuwon Jati",
+  "x": [
+   "PT Pakuwon Jati Tbk",
+   "Pakuwon Group"
+  ],
+  "alt": [
+   "Perusahaan properti asal Surabaya yang mengembangkan Tunjungan Plaza adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Di jalan apa Tunjungan Plaza 1-3 beralamat?",
+  "t": "Jalan Jenderal Basuki Rachmat",
+  "x": [
+   "Jl. Basuki Rachmat",
+   "Jalan Basuki Rahmat"
+  ],
+  "alt": [
+   "Alamat Tunjungan Plaza (TP 1-3) berada di jalan apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Tunjungan Plaza terletak di kelurahan dan kecamatan mana?",
+  "t": "Kedungdoro, Tegalsari",
+  "x": [
+   "Kelurahan Kedungdoro, Kecamatan Tegalsari"
+  ],
+  "alt": [
+   "Wilayah administratif lokasi Tunjungan Plaza adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Kapan Tunjungan Plaza I diresmikan oleh Gubernur Jawa Timur Wahono?",
+  "t": "15 Desember 1986",
+  "x": [
+   "1986"
+  ],
+  "alt": [
+   "Tunjungan Plaza diresmikan pada tanggal berapa oleh Gubernur Wahono?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Pusat perbelanjaan apa yang diresmikan Gubernur Jawa Timur Wahono pada tanggal 15 Desember 1986?",
+  "t": "Tunjungan Plaza",
+  "x": [
+   "TP"
+  ],
+  "alt": [
+   "Mal manakah yang diresmikan pada tanggal 15 Desember 1986 oleh Gubernur Jawa Timur Wahono?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Siapa pendiri Pakuwon Jati yang merintis Tunjungan Plaza?",
+  "t": "Alexander Tedja",
+  "alt": [
+   "Pakuwon Jati, pengembang Tunjungan Plaza, didirikan oleh siapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Tunjungan Plaza merupakan mal terbesar ke berapa di Indonesia setelah Pakuwon Mall Surabaya?",
+  "t": "Kedua",
+  "x": [
+   "ke-2",
+   "terbesar kedua"
+  ],
+  "alt": [
+   "Mal terbesar kedua di Indonesia setelah Pakuwon Mall Surabaya adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Bagian Tunjungan Plaza manakah yang setinggi 201 meter dan menjadi bangunan tertinggi di Surabaya?",
+  "t": "Tunjungan Plaza V",
+  "x": [
+   "TP V",
+   "TP 5"
+  ],
+  "alt": [
+   "Gedung tertinggi di Surabaya setinggi 201 meter berada pada bagian Tunjungan Plaza mana?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Berapa tinggi Tunjungan Plaza V yang menjadi bangunan tertinggi di Surabaya?",
+  "t": "201 meter",
+  "x": [
+   "201 m"
+  ],
+  "alt": [
+   "Tinggi bangunan tertinggi di Surabaya pada kompleks Tunjungan Plaza V adalah berapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Hotel apa yang berada di Tunjungan Plaza III dan diresmikan 5 Januari 1996?",
+  "t": "Sheraton Surabaya Hotel & Towers",
+  "x": [
+   "Sheraton Surabaya",
+   "Hotel Sheraton"
+  ],
+  "alt": [
+   "Hotel bintang 5 yang diresmikan pada 5 Januari 1996 di kompleks Tunjungan Plaza bernama ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Toko serba ada Jepang apa yang menempati seluruh lantai ritel Tunjungan Plaza IV?",
+  "t": "Sogo",
+  "alt": [
+   "Penyewa terbesar di Tunjungan Plaza IV yang berasal dari Jepang adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Tunjungan Plaza VI diresmikan pada tanggal berapa?",
+  "t": "23 September 2017",
+  "x": [
+   "2017"
+  ],
+  "alt": [
+   "Kapan Tunjungan Plaza VI diresmikan?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Ciri unik Tunjungan Plaza I adalah bentuk lantai yang ...",
+  "t": "Melandai mengitari atrium",
+  "x": [
+   "lantai melandai"
+  ],
+  "alt": [
+   "Keunikan bentuk lantai Tunjungan Plaza I adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Tunjungan Plaza terletak di kawasan serbaguna bernama ...",
+  "t": "Tunjungan City",
+  "alt": [
+   "Kawasan serbaguna tempat berdirinya Tunjungan Plaza disebut ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Tunjungan_Plaza"
+ },
+ {
+  "q": "Di kawasan mana Pakuwon Mall Surabaya berada?",
+  "t": "Pakuwon Indah",
+  "alt": [
+   "Pakuwon Mall berdiri di kawasan serbaguna bernama ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Pakuwon Mall Surabaya terletak di kelurahan dan kecamatan mana?",
+  "t": "Babatan, Wiyung",
+  "x": [
+   "Kelurahan Babatan, Kecamatan Wiyung"
+  ],
+  "alt": [
+   "Wilayah administratif lokasi Pakuwon Mall adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Mal apa yang disebut sebagai mal terbesar di Indonesia dengan luas 20 hektare di Pakuwon Indah?",
+  "t": "Pakuwon Mall Surabaya",
+  "x": [
+   "Pakuwon Mall"
+  ],
+  "alt": [
+   "Mal terbesar di Indonesia yang berada di kawasan Pakuwon Indah, luas 20 hektare, adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Pakuwon Mall dibuka secara resmi pada tanggal 13 November 2003 dengan nama awal apa?",
+  "t": "Supermal Pakuwon Indah",
+  "x": [
+   "SPI",
+   "Supermal Pakuwon Indah dan Pakuwon Trade Center"
+  ],
+  "alt": [
+   "Nama awal Pakuwon Mall yang dibuka resmi pada 13 November 2003 adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Pakuwon Mall dibuka pada tahun berapa?",
+  "t": "2003",
+  "alt": [
+   "Pakuwon Mall (Supermal Pakuwon Indah) didirikan pada tahun berapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Pada tanggal berapa nama Pakuwon Mall mulai dipakai menggantikan nama lama SPI dan PTC?",
+  "t": "22 Februari 2017",
+  "x": [
+   "2017"
+  ],
+  "alt": [
+   "Kapan Pakuwon Mall resmi memakai nama Pakuwon Mall?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Alamat Pakuwon Mall Surabaya berada di jalan apa?",
+  "t": "Jalan Puncak Indah Lontar",
+  "x": [
+   "Jl. Puncak Indah Lontar No. 2"
+  ],
+  "alt": [
+   "Pakuwon Mall beralamat di jalan apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pakuwon_Mall_Surabaya"
+ },
+ {
+  "q": "Ciputra World Surabaya beralamat di jalan apa?",
+  "t": "Jalan Mayjen Sungkono",
+  "x": [
+   "Jl. Mayjen Sungkono No. 89"
+  ],
+  "alt": [
+   "Alamat Ciputra World Surabaya berada di jalan apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Ciputra_World_Surabaya"
+ },
+ {
+  "q": "Ciputra World Surabaya berada di kecamatan apa?",
+  "t": "Dukuh Pakis",
+  "x": [
+   "Kecamatan Dukuh Pakis"
+  ],
+  "alt": [
+   "Kecamatan manakah yang menjadi lokasi Ciputra World Surabaya?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Ciputra_World_Surabaya"
+ },
+ {
+  "q": "Kapan tahap pertama Ciputra World Surabaya diresmikan?",
+  "t": "22 Juli 2011",
+  "x": [
+   "2011"
+  ],
+  "alt": [
+   "Ciputra World Surabaya dibuka pada tanggal berapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Ciputra_World_Surabaya"
+ },
+ {
+  "q": "Firma arsitek asal Singapura yang merancang Ciputra World Surabaya adalah ...",
+  "t": "DP Architects",
+  "alt": [
+   "Siapa arsitek kompleks Ciputra World Surabaya?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Ciputra_World_Surabaya"
+ },
+ {
+  "q": "Mal mana di Surabaya yang memiliki gerai IKEA dan Metro Department Store yang pertama?",
+  "t": "Ciputra World Surabaya",
+  "x": [
+   "Ciputra World"
+  ],
+  "alt": [
+   "Di mal manakah di Surabaya terdapat IKEA dan Metro yang pertama?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Ciputra_World_Surabaya"
+ },
+ {
+  "q": "Hotel Ciputra World Surabaya dibuka pada tanggal 27 November 2014 di bawah lisensi dari jaringan hotel apa?",
+  "t": "Swiss-Belhotel International",
+  "x": [
+   "Swiss-Belhotel"
+  ],
+  "alt": [
+   "Lisensi hotel Ciputra World Surabaya yang dibuka pada 27 November 2014 berasal dari ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Ciputra_World_Surabaya"
+ },
+ {
+  "q": "Apa nama sebelumnya dari Plaza Surabaya?",
+  "t": "Surabaya Delta Plaza",
+  "x": [
+   "Delta Plaza",
+   "Delta"
+  ],
+  "alt": [
+   "Plaza Surabaya dahulu bernama ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Pusat perbelanjaan apa yang awalnya bernama Surabaya Delta Plaza?",
+  "t": "Plaza Surabaya",
+  "alt": [
+   "Surabaya Delta Plaza kini dikenal sebagai ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Plaza Surabaya (Delta Plaza) beralamat di jalan apa?",
+  "t": "Jalan Pemuda",
+  "x": [
+   "Jl. Pemuda 33-37"
+  ],
+  "alt": [
+   "Alamat Plaza Surabaya berada di jalan apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Plaza Surabaya terletak di kecamatan apa?",
+  "t": "Genteng",
+  "x": [
+   "Kecamatan Genteng"
+  ],
+  "alt": [
+   "Delta Plaza berada di kecamatan mana?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Surabaya Delta Plaza dibuka pada tanggal berapa?",
+  "t": "2 Juni 1988",
+  "x": [
+   "1988"
+  ],
+  "alt": [
+   "Kapan Surabaya Delta Plaza dibuka sebagai pusat perbelanjaan?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Siapa yang meresmikan Surabaya Delta Plaza pada tahun 1988?",
+  "t": "Soeharto",
+  "x": [
+   "Presiden Soeharto"
+  ],
+  "alt": [
+   "Delta Plaza diresmikan oleh siapa pada tahun 1988?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Plaza Surabaya dibangun di atas lahan bekas rumah sakit apa?",
+  "t": "Rumah Sakit CBZ",
+  "x": [
+   "CBZ (Centrale Burgerlijke Ziekenhuis)",
+   "Rumah Sakit Simpang",
+   "CBZ"
+  ],
+  "alt": [
+   "Lahan Plaza Surabaya dahulu merupakan rumah sakit tertua di Surabaya bernama ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Rumah sakit tertua di Surabaya, CBZ atau Rumah Sakit Simpang, kemudian dilebur ke rumah sakit apa pada tahun 1970-an?",
+  "t": "RSUD dr. Soetomo",
+  "x": [
+   "Rumah Sakit Umum Daerah dr. Soetomo"
+  ],
+  "alt": [
+   "CBZ (Rumah Sakit Simpang) dilebur ke dalam rumah sakit apa pada tahun 1970-an?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Plaza Surabaya bersebelahan dengan monumen apa?",
+  "t": "Monumen Kapal Selam",
+  "alt": [
+   "Monumen apakah yang berada di samping Plaza Surabaya?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Plaza Surabaya dibeli oleh grup mana tiga tahun setelah dibuka?",
+  "t": "Salim Group",
+  "x": [
+   "PT Bayu Beringin Lestari"
+  ],
+  "alt": [
+   "Pembeli Delta Plaza yang mengubah namanya menjadi Plaza Surabaya adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Musik apa yang umumnya diputar di Plaza Surabaya selama jam operasional?",
+  "t": "Gamelan Jawa dan suara burung",
+  "x": [
+   "musik gamelan Jawa"
+  ],
+  "alt": [
+   "Ciri unik suasana musik di Plaza Surabaya adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Plaza Surabaya adalah pusat perbelanjaan modern ke berapa yang berdiri di Surabaya?",
+  "t": "Ketiga",
+  "x": [
+   "ketiga setelah Tunjungan Plaza dan Hi-Tech Mall"
+  ],
+  "alt": [
+   "Setelah Tunjungan Plaza dan Hi-Tech Mall, Delta Plaza menjadi mal modern urutan ke berapa di Surabaya?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Plaza_Surabaya"
+ },
+ {
+  "q": "Pasar Atom beralamat di jalan apa?",
+  "t": "Jalan Bunguran",
+  "x": [
+   "Jl. Bunguran No. 45",
+   "Jalan Bunguran 45"
+  ],
+  "alt": [
+   "Alamat Pasar Atom di Surabaya Utara adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Atom berada di kecamatan apa?",
+  "t": "Pabean Cantian",
+  "x": [
+   "Kecamatan Pabean Cantian"
+  ],
+  "alt": [
+   "Kecamatan manakah yang menaungi Pasar Atom?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Atom diresmikan pada tanggal berapa?",
+  "t": "25 Juni 1979",
+  "x": [
+   "1979"
+  ],
+  "alt": [
+   "Kapan Pasar Atom diresmikan?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Atom Mall dibuka pada tahun berapa?",
+  "t": "2007",
+  "alt": [
+   "Pasar Atom Mall mulai beroperasi tahun berapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Atom dikenal sebagai pusat perbelanjaan pertama di Surabaya yang dilengkapi fasilitas apa?",
+  "t": "Eskalator",
+  "alt": [
+   "Fasilitas apa yang pertama kali ada di Surabaya melalui Pasar Atom?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Siapa arsitek tangga melayang Pasar Atom yang merupakan mantan rektor ITS?",
+  "t": "Harjono Sigit",
+  "alt": [
+   "Arsitek Pasar Atom yang pernah menjadi Rektor ITS bernama ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Istilah \"Atum\" (ejaan lama Atoom) pada Pasar Atom diyakini berasal dari penyebutan masyarakat terhadap benda apa?",
+  "t": "Plastik",
+  "alt": [
+   "Asal nama Atum pada Pasar Atom dikaitkan dengan komoditas apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Atom dikenal sebagai salah satu pusat perdagangan apa?",
+  "t": "Emas",
+  "x": [
+   "perdagangan emas"
+  ],
+  "alt": [
+   "Komoditas yang menjadi konsentrasi utama perdagangan di Pasar Atom adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Atom memiliki kolam renang pertama di Surabaya yang terletak di mana?",
+  "t": "Di atap bangunan (rooftop)",
+  "x": [
+   "rooftop",
+   "atap"
+  ],
+  "alt": [
+   "Kolam renang rooftop pertama di Surabaya berada di pusat perbelanjaan apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Atom"
+ },
+ {
+  "q": "Pasar Turi terletak di dekat monumen apa di Surabaya?",
+  "t": "Tugu Pahlawan",
+  "alt": [
+   "Pasar Turi berada dekat landmark apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Turi"
+ },
+ {
+  "q": "Pada tanggal berapa Pasar Turi mengalami kebakaran hebat yang baru padam tiga hari kemudian?",
+  "t": "27 Juli 2007",
+  "x": [
+   "2007"
+  ],
+  "alt": [
+   "Kebakaran hebat Pasar Turi terjadi pada tanggal berapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Turi"
+ },
+ {
+  "q": "Peristiwa apa yang terjadi di Pasar Turi pada 27 Juli 2007?",
+  "t": "Kebakaran hebat",
+  "x": [
+   "kebakaran"
+  ],
+  "alt": [
+   "Apa yang menimpa Pasar Turi pada tanggal 27 Juli 2007?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Turi"
+ },
+ {
+  "q": "Pasar Turi Baru resmi dibuka pada tanggal berapa?",
+  "t": "22 Maret 2022",
+  "x": [
+   "2022"
+  ],
+  "alt": [
+   "Kapan Pasar Turi Baru resmi dibuka?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Turi"
+ },
+ {
+  "q": "Pasar Turi disebut sebagai pusat perbelanjaan dan grosir terbesar di wilayah mana?",
+  "t": "Indonesia Timur",
+  "x": [
+   "kawasan Indonesia Timur"
+  ],
+  "alt": [
+   "Pasar Turi merupakan grosir terbesar di bagian mana Indonesia?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Pasar_Turi"
+ },
+ {
+  "q": "Kaza Mall kepanjangan dari apa?",
+  "t": "Kapas Krampung Plaza",
+  "x": [
+   "Kapas Krampung Plaza Surabaya"
+  ],
+  "alt": [
+   "Kaza Mall merupakan singkatan dari ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Kaza_Mall_Surabaya"
+ },
+ {
+  "q": "Kaza Mall Surabaya berada dekat dengan jembatan apa?",
+  "t": "Jembatan Suramadu",
+  "x": [
+   "Suramadu"
+  ],
+  "alt": [
+   "Jembatan yang lokasinya dekat dengan Kaza Mall adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Kaza_Mall_Surabaya"
+ },
+ {
+  "q": "Kaza Mall dan ITC Mega Grosir berada di kecamatan apa di Surabaya?",
+  "t": "Simokerto",
+  "x": [
+   "Kecamatan Simokerto"
+  ],
+  "alt": [
+   "Kecamatan manakah tempat Kaza Mall berada?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Apa kepanjangan atau singkatan populer dari Surabaya Town Square?",
+  "t": "SUTOS",
+  "x": [
+   "Sutos"
+  ],
+  "alt": [
+   "Surabaya Town Square biasa disingkat ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Surabaya_Town_Square"
+ },
+ {
+  "q": "Surabaya Town Square didirikan pada tahun berapa?",
+  "t": "2008",
+  "alt": [
+   "Sutos mulai berdiri tahun berapa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Surabaya_Town_Square"
+ },
+ {
+  "q": "Di mal Surabaya mana terdapat bioskop XXI pertama di Surabaya yang ditutup permanen tahun 2020?",
+  "t": "Surabaya Town Square",
+  "x": [
+   "Sutos"
+  ],
+  "alt": [
+   "Bioskop XXI pertama di Surabaya yang ditutup permanen tahun 2020 berada di mal apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Surabaya_Town_Square"
+ },
+ {
+  "q": "Perusahaan properti besar apa yang berkantor pusat di Surabaya dan memiliki Tunjungan Plaza, Pakuwon Mall, dan Royal Plaza?",
+  "t": "Pakuwon Jati",
+  "x": [
+   "Pakuwon"
+  ],
+  "alt": [
+   "Perusahaan properti terbesar asal Surabaya pemilik Tunjungan Plaza dan Pakuwon Mall adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Mal di Surabaya yang dilengkapi KidZania adalah ...",
+  "t": "Lagoon Avenue Mall Sungkono",
+  "x": [
+   "Lagoon Avenue Mall"
+  ],
+  "alt": [
+   "KidZania di Surabaya berada di mal apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Pusat belanja aksesoris laptop dan komputer di pusat kota Surabaya bernama ...",
+  "t": "Hi-Tech Mall",
+  "x": [
+   "THR",
+   "Hi-Tech Mall (THR)"
+  ],
+  "alt": [
+   "Pusat perbelanjaan komputer dan aksesoris laptop di Surabaya adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Mal di Surabaya yang memiliki Studio XXI The Premiere pertama adalah ...",
+  "t": "Grand City Surabaya",
+  "x": [
+   "Grand City Mall"
+  ],
+  "alt": [
+   "Studio XXI The Premiere pertama di Surabaya ada di mal ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Mal dengan Hypermart tertua yang masih beroperasi di Surabaya dan disebut paling ramai adalah ...",
+  "t": "Royal Plaza",
+  "alt": [
+   "Pusat perbelanjaan paling ramai di Surabaya dengan Hypermart tertua adalah ..."
+  ],
+  "c": "perbelanjaan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Mal di Surabaya yang memiliki jembatan penghubung membelah jalan protokol dan gerai Azko pertama adalah ...",
+  "t": "Galaxy Mall",
+  "alt": [
+   "Galaxy Mall dikenal karena memiliki apa?"
+  ],
+  "c": "perbelanjaan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Apa kepanjangan nama Persebaya?",
+  "t": "Persatuan Sepak Bola Surabaya",
+  "alt": [
+   "Persebaya merupakan singkatan dari ...",
+   "Nama lengkap klub sepak bola Persebaya adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Kapan Persebaya Surabaya berdiri?",
+  "t": "18 Juni 1927",
+  "x": [
+   "1927"
+  ],
+  "alt": [
+   "Persebaya didirikan pada tanggal berapa?",
+   "Pada tahun berapa Persebaya berdiri?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Klub sepak bola apa yang berdiri pada 18 Juni 1927 dengan nama awal SIVB?",
+  "t": "Persebaya Surabaya",
+  "x": [
+   "Persebaya"
+  ],
+  "alt": [
+   "Klub manakah yang berdiri 18 Juni 1927 sebagai Soerabajasche Indonesische Voetbal Bond?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Apa julukan Persebaya Surabaya?",
+  "t": "Bajul Ijo",
+  "x": [
+   "Green Force"
+  ],
+  "alt": [
+   "Persebaya dijuluki apa?",
+   "Klub Persebaya dikenal dengan julukan ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Klub sepak bola Surabaya apa yang berjulukan Bajul Ijo dan Green Force?",
+  "t": "Persebaya Surabaya",
+  "x": [
+   "Persebaya"
+  ],
+  "alt": [
+   "Julukan Bajul Ijo dimiliki oleh klub apa?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Siapa pendiri Persebaya?",
+  "t": "M. Pamoedji",
+  "x": [
+   "Pamoedji",
+   "M. Pamudji",
+   "Pamudji"
+  ],
+  "alt": [
+   "Persebaya (SIVB) didirikan oleh siapa?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Apa nama awal Persebaya saat didirikan pada tahun 1927?",
+  "t": "Soerabajasche Indonesische Voetbal Bond",
+  "x": [
+   "SIVB"
+  ],
+  "alt": [
+   "Persebaya pada tahun 1927 dahulu bernama ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Kelompok suporter Persebaya dikenal dengan sebutan apa?",
+  "t": "Bonek",
+  "alt": [
+   "Suporter Persebaya disebut ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa nama Persibaja diubah menjadi Persebaya?",
+  "t": "1959",
+  "alt": [
+   "Persebaya memakai nama Persebaya sejak tahun berapa?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Persebaya menjuarai kompetisi Liga Indonesia musim 1996/1997 dengan mengalahkan tim apa di final?",
+  "t": "Bandung Raya",
+  "alt": [
+   "Lawan Persebaya di final Liga Indonesia 1996/1997 adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Siapa pencetak gol terbanyak Persebaya pada musim 1996/1997 dengan 26 gol?",
+  "t": "Jaksen F. Tiago",
+  "x": [
+   "Jacksen F. Tiago",
+   "Jacksen Tiago"
+  ],
+  "alt": [
+   "Top skor Liga Indonesia 1996/1997 dari Persebaya dengan 26 gol adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Pada musim kompetisi apa Persebaya terakhir kali menjuarai Perserikatan?",
+  "t": "1987/88",
+  "x": [
+   "1987/1988"
+  ],
+  "alt": [
+   "Juara Perserikatan Persebaya terakhir terjadi pada musim ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Persebaya menjuarai Perserikatan pada musim 1951, 1952, 1978, dan musim berapa lagi?",
+  "t": "1987/88",
+  "x": [
+   "1987/1988"
+  ],
+  "alt": [
+   "Selain 1951, 1952, dan 1978, Persebaya juara Perserikatan pada musim ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Persebaya Surabaya menjadi juara Liga Indonesia pada musim 1996/1997 dan tahun berapa lagi di era Liga Indonesia?",
+  "t": "2004",
+  "alt": [
+   "Setelah juara musim 1996/1997, Persebaya kembali menjuarai Liga Indonesia pada tahun ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Pelatih Persebaya yang membawa tim juara Liga Indonesia 1996/1997 adalah ...",
+  "t": "Rusdy Bahalwan",
+  "alt": [
+   "Siapa pelatih Persebaya saat juara Liga Indonesia 1996/1997?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Dalam kasus Sepak Bola Gajah musim 1987/88, Persebaya sengaja mengalah 0-12 kepada klub apa?",
+  "t": "Persipura Jayapura",
+  "x": [
+   "Persipura"
+  ],
+  "alt": [
+   "Pada musim 1987/88 Persebaya kalah 0-12 dari klub apa dalam peristiwa yang dikenal sebagai Sepak Bola Gajah?"
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Stadion apa yang menjadi markas Persebaya sekarang?",
+  "t": "Stadion Gelora Bung Tomo",
+  "x": [
+   "Gelora Bung Tomo",
+   "GBT"
+  ],
+  "alt": [
+   "Kandang Persebaya saat ini adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Stadion apa yang digantikan oleh Gelora Bung Tomo sebagai basis Persebaya?",
+  "t": "Stadion Gelora 10 November",
+  "x": [
+   "Gelora 10 November",
+   "G10N",
+   "Stadion Tambaksari"
+  ],
+  "alt": [
+   "Markas lama Persebaya sebelum pindah ke Gelora Bung Tomo adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Siapa tokoh yang pada tahun 1927 mendirikan SIVB dan juga menjabat Residen Surabaya?",
+  "t": "M. Pamoedji",
+  "x": [
+   "Pamoedji",
+   "Pamudji"
+  ],
+  "alt": [
+   "Residen Surabaya yang mendirikan SIVB pada tahun 1927 adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Klub sepak bola Belanda di Surabaya yang berdiri tahun 1901 dan menjadi pesaing SIVB bernama ...",
+  "t": "Soerabajasche Voetbal Bond",
+  "x": [
+   "SVB"
+  ],
+  "alt": [
+   "SIVB didirikan untuk menyaingi dominasi klub Belanda yang berdiri sejak tahun 1901 bernama ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Lagu kebanggaan (antem) Persebaya berjudul apa?",
+  "t": "Song for Pride",
+  "alt": [
+   "Antem Persebaya yang dikumandangkan sebelum pertandingan kandang berjudul ..."
+  ],
+  "c": "olahraga",
+  "s": "Persebaya_Surabaya"
+ },
+ {
+  "q": "Stadion Gelora Bung Tomo dibuka pada tanggal berapa?",
+  "t": "6 Agustus 2010",
+  "x": [
+   "2010"
+  ],
+  "alt": [
+   "Kapan Stadion Gelora Bung Tomo mulai dibuka?",
+   "Gelora Bung Tomo diresmikan pada tanggal berapa?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Stadion apa yang dibuka pada 6 Agustus 2010 di Benowo, Surabaya?",
+  "t": "Stadion Gelora Bung Tomo",
+  "x": [
+   "Gelora Bung Tomo",
+   "GBT"
+  ],
+  "alt": [
+   "Stadion manakah yang dibuka tanggal 6 Agustus 2010?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Berapa kapasitas Stadion Gelora Bung Tomo setelah renovasi?",
+  "t": "45.000 penonton",
+  "x": [
+   "45.000",
+   "45.134",
+   "46.806"
+  ],
+  "alt": [
+   "Stadion Gelora Bung Tomo dapat menampung berapa penonton?",
+   "Kapasitas Stadion GBT setelah direnovasi adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Stadion Gelora Bung Tomo berada di kecamatan apa?",
+  "t": "Pakal",
+  "x": [
+   "Benowo, Pakal",
+   "Kecamatan Pakal"
+  ],
+  "alt": [
+   "Lokasi Stadion Gelora Bung Tomo adalah di wilayah apa di Surabaya?"
+  ],
+  "c": "olahraga",
+  "s": "Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Gelanggang Olahraga Bung Tomo terletak di wilayah mana di Surabaya?",
+  "t": "Benowo, Pakal",
+  "x": [
+   "Benowo",
+   "Pakal"
+  ],
+  "alt": [
+   "Kompleks olahraga Gelora Bung Tomo (GBT) terletak di ..."
+  ],
+  "c": "olahraga",
+  "s": "Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Gelora Bung Tomo dinamai untuk menghormati siapa?",
+  "t": "Bung Tomo (Sutomo)",
+  "x": [
+   "Sutomo",
+   "Bung Tomo"
+  ],
+  "alt": [
+   "Stadion Gelora Bung Tomo dinamai untuk menghormati tokoh siapa?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Stadion Gelora Bung Tomo menjadi tuan rumah ajang apa pada tahun 2023?",
+  "t": "Piala Dunia U-17 FIFA 2023",
+  "x": [
+   "Piala Dunia U-17 2023",
+   "Piala Dunia U-17"
+  ],
+  "alt": [
+   "Turnamen internasional apa yang digelar di Stadion GBT pada tahun 2023?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Berapa pertandingan Piala Dunia U-17 FIFA 2023 yang digelar di Stadion Gelora Bung Tomo?",
+  "t": "Delapan pertandingan",
+  "x": [
+   "8",
+   "delapan"
+  ],
+  "alt": [
+   "Jumlah pertandingan Piala Dunia U-17 2023 yang diselenggarakan di Stadion GBT adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_Bung_Tomo"
+ },
+ {
+  "q": "Apa nama lain Stadion Gelora 10 November?",
+  "t": "Stadion Tambaksari",
+  "x": [
+   "Tambaksari"
+  ],
+  "alt": [
+   "Stadion Gelora 10 November juga disebut ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Stadion Tambaksari berganti nama menjadi apa menjelang PON VII tahun 1969?",
+  "t": "Stadion Gelora 10 November",
+  "x": [
+   "Gelora 10 November",
+   "G10N"
+  ],
+  "alt": [
+   "Menjelang PON VII tahun 1969, Stadion Tambaksari dinamai ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Kapan Stadion Tambaksari dibuka (diresmikan)?",
+  "t": "11 September 1954",
+  "x": [
+   "1954"
+  ],
+  "alt": [
+   "Stadion Gelora (Tambaksari) diresmikan pada tanggal berapa?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Siapa wali kota yang meresmikan Stadion Tambaksari pada 11 September 1954?",
+  "t": "Moestadjab Soemowidagdo",
+  "x": [
+   "Wali Kota Moestadjab Soemowidagdo"
+  ],
+  "alt": [
+   "Stadion Tambaksari diresmikan pada 11 September 1954 oleh wali kota siapa?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Siapa arsitek Stadion Gelora 10 November?",
+  "t": "Tan Giok Tjiauw",
+  "x": [
+   "Tan Giok Tjauw",
+   "Ir. Tan Giok Tjiauw"
+  ],
+  "alt": [
+   "Siapa arsitek yang merancang Stadion Gelora 10 November di Surabaya?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Berapa kapasitas Stadion Gelora 10 November?",
+  "t": "15.000 penonton",
+  "x": [
+   "15.000"
+  ],
+  "alt": [
+   "Stadion Gelora 10 November dapat menampung berapa penonton?"
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Stadion Gelora 10 November dahulu menjadi markas organisasi sepak bola Belanda apa?",
+  "t": "Soerabaische Kantoor Voetbalbond",
+  "x": [
+   "SKVB"
+  ],
+  "alt": [
+   "Markas SKVB sebelum menjadi Stadion Gelora 10 November adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Rapat raksasa untuk menunjukkan tekad rakyat Surabaya mempertahankan kemerdekaan digelar di lapangan mana pada 13 September 1945?",
+  "t": "Lapangan Tambaksari",
+  "x": [
+   "Tambaksari",
+   "Stadion Tambaksari"
+  ],
+  "alt": [
+   "Rapat raksasa 13 September 1945 di Surabaya berlangsung di lapangan ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Perhelatan olahraga nasional apa yang melatarbelakangi renovasi Lapangan Tambaksari pada tahun 1969?",
+  "t": "PON VII",
+  "x": [
+   "Pekan Olahraga Nasional VII",
+   "PON VII tahun 1969"
+  ],
+  "alt": [
+   "Renovasi tahun 1969 Lapangan Tambaksari dilakukan untuk menghadapi ajang ..."
+  ],
+  "c": "olahraga",
+  "s": "Stadion_Gelora_10_November"
+ },
+ {
+  "q": "Derbi Super Jawa Timur mempertemukan Persebaya dengan klub apa?",
+  "t": "Arema FC",
+  "x": [
+   "Arema",
+   "Arema Malang",
+   "Arema Indonesia"
+  ],
+  "alt": [
+   "Rival Persebaya dalam Derbi Jatim adalah ...",
+   "Persebaya dan klub apa yang bertanding dalam Derbi Super Jawa Timur?"
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "Derbi Super Jawa Timur adalah derbi antara Arema FC dan klub apa?",
+  "t": "Persebaya Surabaya",
+  "x": [
+   "Persebaya"
+  ],
+  "alt": [
+   "Arema FC memiliki rivalitas derbi dengan klub ..."
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "Derbi Jawa Timur merepresentasikan persaingan dua kota besar mana?",
+  "t": "Malang dan Surabaya",
+  "x": [
+   "Surabaya dan Malang"
+  ],
+  "alt": [
+   "Rivalitas Arema dan Persebaya mewakili persaingan kota ..."
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "Pertandingan derbi pertama Arema dan Persebaya terjadi pada bulan dan tahun apa?",
+  "t": "Agustus 1992",
+  "x": [
+   "29 Agustus 1992",
+   "1992"
+  ],
+  "alt": [
+   "Kapan pertemuan pertama Arema Malang dan Persebaya terjadi?"
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "Pesaing tradisional Persebaya di Jawa Timur sebelum Arema adalah klub Perserikatan apa dari Malang?",
+  "t": "Persema Malang",
+  "x": [
+   "Persema"
+  ],
+  "alt": [
+   "Secara tradisi pesaing Persebaya sesama klub Perserikatan adalah ..."
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "Pemain dengan penampilan terbanyak dalam Derbi Super Jawa Timur adalah ...",
+  "t": "Bejo Sugiantoro",
+  "alt": [
+   "Siapa pemain yang paling sering tampil di derbi Arema vs Persebaya?"
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "Stadion kandang Arema FC dalam Derbi Super Jawa Timur adalah ...",
+  "t": "Stadion Kanjuruhan",
+  "x": [
+   "Kanjuruhan"
+  ],
+  "alt": [
+   "Arema FC bermain kandang di stadion apa dalam derbi ini?"
+  ],
+  "c": "olahraga",
+  "s": "Derbi_Super_Jawa_Timur"
+ },
+ {
+  "q": "RSUD dr. Soetomo termasuk rumah sakit kelas apa?",
+  "t": "A",
+  "x": [
+   "Tipe A"
+  ],
+  "alt": [
+   "Kelas rumah sakit RSUD dr. Soetomo adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Di jalan apa RSUD dr. Soetomo beralamat?",
+  "t": "Jalan Mayjen Prof. dr. Moestopo No. 6",
+  "x": [
+   "Jl. Mayjen Prof. dr. Moestopo No. 6",
+   "Jalan Mayjen Prof. Dr. Moestopo"
+  ],
+  "alt": [
+   "Alamat RSUD dr. Soetomo adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit tipe A di Jalan Mayjen Prof. dr. Moestopo No. 6, Airlangga, Gubeng adalah ...",
+  "t": "RSUD dr. Soetomo",
+  "x": [
+   "Rumah Sakit dr. Soetomo",
+   "RS dr. Soetomo"
+  ],
+  "alt": [
+   "Rumah sakit manakah yang beralamat di Jalan Mayjen Prof. dr. Moestopo No. 6?"
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit di Surabaya yang dikenal sebagai rumah sakit terlengkap di Jawa Timur dan Kawasan Timur Indonesia adalah ...",
+  "t": "RSUD dr. Soetomo",
+  "x": [
+   "Rumah Sakit Dr. Soetomo",
+   "RS dr. Soetomo"
+  ],
+  "alt": [
+   "Rumah sakit terlengkap di Jawa Timur dan Indonesia Timur yang berada di Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "RSAL dr. Ramelan terletak di jalan apa?",
+  "t": "Jalan Gadung No. 1",
+  "x": [
+   "Jl. Gadung No. 1"
+  ],
+  "alt": [
+   "Alamat RSAL dr. Ramelan adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Darmo beralamat di jalan apa?",
+  "t": "Jalan Raya Darmo No. 90",
+  "x": [
+   "Jl. Raya Darmo No. 90"
+  ],
+  "alt": [
+   "Alamat RS Darmo di Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Darmo merupakan rumah sakit bersejarah yang dibangun pada tahun berapa?",
+  "t": "1921",
+  "alt": [
+   "RS Darmo di Tegalsari dibangun tahun berapa?"
+  ],
+  "c": "kesehatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "RS Siloam Surabaya beralamat di jalan apa?",
+  "t": "Jalan Raya Gubeng No. 70",
+  "x": [
+   "Jl. Raya Gubeng No. 70"
+  ],
+  "alt": [
+   "Alamat RS Siloam Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Jiwa Menur terletak di jalan apa?",
+  "t": "Jalan Raya Menur No. 120",
+  "x": [
+   "Jl. Raya Menur No. 120"
+  ],
+  "alt": [
+   "Alamat RS Jiwa Menur adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit jiwa tipe A di Surabaya yang beralamat di Jalan Raya Menur No. 120 adalah ...",
+  "t": "RS Jiwa Menur",
+  "x": [
+   "RS Menur"
+  ],
+  "alt": [
+   "Rumah sakit jiwa di Jalan Raya Menur No. 120, Kertajaya, adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Haji Surabaya beralamat di jalan apa?",
+  "t": "Jalan Manyar Kertoadi No. 13",
+  "x": [
+   "Jl. Manyar Kertoadi No. 13"
+  ],
+  "alt": [
+   "Alamat RS Haji Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Universitas Airlangga beralamat di jalan apa?",
+  "t": "Jalan Dharma Husada Permai No. 16",
+  "x": [
+   "Jl. Dharma Husada Permai No. 16"
+  ],
+  "alt": [
+   "Alamat RS Universitas Airlangga di Mulyorejo adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit di Mulyorejo, Surabaya yang beralamat di Jalan Dharma Husada Permai No. 16 adalah ...",
+  "t": "RS Universitas Airlangga",
+  "x": [
+   "RS UNAIR",
+   "RSUA"
+  ],
+  "alt": [
+   "Rumah sakit manakah yang berada di Jalan Dharma Husada Permai No. 16?"
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Al-Irsyad Surabaya beralamat di jalan apa?",
+  "t": "Jalan KH. Mas Mansyur No. 210",
+  "x": [
+   "Jl. KH. Mas Mansyur No. 210"
+  ],
+  "alt": [
+   "Alamat RS Al-Irsyad Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Islam PKU Muhammadiyah Surabaya beralamat di jalan apa?",
+  "t": "Jalan KH. Mas Mansyur No. 180",
+  "x": [
+   "Jl. KH. Mas Mansyur No. 180"
+  ],
+  "alt": [
+   "Alamat RS PKU Muhammadiyah Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RSUD dr. Mohamad Soewandhie berada di jalan apa?",
+  "t": "Jalan Tambak Rejo No. 45",
+  "x": [
+   "Jl. Tambak Rejo No. 45"
+  ],
+  "alt": [
+   "Alamat RSUD dr. Mohamad Soewandhie adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RSUD Eka Candrarini berada di jalan apa?",
+  "t": "Jalan Medokan Asri Tengah No. 2",
+  "x": [
+   "Jl. Medokan Asri Tengah No. 2"
+  ],
+  "alt": [
+   "Alamat RSUD Eka Candrarini di Rungkut adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Paru Surabaya beralamat di jalan apa?",
+  "t": "Jalan Karang Tembok No. 39",
+  "x": [
+   "Jl. Karang Tembok No. 39"
+  ],
+  "alt": [
+   "Alamat RS Paru Surabaya di Pegirian adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit khusus kanker di Surabaya yang berlokasi di Keputih bernama ...",
+  "t": "RS Onkologi",
+  "x": [
+   "RS Onkologi Surabaya"
+  ],
+  "alt": [
+   "Rumah sakit kanker di Jalan Arief Rahman Hakim, Keputih, Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit khusus gigi dan mulut di Surabaya yang berlokasi di Keputih bernama ...",
+  "t": "RS Nala Husada",
+  "alt": [
+   "Rumah sakit gigi dan mulut di Jalan Arief Rahman Hakim, Keputih, adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit khusus mata di Jalan Undaan Kulon No. 19, Peneleh adalah ...",
+  "t": "RS Mata Undaan",
+  "alt": [
+   "Rumah sakit mata di Jalan Undaan Kulon No. 19 bernama ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS William Booth Surabaya beralamat di jalan apa?",
+  "t": "Jalan Diponegoro No. 34",
+  "x": [
+   "Jl. Diponegoro No. 34"
+  ],
+  "alt": [
+   "Alamat RS William Booth Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Saint Vincentius Paulo beralamat di jalan apa?",
+  "t": "Jalan Diponegoro No. 51",
+  "x": [
+   "Jl. Diponegoro No. 51"
+  ],
+  "alt": [
+   "Alamat RS Saint Vincentius Paulo Surabaya adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "RS Premier Surabaya beralamat di jalan apa?",
+  "t": "Jalan Nginden Intan Barat No. 9",
+  "x": [
+   "Jl. Nginden Intan Barat No. 9"
+  ],
+  "alt": [
+   "Alamat RS Premier Surabaya di Nginden Jangkungan adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Daftar_rumah_sakit_di_Kota_Surabaya"
+ },
+ {
+  "q": "Rumah sakit apa saja yang terdapat di Kecamatan Wonokromo, Surabaya?",
+  "t": "RSPAL dr. Ramelan, RS Islam Surabaya, RS William Booth, RSAD Surabaya",
+  "x": [
+   "RSAL dr. Ramelan, RS Islam Surabaya, RS William Booth, dan RSAD"
+  ],
+  "alt": [
+   "Fasilitas kesehatan di Kecamatan Wonokromo meliputi ..."
+  ],
+  "c": "kesehatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Rumah sakit apa saja yang terdapat di Kecamatan Simokerto?",
+  "t": "RSUD dr. Mohamad Soewandhie dan RS Adi Husada Kapasari",
+  "x": [
+   "RSUD Soewandhie dan RS Adi Husada Kapasari"
+  ],
+  "alt": [
+   "Fasilitas kesehatan rumah sakit di Kecamatan Simokerto adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "RSU Surabaya Medical Service dan RS Darmo berada di kecamatan apa?",
+  "t": "Tegalsari",
+  "x": [
+   "Kecamatan Tegalsari"
+  ],
+  "alt": [
+   "Kecamatan lokasi RS Darmo dan RSU Surabaya Medical Service adalah ..."
+  ],
+  "c": "kesehatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Berapa jumlah kecamatan di Kota Surabaya?",
+  "t": "31 kecamatan",
+  "x": [
+   "31"
+  ],
+  "alt": [
+   "Kota Surabaya terdiri dari berapa kecamatan?",
+   "Surabaya memiliki berapa kecamatan?"
+  ],
+  "c": "kecamatan",
+  "s": "Daftar_kecamatan_dan_kelurahan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Berapa jumlah kelurahan di Kota Surabaya?",
+  "t": "154 kelurahan",
+  "x": [
+   "154",
+   "153"
+  ],
+  "alt": [
+   "Kota Surabaya memiliki berapa kelurahan?"
+  ],
+  "c": "kecamatan",
+  "s": "Daftar_kecamatan_dan_kelurahan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Perusahaan properti besar apa yang berkantor pusat di Kota Surabaya?",
+  "t": "Pakuwon Jati",
+  "alt": [
+   "Kantor pusat Pakuwon Jati berada di kota apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Surabaya adalah ibu kota provinsi apa?",
+  "t": "Jawa Timur",
+  "x": [
+   "Provinsi Jawa Timur"
+  ],
+  "alt": [
+   "Kota Surabaya menjadi ibu kota provinsi mana?",
+   "Surabaya merupakan pusat pemerintahan dan perekonomian provinsi apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Daftar_pusat_perbelanjaan_di_Kota_Surabaya"
+ },
+ {
+  "q": "Kecamatan Tegalsari terletak di kawasan wilayah Surabaya mana?",
+  "t": "Surabaya Pusat",
+  "x": [
+   "Pusat"
+  ],
+  "alt": [
+   "Tegalsari termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Kecamatan Genteng merupakan pusat dari kota Surabaya, tempat berdirinya bangunan pemerintah apa?",
+  "t": "Balai Kota Surabaya",
+  "x": [
+   "Balai Kota"
+  ],
+  "alt": [
+   "Kantor pemerintahan kota apa yang berada di Kecamatan Genteng?"
+  ],
+  "c": "kecamatan",
+  "s": "Genteng__Surabaya"
+ },
+ {
+  "q": "Kecamatan Bubutan terletak di kawasan Surabaya bagian mana?",
+  "t": "Surabaya Pusat",
+  "x": [
+   "Pusat"
+  ],
+  "alt": [
+   "Bubutan termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Kecamatan Semampir terletak di kawasan Surabaya bagian mana?",
+  "t": "Surabaya Utara",
+  "x": [
+   "Utara"
+  ],
+  "alt": [
+   "Semampir termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Kecamatan Krembangan terletak di kawasan Surabaya bagian mana?",
+  "t": "Surabaya Utara",
+  "x": [
+   "Utara"
+  ],
+  "alt": [
+   "Krembangan termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Kecamatan Pabean Cantian terletak di kawasan Surabaya bagian mana?",
+  "t": "Surabaya Utara",
+  "x": [
+   "Utara"
+  ],
+  "alt": [
+   "Pabean Cantian termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Pabean_Cantian__Surabaya"
+ },
+ {
+  "q": "Kecamatan Rungkut terletak di kawasan Surabaya bagian mana?",
+  "t": "Surabaya Timur",
+  "x": [
+   "Timur"
+  ],
+  "alt": [
+   "Rungkut termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Rungkut__Surabaya"
+ },
+ {
+  "q": "Kecamatan Lakarsantri terletak di kawasan Surabaya bagian mana?",
+  "t": "Surabaya Barat",
+  "x": [
+   "Barat"
+  ],
+  "alt": [
+   "Lakarsantri termasuk kawasan Surabaya bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Lakarsantri__Surabaya"
+ },
+ {
+  "q": "Kecamatan Sawahan terletak di ujung utara kawasan Surabaya bagian mana?",
+  "t": "Surabaya Selatan",
+  "x": [
+   "Selatan"
+  ],
+  "alt": [
+   "Sawahan disebut sebagai bagian kawasan Surabaya apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Sawahan__Surabaya"
+ },
+ {
+  "q": "Kecamatan Gubeng terletak di perbatasan tiga kawasan Surabaya, yaitu Pusat, Timur, dan ...",
+  "t": "Selatan",
+  "x": [
+   "Surabaya Selatan"
+  ],
+  "alt": [
+   "Gubeng berada di perbatasan Surabaya Pusat, Timur, dan bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Kecamatan Simokerto terletak di persimpangan kawasan Surabaya Pusat, Timur, dan ...",
+  "t": "Utara",
+  "x": [
+   "Surabaya Utara"
+  ],
+  "alt": [
+   "Simokerto berada di persimpangan Surabaya Pusat, Timur, dan bagian apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Gubeng, Surabaya?",
+  "t": "7,93 km²",
+  "x": [
+   "7,93 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Gubeng adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Berapa jumlah kelurahan di Kecamatan Gubeng?",
+  "t": "6 kelurahan",
+  "x": [
+   "6",
+   "enam"
+  ],
+  "alt": [
+   "Kecamatan Gubeng terdiri dari berapa kelurahan?"
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Gubeng.",
+  "t": "Airlangga, Baratajaya, Gubeng, Kertajaya, Mojo, Pucang Sewu",
+  "x": [
+   "Airlangga, Barata Jaya, Gubeng, Kertajaya, Mojo, Pucangsewu"
+  ],
+  "alt": [
+   "Kelurahan apa saja yang termasuk Kecamatan Gubeng?"
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Kelurahan Airlangga, Baratajaya, Kertajaya, Mojo, dan Pucang Sewu termasuk kecamatan apa?",
+  "t": "Gubeng",
+  "x": [
+   "Kecamatan Gubeng"
+  ],
+  "alt": [
+   "Kecamatan manakah yang membawahi Kelurahan Airlangga, Mojo, dan Pucang Sewu?"
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Kampus Universitas Airlangga yang berada di Kecamatan Gubeng adalah kampus apa?",
+  "t": "Kampus B",
+  "x": [
+   "Universitas Airlangga Kampus B",
+   "Kampus B UNAIR"
+  ],
+  "alt": [
+   "Kampus UNAIR di Kecamatan Gubeng disebut ..."
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Taman hijau di Kecamatan Gubeng yang dilengkapi Terminal Bratang bernama ...",
+  "t": "Taman Flora Bratang",
+  "x": [
+   "Taman Flora dan Kebun Bibit Bratang",
+   "Taman Flora"
+  ],
+  "alt": [
+   "Ruang terbuka hijau Kecamatan Gubeng adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Gubeng__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Genteng?",
+  "t": "4,09 km²",
+  "x": [
+   "4,09 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Genteng adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Genteng__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Genteng.",
+  "t": "Embong Kaliasin, Genteng, Kapasari, Ketabang, Peneleh",
+  "alt": [
+   "Kecamatan Genteng terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Genteng__Surabaya"
+ },
+ {
+  "q": "Kecamatan manakah yang terdapat Alun-Alun Surabaya (Balai Pemuda), Monumen Kapal Selam, dan Masjid Cheng Ho?",
+  "t": "Genteng",
+  "x": [
+   "Kecamatan Genteng"
+  ],
+  "alt": [
+   "Alun-Alun Surabaya, Monumen Kapal Selam, dan Masjid Cheng Ho berada di kecamatan apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Genteng__Surabaya"
+ },
+ {
+  "q": "Museum apa yang berada di bekas rumah HOS Tjokroaminoto, tempat tinggal Soekarno di masa muda, di Genteng?",
+  "t": "Museum HOS Tjokroaminoto",
+  "x": [
+   "Rumah HOS Tjokroaminoto"
+  ],
+  "alt": [
+   "Rumah tempat tinggal Soekarno muda di Genteng kini menjadi ..."
+  ],
+  "c": "kecamatan",
+  "s": "Genteng__Surabaya"
+ },
+ {
+  "q": "Hotel Majapahit pada masa kolonial dahulu bernama apa?",
+  "t": "Oranje Hotel",
+  "alt": [
+   "Oranje Hotel sekarang bernama ..."
+  ],
+  "c": "kecamatan",
+  "s": "Genteng__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Tegalsari?",
+  "t": "4,33 km²",
+  "x": [
+   "4,33 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Tegalsari adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Tegalsari.",
+  "t": "Dr. Soetomo, Kedungdoro, Keputran, Tegalsari, Wonorejo",
+  "alt": [
+   "Kecamatan Tegalsari terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Pasar tradisional terbesar di Kecamatan Tegalsari adalah ...",
+  "t": "Pasar Keputran",
+  "x": [
+   "Pasar Keputran Utara",
+   "Pasar Keputran Selatan"
+  ],
+  "alt": [
+   "Salah satu pasar tradisional terbesar Surabaya di Tegalsari bernama ..."
+  ],
+  "c": "kecamatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Pusat perbelanjaan terbesar di Tegalsari yang dilalui Jalan Basuki Rahmat adalah ...",
+  "t": "Tunjungan Plaza",
+  "x": [
+   "TP"
+  ],
+  "alt": [
+   "Mal besar di Jalan Basuki Rahmat, Tegalsari, adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Tegalsari merupakan kawasan perumahan elit zaman kolonial di sekitar jalan apa?",
+  "t": "Jalan Raya Darmo",
+  "x": [
+   "Jl. Raya Darmo dan Dr. Soetomo",
+   "Raya Darmo"
+  ],
+  "alt": [
+   "Kawasan elit kolonial di Tegalsari berada di sekitar Jalan ..."
+  ],
+  "c": "kecamatan",
+  "s": "Tegalsari__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Wonokromo?",
+  "t": "8,28 km²",
+  "x": [
+   "8,28 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Wonokromo adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Wonokromo.",
+  "t": "Darmo, Jagir, Ngagel, Ngagelrejo, Sawunggaling, Wonokromo",
+  "alt": [
+   "Kecamatan Wonokromo terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Kebun Binatang Surabaya, Taman Bungkul, dan Darmo Trade Center berada di kecamatan apa?",
+  "t": "Wonokromo",
+  "x": [
+   "Kecamatan Wonokromo"
+  ],
+  "alt": [
+   "Kecamatan manakah yang menjadi lokasi Kebun Binatang Surabaya dan Taman Bungkul?"
+  ],
+  "c": "kecamatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Markas Kodam Brawijaya di Surabaya berada di kecamatan apa?",
+  "t": "Wonokromo",
+  "x": [
+   "Kecamatan Wonokromo"
+  ],
+  "alt": [
+   "Komando Daerah Militer V/Brawijaya berkedudukan di kecamatan apa di Surabaya?"
+  ],
+  "c": "kecamatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Di Wonokromo terdapat pintu air yang membelah Kali Mas menjadi dua, yaitu Pintu Air Wonokromo dan ...",
+  "t": "Pintu Air Jagir",
+  "x": [
+   "Jagir"
+  ],
+  "alt": [
+   "Pemecahan Kali Mas di Wonokromo dilakukan oleh pintu air Wonokromo dan ..."
+  ],
+  "c": "kecamatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Patung yang menjadi ikon Surabaya di Kecamatan Wonokromo adalah patung ...",
+  "t": "Sura dan Baya",
+  "x": [
+   "Patung Sura dan Baya"
+  ],
+  "alt": [
+   "Patung hewan lambang Surabaya di Wonokromo bernama ..."
+  ],
+  "c": "kecamatan",
+  "s": "Wonokromo__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Sawahan?",
+  "t": "7,16 km²",
+  "x": [
+   "7,16 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Sawahan adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Sawahan__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Sawahan.",
+  "t": "Banyu Urip, Kupang Krajan, Pakis, Petemon, Putat Jaya, Sawahan",
+  "x": [
+   "Banyu Urip, Kupang Krajan, Pakis, Patemon, Putat Jaya, Sawahan"
+  ],
+  "alt": [
+   "Kecamatan Sawahan terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Sawahan__Surabaya"
+ },
+ {
+  "q": "Pemakaman perang peninggalan Belanda di Sawahan bernama ...",
+  "t": "Ereveld Kembang Kuning",
+  "x": [
+   "Pemakaman Kembang Kuning",
+   "Kembang Kuning"
+  ],
+  "alt": [
+   "Makam perang peninggalan Belanda di Kecamatan Sawahan adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Sawahan__Surabaya"
+ },
+ {
+  "q": "Eks-lokalisasi Gang Dolly yang ditutup sejak tahun 2014 berada di kecamatan apa?",
+  "t": "Sawahan",
+  "x": [
+   "Kecamatan Sawahan"
+  ],
+  "alt": [
+   "Gang Dolly yang ditutup tahun 2014 terletak di kecamatan mana?"
+  ],
+  "c": "kecamatan",
+  "s": "Sawahan__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Rungkut?",
+  "t": "22,94 km²",
+  "x": [
+   "22,94 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Rungkut adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Rungkut__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Rungkut.",
+  "t": "Kali Rungkut, Kedung Baruk, Medokan Ayu, Penjaringan Sari, Rungkut Kidul, Wonorejo",
+  "alt": [
+   "Kecamatan Rungkut terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Rungkut__Surabaya"
+ },
+ {
+  "q": "Kawasan industri terbesar di Surabaya yang berada di Kecamatan Rungkut disingkat ...",
+  "t": "SIER",
+  "x": [
+   "Surabaya Industrial Estate Rungkut"
+  ],
+  "alt": [
+   "Surabaya Industrial Estate Rungkut biasa disingkat ..."
+  ],
+  "c": "kecamatan",
+  "s": "Rungkut__Surabaya"
+ },
+ {
+  "q": "Wisata hutan bakau di Kecamatan Rungkut bernama ...",
+  "t": "Ekowisata Mangrove Wonorejo",
+  "x": [
+   "Mangrove Wonorejo",
+   "Hutan Mangrove Wonorejo"
+  ],
+  "alt": [
+   "Destinasi wisata konservasi mangrove di Rungkut adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Rungkut__Surabaya"
+ },
+ {
+  "q": "Kecamatan Rungkut dimekarkan menjadi Kecamatan Tenggilis Mejoyo dan kecamatan apa pada tahun 1992?",
+  "t": "Gunung Anyar",
+  "x": [
+   "Kecamatan Gunung Anyar"
+  ],
+  "alt": [
+   "Pada tahun 1992 Rungkut dimekarkan menjadi dua kecamatan baru, yaitu Tenggilis Mejoyo dan ..."
+  ],
+  "c": "kecamatan",
+  "s": "Rungkut__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Lakarsantri?",
+  "t": "18,71 km²",
+  "x": [
+   "18,71 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Lakarsantri adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Lakarsantri__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Lakarsantri.",
+  "t": "Bangkingan, Jeruk, Lakarsantri, Lidah Kulon, Lidah Wetan, Sumur Welut",
+  "alt": [
+   "Kecamatan Lakarsantri terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Lakarsantri__Surabaya"
+ },
+ {
+  "q": "Nama Lakarsantri merupakan gabungan dua desa, yaitu Lakar dan ...",
+  "t": "Kalisantri",
+  "alt": [
+   "Lakarsantri berasal dari gabungan desa Lakar dan desa ..."
+  ],
+  "c": "kecamatan",
+  "s": "Lakarsantri__Surabaya"
+ },
+ {
+  "q": "Kampus Universitas Negeri Surabaya (UNESA) Lidah Wetan berada di kecamatan apa?",
+  "t": "Lakarsantri",
+  "x": [
+   "Kecamatan Lakarsantri"
+  ],
+  "alt": [
+   "UNESA kampus Lidah Wetan terletak di kecamatan mana?"
+  ],
+  "c": "kecamatan",
+  "s": "Lakarsantri__Surabaya"
+ },
+ {
+  "q": "Pada tahun 2001 bagian utara Lakarsantri dimekarkan menjadi kecamatan apa?",
+  "t": "Sambikerep",
+  "x": [
+   "Kecamatan Sambikerep"
+  ],
+  "alt": [
+   "Kecamatan baru hasil pemekaran Lakarsantri pada tahun 2001 adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Lakarsantri__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Bubutan?",
+  "t": "3,91 km²",
+  "x": [
+   "3,91 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Bubutan adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Bubutan.",
+  "t": "Alun-Alun Contong, Bubutan, Gundih, Jepara, Tembok Dukuh",
+  "alt": [
+   "Kecamatan Bubutan terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Tugu Pahlawan dan Museum Dr. Soetomo berada di kecamatan apa?",
+  "t": "Bubutan",
+  "x": [
+   "Kecamatan Bubutan"
+  ],
+  "alt": [
+   "Kecamatan manakah yang menjadi lokasi Tugu Pahlawan?"
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Kantor Gubernur Jawa Timur berada di jalan apa di Kecamatan Bubutan?",
+  "t": "Jalan Pahlawan",
+  "x": [
+   "Jl. Pahlawan"
+  ],
+  "alt": [
+   "Komplek Kantor Gubernur Jawa Timur terletak di jalan ..."
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Sentra buku bekas di Surabaya berada di jalan apa?",
+  "t": "Jalan Semarang",
+  "x": [
+   "Jl. Semarang"
+  ],
+  "alt": [
+   "Jalan di Bubutan yang terkenal sebagai sentra buku bekas adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Ruang hijau terluas di Kecamatan Bubutan dimanfaatkan sebagai pemakaman apa?",
+  "t": "TPU Tembok Gede",
+  "alt": [
+   "Pemakaman yang menjadi ruang hijau terluas di Bubutan adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Bubutan__Surabaya"
+ },
+ {
+  "q": "Kecamatan dengan luas wilayah terkecil di Surabaya adalah ...",
+  "t": "Simokerto",
+  "x": [
+   "Kecamatan Simokerto"
+  ],
+  "alt": [
+   "Kecamatan tersempit di Kota Surabaya adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Simokerto?",
+  "t": "2,63 km²",
+  "x": [
+   "2,63 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Simokerto, kecamatan terkecil di Surabaya, adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Simokerto.",
+  "t": "Kapasan, Sidodadi, Simokerto, Simolawang, Tambakrejo",
+  "alt": [
+   "Kecamatan Simokerto terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Depo lokomotif tertua dan terbesar di Indonesia yang berada di Surabaya bernama ...",
+  "t": "Depo Lokomotif Sidotopo",
+  "x": [
+   "Depo lokomotif Sidotopo"
+  ],
+  "alt": [
+   "Fasilitas perawatan kereta api di Simokerto yang tergolong terbesar dan tertua di Indonesia adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Kelenteng Boen Bio berada di kawasan apa di Surabaya?",
+  "t": "Kapasan",
+  "x": [
+   "Kampung Pecinan Kapasan"
+  ],
+  "alt": [
+   "Kelenteng Boen Bio terletak di kampung pecinan mana?"
+  ],
+  "c": "kecamatan",
+  "s": "Simokerto__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Semampir?",
+  "t": "9,07 km²",
+  "x": [
+   "9,07 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Semampir adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Semampir.",
+  "t": "Ampel, Pegirian, Sidotopo, Ujung, Wonokusumo",
+  "alt": [
+   "Kecamatan Semampir terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Markas besar Komando Armada II TNI Angkatan Laut dan kantor pusat PT PAL Indonesia berada di kecamatan apa?",
+  "t": "Semampir",
+  "x": [
+   "Kecamatan Semampir"
+  ],
+  "alt": [
+   "PT PAL Indonesia dan Komando Armada II berada di kecamatan mana di Surabaya?"
+  ],
+  "c": "kecamatan",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Monumen Jalesveva Jayamahe berada di kecamatan apa?",
+  "t": "Semampir",
+  "x": [
+   "Kecamatan Semampir"
+  ],
+  "alt": [
+   "Kecamatan lokasi Monumen Jalesveva Jayamahe adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Krembangan?",
+  "t": "8,79 km²",
+  "x": [
+   "8,79 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Krembangan adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Krembangan.",
+  "t": "Dupak, Kemayoran, Krembangan Selatan, Morokrembangan, Perak Barat",
+  "alt": [
+   "Kecamatan Krembangan terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Waduk terbesar di Surabaya yang terletak di Krembangan bernama ...",
+  "t": "Bozem Morokrembangan",
+  "alt": [
+   "Bozem terbesar di Surabaya terletak di kecamatan Krembangan dan bernama ..."
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Pura terbesar di Surabaya yang berada di Krembangan bernama ...",
+  "t": "Pura Agung Jagat Karana",
+  "alt": [
+   "Pura Agung Jagat Karana berada di kecamatan apa?"
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Akademi Angkatan Laut (AAL) berada di kawasan apa di Krembangan?",
+  "t": "Bumimoro",
+  "x": [
+   "Kawasan TNI Angkatan Laut Bumimoro"
+  ],
+  "alt": [
+   "Pusat pendidikan TNI Angkatan Laut di Krembangan disebut kawasan ..."
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Jembatan Merah menghubungkan permukiman Eropa di sebelah barat Kali Mas dengan permukiman apa di timur?",
+  "t": "Permukiman Asia",
+  "x": [
+   "Asia",
+   "permukiman Tionghoa"
+  ],
+  "alt": [
+   "Pada masa kolonial Jembatan Merah menghubungkan pemukiman Eropa dengan pemukiman ..."
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Gedung De Javasche Bank di Krembangan kini difungsikan sebagai apa?",
+  "t": "Museum",
+  "x": [
+   "Museum Bank Indonesia Surabaya"
+  ],
+  "alt": [
+   "Gedung De Javasche Bank di Surabaya sekarang menjadi ..."
+  ],
+  "c": "kecamatan",
+  "s": "Krembangan__Surabaya"
+ },
+ {
+  "q": "Berapa luas Kecamatan Pabean Cantian?",
+  "t": "5,48 km²",
+  "x": [
+   "5,48 km2"
+  ],
+  "alt": [
+   "Luas wilayah Kecamatan Pabean Cantian adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Pabean_Cantian__Surabaya"
+ },
+ {
+  "q": "Sebutkan kelurahan di Kecamatan Pabean Cantian.",
+  "t": "Bongkaran, Krembangan Utara, Nyamplungan, Tanjung Perak",
+  "alt": [
+   "Kecamatan Pabean Cantian terdiri dari kelurahan apa saja?"
+  ],
+  "c": "kecamatan",
+  "s": "Pabean_Cantian__Surabaya"
+ },
+ {
+  "q": "Kawasan pecinan di Jalan Kembang Jepun yang dijadikan objek wisata disebut ...",
+  "t": "Kya Kya",
+  "x": [
+   "Kya Kya Surabaya",
+   "Chinatown Surabaya"
+  ],
+  "alt": [
+   "Wisata Chinatown di Jalan Kembang Jepun, Surabaya bernama ..."
+  ],
+  "c": "kecamatan",
+  "s": "Pabean_Cantian__Surabaya"
+ },
+ {
+  "q": "Pelabuhan Tanjung Perak termasuk kecamatan apa?",
+  "t": "Pabean Cantian",
+  "x": [
+   "Kecamatan Pabean Cantian"
+  ],
+  "alt": [
+   "Kecamatan lokasi Pelabuhan Tanjung Perak adalah ..."
+  ],
+  "c": "kecamatan",
+  "s": "Pabean_Cantian__Surabaya"
+ },
+ {
+  "q": "Dari daerah mana rawon berasal?",
+  "t": "Ponorogo, Jawa Timur",
+  "x": [
+   "Ponorogo"
+  ],
+  "alt": [
+   "Rawon aslinya berasal dari kabupaten apa?",
+   "Masakan rawon pertama kali berasal dari ..."
+  ],
+  "c": "kuliner",
+  "s": "Rawon"
+ },
+ {
+  "q": "Bahan apa yang memberi warna hitam khas pada kuah rawon?",
+  "t": "Kluwek",
+  "x": [
+   "Kluwak",
+   "keluak",
+   "kepayang"
+  ],
+  "alt": [
+   "Warna gelap kuah rawon berasal dari ...",
+   "Bumbu apa yang membuat rawon berkuah hitam?"
+  ],
+  "c": "kuliner",
+  "s": "Rawon"
+ },
+ {
+  "q": "Rawon adalah masakan berupa apa?",
+  "t": "Sup daging berkuah hitam",
+  "x": [
+   "sup daging sapi berkuah hitam"
+  ],
+  "alt": [
+   "Jenis hidangan rawon adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Rawon"
+ },
+ {
+  "q": "Daging bagian apa yang umumnya dipakai untuk rawon?",
+  "t": "Sandung lamur",
+  "x": [
+   "daging sapi sandung lamur"
+  ],
+  "alt": [
+   "Bagian daging sapi utama yang dipakai dalam rawon adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Rawon"
+ },
+ {
+  "q": "Rawon dicatat dalam Kakawin Ramayana dan Prasasti Taji dengan nama apa?",
+  "t": "Warawan",
+  "x": [
+   "rarawwan",
+   "warawan atau rarawwan"
+  ],
+  "alt": [
+   "Nama kuno rawon pada prasasti Jawa Kuno adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Rawon"
+ },
+ {
+  "q": "Rawon asal Surabaya yang umumnya dijual di tengah malam disebut ...",
+  "t": "Rawon setan",
+  "alt": [
+   "Variasi rawon Surabaya yang dijual tengah malam dinamakan ..."
+  ],
+  "c": "kuliner",
+  "s": "Rawon"
+ },
+ {
+  "q": "Bahan apa yang dimaksud \"cingur\" dalam rujak cingur?",
+  "t": "Hidung atau moncong sapi",
+  "x": [
+   "moncong sapi",
+   "hidung sapi",
+   "mulut sapi"
+  ],
+  "alt": [
+   "Cingur pada rujak cingur adalah bagian dari hewan apa dan bagian mana?",
+   "Rujak cingur menggunakan bagian apa dari sapi?"
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Bumbu khas yang menjadi kekuatan utama rujak cingur adalah ...",
+  "t": "Petis",
+  "x": [
+   "bumbu petis",
+   "petis udang"
+  ],
+  "alt": [
+   "Rujak cingur dibedakan dari rujak lain terutama karena bumbu ..."
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Menurut pegiat sejarah, rujak cingur masuk ke Surabaya sekitar tahun berapa, dibawa pendatang dari Pulau Madura?",
+  "t": "1930-an",
+  "x": [
+   "1930",
+   "tahun 1930-an"
+  ],
+  "alt": [
+   "Rujak cingur di Surabaya mulai ada pada era tahun ..."
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Rujak cingur di Surabaya berawal dari pedagang pendatang dari pulau apa?",
+  "t": "Madura",
+  "x": [
+   "Pulau Madura"
+  ],
+  "alt": [
+   "Pendatang dari pulau apa yang membawa rujak cingur ke Surabaya?"
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Petis jenis apa yang awalnya dipakai pedagang Madura untuk rujak cingur?",
+  "t": "Petis ikan cakalang",
+  "x": [
+   "petis cakalang"
+  ],
+  "alt": [
+   "Pedagang Madura awalnya memakai petis dari bahan ..."
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Petis apa yang dipakai di Surabaya untuk menyesuaikan lidah masyarakat setempat?",
+  "t": "Petis udang",
+  "alt": [
+   "Rujak cingur Surabaya menggunakan petis dari bahan ..."
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Rujak cingur tanpa cingur disebut ...",
+  "t": "Rujak Suroboyo",
+  "x": [
+   "rujak uleg",
+   "rujak"
+  ],
+  "alt": [
+   "Rujak cingur yang tidak menyertakan irisan cingur biasa dinamai ..."
+  ],
+  "c": "kuliner",
+  "s": "Rujak_cingur"
+ },
+ {
+  "q": "Festival Rujak Uleg digelar dalam rangka menyambut apa?",
+  "t": "Hari jadi Kota Surabaya",
+  "x": [
+   "HUT Kota Surabaya",
+   "hari jadi Surabaya"
+  ],
+  "alt": [
+   "Festival Rujak Uleg diadakan untuk memperingati ..."
+  ],
+  "c": "kuliner",
+  "s": "Festival_Rujak_Uleg"
+ },
+ {
+  "q": "Di jalan apa Festival Rujak Uleg dipusatkan?",
+  "t": "Jalan Kembang Jepun",
+  "x": [
+   "Kembang Jepun"
+  ],
+  "alt": [
+   "Lokasi Festival Rujak Uleg di Surabaya adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Festival_Rujak_Uleg"
+ },
+ {
+  "q": "Festival Rujak Uleg digelar sejak tahun berapa?",
+  "t": "2007",
+  "alt": [
+   "Festival Rujak Uleg pertama kali diselenggarakan pada tahun berapa?"
+  ],
+  "c": "kuliner",
+  "s": "Festival_Rujak_Uleg"
+ },
+ {
+  "q": "Festival makanan apa yang digelar di Jalan Kembang Jepun sejak tahun 2007?",
+  "t": "Festival Rujak Uleg",
+  "alt": [
+   "Festival tahunan hari jadi Surabaya sejak 2007 di Kembang Jepun bernama ..."
+  ],
+  "c": "kuliner",
+  "s": "Festival_Rujak_Uleg"
+ },
+ {
+  "q": "Pada tahun 2018 Festival Rujak Uleg dibatalkan karena insiden apa?",
+  "t": "Pengeboman tiga gereja di Surabaya",
+  "x": [
+   "bom tiga gereja",
+   "pengeboman gereja"
+  ],
+  "alt": [
+   "Alasan pembatalan Festival Rujak Uleg tahun 2018 adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Festival_Rujak_Uleg"
+ },
+ {
+  "q": "Lontong balap adalah hidangan khas kota apa?",
+  "t": "Surabaya",
+  "x": [
+   "Surabaya, Jawa Timur"
+  ],
+  "alt": [
+   "Daerah asal lontong balap adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Pendamping yang menyertai lontong balap adalah ...",
+  "t": "Sate kerang",
+  "alt": [
+   "Lontong balap biasanya dihidangkan bersama ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Bulatan kecil sebesar ibu jari yang diremas di atas tahu pada lontong balap bernama ...",
+  "t": "Lentho",
+  "x": [
+   "lento"
+  ],
+  "alt": [
+   "Komponen lontong balap berupa bulatan kecil yang dipencet, disebut ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Mengapa disebut lontong \"balap\"?",
+  "t": "Penjual berjalan cepat berebut pembeli menuju Pasar Wonokromo",
+  "x": [
+   "penjualnya berlomba (balapan) menuju Pasar Wonokromo"
+  ],
+  "alt": [
+   "Asal nama lontong balap berkaitan dengan ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Para penjual lontong balap zaman dahulu berjalan cepat menuju pos terakhir di pasar mana?",
+  "t": "Pasar Wonokromo",
+  "alt": [
+   "Pos terakhir para penjual lontong balap yang berpacu adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Penjual lontong balap pada zaman dahulu didominasi penjual dari kampung mana?",
+  "t": "Kutisari dan Kendangsari",
+  "x": [
+   "Kutisari"
+  ],
+  "alt": [
+   "Lontong balap berasal dari kampung ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Pasar Wonokromo yang terkenal dalam sejarah lontong balap sekarang berubah nama menjadi apa?",
+  "t": "DTC (Darmo Trade Center)",
+  "x": [
+   "DTC",
+   "Darmo Trade Center"
+  ],
+  "alt": [
+   "Pasar Wonokromo kini dikenal dengan nama ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_balap"
+ },
+ {
+  "q": "Lontong kupang adalah hidangan khas kabupaten apa?",
+  "t": "Sidoarjo",
+  "x": [
+   "Kabupaten Sidoarjo"
+  ],
+  "alt": [
+   "Lontong kupang berasal dari daerah mana?"
+  ],
+  "c": "kuliner",
+  "s": "Lontong_kupang"
+ },
+ {
+  "q": "Kupang pada lontong kupang adalah ...",
+  "t": "Kerang kecil",
+  "x": [
+   "kerang"
+  ],
+  "alt": [
+   "Apa yang dimaksud kupang dalam lontong kupang?"
+  ],
+  "c": "kuliner",
+  "s": "Lontong_kupang"
+ },
+ {
+  "q": "Lontong kupang berakar dari komunitas nelayan di desa apa?",
+  "t": "Balongdowo",
+  "x": [
+   "Desa Balongdowo"
+  ],
+  "alt": [
+   "Asal-usul lontong kupang berasal dari desa nelayan ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_kupang"
+ },
+ {
+  "q": "Desa Balongdowo, tempat asal lontong kupang, berada di kecamatan apa?",
+  "t": "Candi",
+  "x": [
+   "Kecamatan Candi"
+  ],
+  "alt": [
+   "Balongdowo terletak di kecamatan mana di Sidoarjo?"
+  ],
+  "c": "kuliner",
+  "s": "Lontong_kupang"
+ },
+ {
+  "q": "Kuah lontong kupang dibuat dari bahan khas apa?",
+  "t": "Petis udang",
+  "x": [
+   "petis"
+  ],
+  "alt": [
+   "Lontong kupang disiram dengan kuah ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_kupang"
+ },
+ {
+  "q": "Warung legendaris Lontong Kupang Cak Kartolo berdiri sejak tahun berapa?",
+  "t": "1975",
+  "alt": [
+   "Lontong Kupang Cak Kartolo sudah berdiri sejak ..."
+  ],
+  "c": "kuliner",
+  "s": "Lontong_kupang"
+ },
+ {
+  "q": "Siapa pencipta lagu keroncong \"Semanggi Suroboyo\"?",
+  "t": "S. Padimin",
+  "alt": [
+   "Lagu Semanggi Suroboyo diciptakan oleh ..."
+  ],
+  "c": "kuliner",
+  "s": "Semanggi_Suroboyo"
+ },
+ {
+  "q": "Lagu Semanggi Suroboyo diciptakan pada era tahun berapa?",
+  "t": "Tahun 1950-an",
+  "x": [
+   "era 50-an",
+   "1950-an"
+  ],
+  "alt": [
+   "Pada era berapa lagu keroncong Semanggi Suroboyo diciptakan?"
+  ],
+  "c": "kuliner",
+  "s": "Semanggi_Suroboyo"
+ },
+ {
+  "q": "Lagu \"Semanggi Suroboyo\" bergenre musik apa?",
+  "t": "Keroncong",
+  "x": [
+   "lagu keroncong"
+  ],
+  "alt": [
+   "Semanggi Suroboyo termasuk jenis lagu apa?"
+  ],
+  "c": "kuliner",
+  "s": "Semanggi_Suroboyo"
+ },
+ {
+  "q": "Semanggi Suroboyo disajikan dengan kerupuk jenis apa menurut lirik lagu?",
+  "t": "Kerupuk puli",
+  "x": [
+   "puli"
+  ],
+  "alt": [
+   "Dalam lirik lagu, sayur semanggi disajikan dengan kerupuk ..."
+  ],
+  "c": "kuliner",
+  "s": "Semanggi_Suroboyo"
+ },
+ {
+  "q": "Lirik lagu Semanggi Suroboyo menyebut makanan lain sebagai pelengkap syair, yaitu ...",
+  "t": "Lontong balap Wonokromo",
+  "x": [
+   "lontong balap"
+  ],
+  "alt": [
+   "Selain semanggi, lirik lagu ini menyebut makanan apa?"
+  ],
+  "c": "kuliner",
+  "s": "Semanggi_Suroboyo"
+ },
+ {
+  "q": "Tahu tek adalah masakan khas daerah mana?",
+  "t": "Jawa Timur, khususnya Surabaya",
+  "x": [
+   "Surabaya",
+   "Jawa Timur"
+  ],
+  "alt": [
+   "Daerah asal tahu tek adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Tahu_tek"
+ },
+ {
+  "q": "Mengapa tahu tek dinamakan tahu \"tek\"?",
+  "t": "Karena bunyi tek-tek gunting saat tahu dan lontong dipotong",
+  "x": [
+   "suara gunting tek tek",
+   "bunyi gunting"
+  ],
+  "alt": [
+   "Asal nama tahu tek berkaitan dengan ..."
+  ],
+  "c": "kuliner",
+  "s": "Tahu_tek"
+ },
+ {
+  "q": "Alat apa yang dipakai penjual tahu tek untuk memotong tahu dan lontong?",
+  "t": "Gunting",
+  "alt": [
+   "Tahu dan lontong pada tahu tek dipotong dengan ..."
+  ],
+  "c": "kuliner",
+  "s": "Tahu_tek"
+ },
+ {
+  "q": "Tahu tek disiram dengan saus apa?",
+  "t": "Saus kacang dengan petis",
+  "x": [
+   "bumbu kacang petis",
+   "saus kacang petis"
+  ],
+  "alt": [
+   "Siraman tahu tek berupa ..."
+  ],
+  "c": "kuliner",
+  "s": "Tahu_tek"
+ },
+ {
+  "q": "Variasi tahu tek yang tahunya dicelup kocokan telur sebelum digoreng disebut ...",
+  "t": "Tahu telor",
+  "x": [
+   "tahu telur"
+  ],
+  "alt": [
+   "Tahu yang dicelup telur sebelum digoreng dalam variasi tahu tek disebut ..."
+  ],
+  "c": "kuliner",
+  "s": "Tahu_tek"
+ },
+ {
+  "q": "Tahu tek ditaburi kerupuk jenis apa?",
+  "t": "Kerupuk udang",
+  "alt": [
+   "Taburan kerupuk pada tahu tek adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Tahu_tek"
+ },
+ {
+  "q": "Makanan khas Surabaya yang terkenal meliputi rujak cingur, semanggi, lontong balap, sate kerang, lontong kupang, dan ...",
+  "t": "Tahu tek",
+  "alt": [
+   "Selain rujak cingur, semanggi, lontong balap, sate kerang, dan lontong kupang, kuliner khas Surabaya lainnya adalah ..."
+  ],
+  "c": "kuliner",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Camilan bakwan khas Porong, Sidoarjo, berisi tiram, rumput laut, dan petis disebut ...",
+  "t": "Ote-ote Porong",
+  "x": [
+   "ote-ote"
+  ],
+  "alt": [
+   "Bakwan khas Sidoarjo dengan isian tiram dan rumput laut bernama ..."
+  ],
+  "c": "kuliner",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Selat Madura memisahkan pulau apa dengan pulau apa?",
+  "t": "Pulau Jawa dan Pulau Madura",
+  "x": [
+   "Jawa dan Madura"
+  ],
+  "alt": [
+   "Selat yang memisahkan Pulau Jawa dan Madura adalah ...",
+   "Pulau Jawa dan Madura dipisahkan oleh selat apa?"
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Selat apa yang memisahkan Pulau Jawa dan Madura?",
+  "t": "Selat Madura",
+  "alt": [
+   "Nama selat antara Jawa dan Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Selat Madura dalam sumber lama Nusantara sering disebut dengan nama apa?",
+  "t": "Selat Surabaya",
+  "alt": [
+   "Nama lama Selat Madura yang tidak diterima secara kartografi resmi adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Berapa kedalaman rata-rata Selat Madura?",
+  "t": "49 meter",
+  "x": [
+   "49 m"
+  ],
+  "alt": [
+   "Kedalaman rata-rata Selat Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Berapa kedalaman maksimal Selat Madura?",
+  "t": "81 meter",
+  "x": [
+   "81 m"
+  ],
+  "alt": [
+   "Kedalaman terdalam Selat Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Feri menghubungkan Pelabuhan Ujung (Surabaya) dengan pelabuhan apa di Madura?",
+  "t": "Pelabuhan Kamal",
+  "x": [
+   "Kamal",
+   "Pelabuhan Kamal (Bangkalan)"
+  ],
+  "alt": [
+   "Pelabuhan Ujung di Surabaya terhubung feri ke ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Jembatan darat penghubung Jawa dan Madura di Selat Madura bernama ...",
+  "t": "Jembatan Suramadu",
+  "x": [
+   "Suramadu"
+  ],
+  "alt": [
+   "Jembatan yang menghubungkan Surabaya dan Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Pantai terkenal di Surabaya yang berada di pesisir Selat Madura adalah ...",
+  "t": "Pantai Kenjeran",
+  "x": [
+   "Kenjeran"
+  ],
+  "alt": [
+   "Objek wisata pantai di Surabaya di tepi Selat Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Selat_Madura"
+ },
+ {
+  "q": "Madura dijuluki apa?",
+  "t": "Pulau Garam",
+  "alt": [
+   "Julukan Pulau Madura adalah ...",
+   "Pulau Madura dikenal dengan sebutan ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Pulau yang dijuluki Pulau Garam adalah ...",
+  "t": "Madura",
+  "x": [
+   "Pulau Madura"
+  ],
+  "alt": [
+   "Pulau Garam adalah julukan bagi pulau ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Pulau Madura terdiri dari berapa kabupaten?",
+  "t": "Empat kabupaten",
+  "x": [
+   "4",
+   "empat"
+  ],
+  "alt": [
+   "Madura mencakup berapa kabupaten?"
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Empat kabupaten di Pulau Madura adalah Bangkalan, Sampang, Pamekasan, dan ...",
+  "t": "Sumenep",
+  "x": [
+   "Kabupaten Sumenep"
+  ],
+  "alt": [
+   "Selain Bangkalan, Sampang, dan Pamekasan, kabupaten keempat di Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Kabupaten di Madura yang paling dekat dengan Surabaya adalah ...",
+  "t": "Bangkalan",
+  "x": [
+   "Kabupaten Bangkalan"
+  ],
+  "alt": [
+   "Kabupaten di Madura yang berada di ujung barat dan dekat dengan Surabaya adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Berapa luas Pulau Madura?",
+  "t": "Sekitar 5.379 km²",
+  "x": [
+   "5.379 km2",
+   "5.379"
+  ],
+  "alt": [
+   "Luas wilayah Pulau Madura adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Kota terbesar di Pulau Madura adalah ...",
+  "t": "Pamekasan",
+  "alt": [
+   "Kota terbesar di Madura menurut data wikipedia adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Jembatan Nasional Suramadu beroperasi sejak bulan dan tahun apa?",
+  "t": "Juni 2009",
+  "x": [
+   "2009"
+  ],
+  "alt": [
+   "Kapan Jembatan Suramadu mulai beroperasi?"
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Pelabuhan di Bangkalan yang menjadi tujuan feri dari Tanjung Perak Surabaya adalah ...",
+  "t": "Pelabuhan Kamal",
+  "x": [
+   "Kamal"
+  ],
+  "alt": [
+   "Jalur laut dari Surabaya menuju Madura berakhir di pelabuhan ..."
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Adipati pertama Madura yang diangkat Raja Kertanegara dari Singosari pada 31 Oktober 1269 adalah ...",
+  "t": "Arya Wiraraja",
+  "alt": [
+   "Siapa adipati Madura pertama yang diangkat pada 31 Oktober 1269?"
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Madura ditaklukkan oleh Kesultanan Mataram pada tahun berapa?",
+  "t": "1624",
+  "alt": [
+   "Pada tahun berapa Mataram menaklukkan Madura?"
+  ],
+  "c": "geografi",
+  "s": "Madura"
+ },
+ {
+  "q": "Kabupaten Gresik memiliki julukan apa?",
+  "t": "Pudak dan Semen",
+  "x": [
+   "Pudak",
+   "Kota Walisongo",
+   "Kota Santri"
+  ],
+  "alt": [
+   "Julukan Kabupaten Gresik adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Kabupaten Gresik dahulu bernama apa sebelum tahun 1974?",
+  "t": "Kabupaten Surabaya",
+  "alt": [
+   "Sebelum tahun 1974, Kabupaten Gresik bernama ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Kabupaten Surabaya (1950-1974) berganti nama menjadi kabupaten apa?",
+  "t": "Kabupaten Gresik",
+  "x": [
+   "Gresik"
+  ],
+  "alt": [
+   "Nama baru Kabupaten Surabaya (1950-1974) adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Gresik terkenal sebagai tempat berdirinya pabrik apa yang terbesar di Indonesia?",
+  "t": "Pabrik Semen (Semen Gresik)",
+  "x": [
+   "Semen Gresik",
+   "pabrik semen"
+  ],
+  "alt": [
+   "Perusahaan semen pertama dan terbesar di Indonesia yang berdiri di Gresik adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Kabupaten Gresik di sebelah timur berbatasan dengan kota dan perairan apa?",
+  "t": "Kota Surabaya dan Selat Madura",
+  "x": [
+   "Surabaya dan Selat Madura"
+  ],
+  "alt": [
+   "Batas timur Kabupaten Gresik adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Kabupaten di sebelah barat Gresik adalah ...",
+  "t": "Kabupaten Lamongan",
+  "x": [
+   "Lamongan"
+  ],
+  "alt": [
+   "Batas barat Kabupaten Gresik adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Kabupaten Gresik di sebelah utara berbatasan dengan laut apa?",
+  "t": "Laut Jawa",
+  "alt": [
+   "Batas utara Kabupaten Gresik adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Berapa jumlah kecamatan di Kabupaten Gresik?",
+  "t": "18 kecamatan",
+  "x": [
+   "18"
+  ],
+  "alt": [
+   "Kabupaten Gresik terdiri dari berapa kecamatan?"
+  ],
+  "c": "geografi",
+  "s": "Gresik"
+ },
+ {
+  "q": "Siapa wali (Walisongo) yang makamnya berada di Gresik Kota, sekaligus syahbandar pelabuhan Gresik?",
+  "t": "Maulana Malik Ibrahim",
+  "x": [
+   "Sunan Gresik"
+  ],
+  "alt": [
+   "Walisongo yang dimakamkan di Gresik Kota dan pernah menjadi syahbandar adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Kota_Gresik"
+ },
+ {
+  "q": "Pendiri Giri Kedaton di Gresik pada abad ke-15 adalah ...",
+  "t": "Sunan Giri",
+  "alt": [
+   "Kerajaan Giri Kedaton pada abad ke-15 didirikan oleh ..."
+  ],
+  "c": "geografi",
+  "s": "Kota_Gresik"
+ },
+ {
+  "q": "Kantor Bupati Gresik terletak di kecamatan apa?",
+  "t": "Kebomas",
+  "x": [
+   "Kecamatan Kebomas"
+  ],
+  "alt": [
+   "Pusat pemerintahan Kabupaten Gresik yang sekarang berada di kecamatan ..."
+  ],
+  "c": "geografi",
+  "s": "Kota_Gresik"
+ },
+ {
+  "q": "Kecamatan yang menjadi ibu kota Kabupaten Gresik adalah ...",
+  "t": "Kecamatan Gresik",
+  "x": [
+   "Gresik"
+  ],
+  "alt": [
+   "Ibu kota Kabupaten Gresik berada di kecamatan apa?"
+  ],
+  "c": "geografi",
+  "s": "Kota_Gresik"
+ },
+ {
+  "q": "Julukan Kabupaten Sidoarjo adalah ...",
+  "t": "Kota Udang",
+  "x": [
+   "Kota Delta",
+   "Delta",
+   "Petis"
+  ],
+  "alt": [
+   "Sidoarjo dijuluki apa?"
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Kabupaten yang dijuluki Kota Udang dan Kota Delta adalah ...",
+  "t": "Sidoarjo",
+  "x": [
+   "Kabupaten Sidoarjo"
+  ],
+  "alt": [
+   "Julukan Kota Udang dan Kota Delta dimiliki kabupaten ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Hari jadi Kabupaten Sidoarjo diperingati pada tanggal berapa?",
+  "t": "31 Januari 1859",
+  "x": [
+   "1859"
+  ],
+  "alt": [
+   "Kapan hari jadi Kabupaten Sidoarjo?"
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Sidoarjo adalah pemekaran dari kabupaten apa pada tahun 1859?",
+  "t": "Kabupaten Surabaya (sekarang Gresik)",
+  "x": [
+   "Kabupaten Surabaya",
+   "Gresik"
+  ],
+  "alt": [
+   "Kabupaten Sidoarjo dimekarkan dari kabupaten apa pada tahun 1859?"
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Nama kabupaten Sidoarjo pada masa kolonial adalah ...",
+  "t": "Sidokare (Sidokarie)",
+  "x": [
+   "Sidokare",
+   "Sidokarie"
+  ],
+  "alt": [
+   "Sidoarjo dahulu dikenal dengan nama ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Kabupaten Sidoarjo terdiri dari berapa kecamatan?",
+  "t": "18 kecamatan",
+  "x": [
+   "18"
+  ],
+  "alt": [
+   "Jumlah kecamatan di Sidoarjo adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Sidoarjo adalah kabupaten terkecil secara geografis di provinsi mana?",
+  "t": "Jawa Timur",
+  "x": [
+   "Provinsi Jawa Timur"
+  ],
+  "alt": [
+   "Kabupaten terkecil secara geografis di Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Kabupaten terkecil secara geografis di Provinsi Jawa Timur adalah ...",
+  "t": "Sidoarjo",
+  "x": [
+   "Kabupaten Sidoarjo"
+  ],
+  "alt": [
+   "Kabupaten dengan luas wilayah terkecil di Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Kabupaten Sidoarjo berada di sebelah mana Kota Surabaya?",
+  "t": "Selatan",
+  "x": [
+   "sebelah selatan"
+  ],
+  "alt": [
+   "Letak Sidoarjo terhadap Kota Surabaya adalah di ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Bandara Juanda terletak di kecamatan apa di Kabupaten Sidoarjo?",
+  "t": "Sedati",
+  "x": [
+   "Kecamatan Sedati"
+  ],
+  "alt": [
+   "Juanda berada di wilayah kecamatan ..."
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Kawasan metropolitan yang meliputi Surabaya, Sidoarjo, dan Gresik disebut ...",
+  "t": "Gerbangkertosusila",
+  "alt": [
+   "Gerbangkertosusila adalah kawasan metropolitan yang mencakup kota dan kabupaten apa?"
+  ],
+  "c": "geografi",
+  "s": "Kabupaten_Sidoarjo"
+ },
+ {
+  "q": "Apa ibu kota Provinsi Jawa Timur?",
+  "t": "Surabaya",
+  "x": [
+   "Kota Surabaya"
+  ],
+  "alt": [
+   "Ibu kota Jawa Timur adalah ...",
+   "Kota manakah yang menjadi ibu kota Provinsi Jawa Timur?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Surabaya merupakan ibu kota provinsi apa?",
+  "t": "Jawa Timur",
+  "x": [
+   "Provinsi Jawa Timur"
+  ],
+  "alt": [
+   "Kota Surabaya menjadi ibu kota provinsi mana?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jawa Timur terdiri dari berapa kabupaten dan berapa kota?",
+  "t": "29 kabupaten dan 9 kota",
+  "x": [
+   "29 kabupaten, 9 kota"
+  ],
+  "alt": [
+   "Jumlah kabupaten dan kota di Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Berapa jumlah kabupaten di Provinsi Jawa Timur?",
+  "t": "29 kabupaten",
+  "x": [
+   "29"
+  ],
+  "alt": [
+   "Provinsi Jawa Timur memiliki berapa kabupaten?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Berapa jumlah kota di Provinsi Jawa Timur?",
+  "t": "9 kota",
+  "x": [
+   "9",
+   "sembilan"
+  ],
+  "alt": [
+   "Provinsi Jawa Timur memiliki berapa kota?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jumlah kabupaten dan kota di Jawa Timur sebanyak 38, terbanyak di Indonesia. Berapa jumlah kota di dalamnya?",
+  "t": "9 kota",
+  "x": [
+   "9",
+   "sembilan"
+  ],
+  "alt": [
+   "Dari 38 kabupaten/kota di Jawa Timur, ada berapa kota?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Berapa luas wilayah Provinsi Jawa Timur?",
+  "t": "48.033 km²",
+  "x": [
+   "48.033 km2"
+  ],
+  "alt": [
+   "Luas Provinsi Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jawa Timur berbatasan di sebelah utara dengan apa?",
+  "t": "Laut Jawa",
+  "alt": [
+   "Batas utara Provinsi Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jawa Timur berbatasan di sebelah timur dengan apa?",
+  "t": "Selat Bali",
+  "alt": [
+   "Batas timur Provinsi Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jawa Timur berbatasan di sebelah selatan dengan apa?",
+  "t": "Samudra Hindia",
+  "alt": [
+   "Batas selatan Provinsi Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jawa Timur berbatasan di sebelah barat dengan provinsi apa?",
+  "t": "Jawa Tengah",
+  "x": [
+   "Provinsi Jawa Tengah"
+  ],
+  "alt": [
+   "Batas barat Provinsi Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Siapa gubernur pertama Jawa Timur?",
+  "t": "R. Soerjo",
+  "x": [
+   "Raden Soerjo",
+   "R. Suryo",
+   "Soerjo"
+  ],
+  "alt": [
+   "Gubernur pertama Provinsi Jawa Timur yang juga pahlawan nasional adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Apa motto Provinsi Jawa Timur?",
+  "t": "Jer Basuki Mawa Beya",
+  "alt": [
+   "Motto Jawa Timur yang berarti keberhasilan membutuhkan pengorbanan adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Jer Basuki Mawa Beya adalah motto provinsi apa?",
+  "t": "Jawa Timur",
+  "x": [
+   "Provinsi Jawa Timur"
+  ],
+  "alt": [
+   "Motto \"Jer Basuki Mawa Beya\" dimiliki oleh provinsi ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Salah satu julukan Jawa Timur yang merujuk pada kerajaan besar adalah ...",
+  "t": "Bumi Majapahit",
+  "x": [
+   "United Color of Java"
+  ],
+  "alt": [
+   "Julukan Jawa Timur selain United Color of Java adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Provinsi Jawa Timur dibentuk berdasarkan undang-undang apa pada tahun 1950?",
+  "t": "Undang-Undang Nomor 2 Tahun 1950",
+  "x": [
+   "UU Nomor 2 Tahun 1950",
+   "UU No. 2 Tahun 1950"
+  ],
+  "alt": [
+   "Dasar hukum pembentukan Provinsi Jawa Timur tahun 1950 adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Hari jadi Provinsi Jawa Timur diperingati pada tanggal berapa?",
+  "t": "12 Oktober 1945",
+  "x": [
+   "12 Oktober"
+  ],
+  "alt": [
+   "Kapan hari jadi Provinsi Jawa Timur?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Pelabuhan utama di Jawa Timur yang berada di Surabaya adalah ...",
+  "t": "Pelabuhan Tanjung Perak",
+  "x": [
+   "Tanjung Perak"
+  ],
+  "alt": [
+   "Pelabuhan utama Provinsi Jawa Timur adalah ..."
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Wilayah metropolitan yang mencakup Surabaya, Sidoarjo, dan Gresik di Jawa Timur disebut ...",
+  "t": "Gerbangkertosusila",
+  "alt": [
+   "Apa sebutan kawasan perkotaan megalopolitan Surabaya-Sidoarjo-Gresik?"
+  ],
+  "c": "geografi",
+  "s": "Jawa_Timur"
+ },
+ {
+  "q": "Kampung Ampel di Surabaya dikenal sebagai perkampungan komunitas apa?",
+  "t": "Orang Arab",
+  "x": [
+   "Kampung Arab",
+   "komunitas Arab"
+  ],
+  "alt": [
+   "Kawasan Ampel di Surabaya merupakan permukiman etnis apa?"
+  ],
+  "c": "budaya",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Perkampungan Arab di Surabaya terletak di kawasan apa?",
+  "t": "Ampel (Semampir)",
+  "x": [
+   "Kampung Ampel",
+   "Ampel"
+  ],
+  "alt": [
+   "Kampung Arab Surabaya berada di kelurahan atau kampung mana?"
+  ],
+  "c": "budaya",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Kecamatan tempat Wisata Religi Sunan Ampel dan Masjid Agung Ampel berada adalah ...",
+  "t": "Semampir",
+  "x": [
+   "Kecamatan Semampir"
+  ],
+  "alt": [
+   "Wisata religi Sunan Ampel terletak di kecamatan mana?"
+  ],
+  "c": "budaya",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Tokoh pergerakan nasional dari Kampung Ampel yang disebut dalam sumber adalah Abdurrahman Baswedan dan ...",
+  "t": "KH Mas Mansoer",
+  "x": [
+   "KH. Mas Mansyur",
+   "Mas Mansoer"
+  ],
+  "alt": [
+   "Selain Abdurrahman Baswedan, tokoh pergerakan dari Kampung Ampel adalah ..."
+  ],
+  "c": "budaya",
+  "s": "Semampir__Surabaya"
+ },
+ {
+  "q": "Sebagian besar orang Arab-Indonesia berasal dari wilayah mana di Yaman?",
+  "t": "Hadramaut",
+  "x": [
+   "Hadhramaut"
+  ],
+  "alt": [
+   "Koloni Arab di Indonesia berasal terutama dari daerah apa di Yaman?"
+  ],
+  "c": "budaya",
+  "s": "Orang_Arab_Indonesia"
+ },
+ {
+  "q": "Di kota Surabaya, perkampungan Arab terdapat di kawasan mana di Indonesia?",
+  "t": "Ampel",
+  "alt": [
+   "Perkampungan Arab di Kota Surabaya berada di ..."
+  ],
+  "c": "budaya",
+  "s": "Orang_Arab_Indonesia"
+ },
+ {
+  "q": "Di Kabupaten Gresik, perkampungan Arab berada di kawasan mana?",
+  "t": "Gapura",
+  "alt": [
+   "Kampung Arab di Gresik berada di ..."
+  ],
+  "c": "budaya",
+  "s": "Orang_Arab_Indonesia"
+ },
+ {
+  "q": "Raden Patah, sultan pertama Demak, adalah murid dan menantu tokoh siapa?",
+  "t": "Sunan Ampel",
+  "alt": [
+   "Sultan Demak pertama, Raden Patah, adalah murid dan menantu ..."
+  ],
+  "c": "budaya",
+  "s": "Orang_Arab_Indonesia"
+ },
+ {
+  "q": "Reruntuhan kuno di Lakarsantri yang diduga petilasan Raden Patah, yang pernah berguru kepada tokoh di Surabaya siapa?",
+  "t": "Sunan Ampel",
+  "alt": [
+   "Raden Patah pernah berguru kepada siapa di Surabaya?"
+  ],
+  "c": "budaya",
+  "s": "Lakarsantri__Surabaya"
+ }
+]

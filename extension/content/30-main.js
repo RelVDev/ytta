@@ -1,5 +1,6 @@
 "use strict";
 
+/* Secara default hanya meminta dan menampilkan saran; input langsung ke Google Forms (pilihan ganda, esai, dll.) hanya boleh berjalan saat mode manual diaktifkan pengguna. */
 (function initMain(global) {
   const { api, getSettings, sendMessage } = global.FormHelperUtils;
   const controls = new WeakMap();
@@ -57,6 +58,7 @@
       if (question.type === "unsupported_file_upload") throw new Error("Soal unggah file belum didukung.");
       if (question.type === "dropdown" && !question.options.length) throw new Error("Pilihan dropdown belum terbaca. Coba buka daftar pilihan lalu tanya lagi.");
       const settings = await getSettings();
+      if (!settings.dataConsentAccepted) throw new Error("Buka pengaturan dan setujui pemrosesan data soal untuk menggunakan saran AI.");
       if (isHebatQuizPage()) {
         question = typeof global.FormHelperParser.prepareHebatQuestionAsync === "function"
           ? await global.FormHelperParser.prepareHebatQuestionAsync(control.block, question)
@@ -64,7 +66,6 @@
       } else if (typeof global.FormHelperParser.prepareGoogleQuestionAsync === "function") {
         question = await global.FormHelperParser.prepareGoogleQuestionAsync(control.block, question);
       }
-      if (!settings.dataConsentAccepted) throw new Error("Buka pengaturan dan setujui pemrosesan data soal untuk menggunakan saran AI.");
       control.sentRequest = true;
       const response = await sendMessage({
         type: "ANSWER",
@@ -95,10 +96,14 @@
         }
         throw error;
       }
+      const googleFillAvailable = !isHebatQuizPage() && settings.directFill === true
+        && global.FormHelperFill && global.FormHelperFill.canFill(question.type);
       control.showAnswer(response.result, question.type, {
-        pembahasanMode: settings.pembahasanMode === true
+        pembahasanMode: settings.pembahasanMode === true,
+        onFill: googleFillAvailable ? () => runDirectFill(control, response.result.answer) : null
       });
       control.setState("done");
+      if (googleFillAvailable) await runDirectFill(control, response.result.answer);
     } catch (error) {
       if (control.requestId !== requestId) return;
       control.showMessage(friendlyError(error), true);
@@ -107,6 +112,23 @@
       clearTimeout(pendingNotice);
       if (control.requestId === requestId) control.requestId = null;
       control.sentRequest = false;
+    }
+  }
+
+  // Pengisian langsung hanya Google Forms dan hanya bila pengguna mengaktifkannya (pengaturan `directFill`).
+  // Pengaturan dibaca ulang saat eksekusi supaya mematikan toggle langsung berlaku.
+  async function runDirectFill(control, answer) {
+    try {
+      const settings = await getSettings();
+      if (isHebatQuizPage() || settings.directFill !== true) {
+        control.setFillStatus({ ok: false, message: "Isi langsung tidak aktif." });
+        return;
+      }
+      control.setFillStatus({ ok: null, message: "Mengisi ke form…" });
+      const fillResult = await global.FormHelperFill.fillAnswer(control.block, answer);
+      if (control.block.isConnected) control.setFillStatus(fillResult);
+    } catch (error) {
+      control.setFillStatus({ ok: false, message: `Pengisian gagal: ${error && error.message || "kesalahan tak dikenal"}` });
     }
   }
 

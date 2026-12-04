@@ -15,7 +15,7 @@ Ekstensi browser untuk ponsel. Saat pengguna membuka Google Forms atau kuis di H
 3. API memakai model utama yang dipilih, **Harbor** atau **Groq GPT-OSS 120B**. Harbor menjadi fallback setelah GPT-OSS, lalu Gemini AI Studio menjadi fallback opsional.
 4. Jawaban ditampilkan **tepat di bawah soal**, target ±3 detik, contoh: `D. CH3COOH`.
 
-Ekstensi **tidak mengisi form otomatis**. Ia hanya menampilkan jawaban saran. Pada Moodle HEBAT, ekstensi tidak mencegat submit/navigasi kuis dan tidak mengirim request `processattempt.php`.
+Secara default, ekstensi **hanya menampilkan jawaban saran**. Pengisian langsung ke input Google Forms (pilihan ganda, kotak centang, dropdown, isian singkat, esai/paragraf, maupun tipe soal lainnya) hanya diperbolehkan dan berjalan **ketika pengguna mengaktifkannya secara manual**. Pada Moodle HEBAT, ekstensi tetap hanya menampilkan saran, tidak mengubah jawaban kuis, tidak mencegat submit/navigasi kuis, dan tidak mengirim request `processattempt.php`.
 
 ### Batasan penggunaan (wajib dipatuhi)
 
@@ -119,6 +119,7 @@ form-helper/
 │  │  ├─ 00-utils.js
 │  │  ├─ 10-parser.js          # DOM Google Forms → objek soal
 │  │  ├─ 20-ui.js              # tombol & panel jawaban
+│  │  ├─ 25-fill.js            # isi langsung ke Google Forms (hanya bila diaktifkan manual)
 │  │  ├─ 30-main.js            # observer, orkestrasi
 │  │  └─ styles.css
 │  └─ icons/                    # ikon ekstensi (opsional)
@@ -167,7 +168,7 @@ X-Client-Token: <token statis dari env CLIENT_TOKEN>
 {
   "lang": "id",
   "models": {
-    "harbor": "qwen3.8-flash:free",
+    "harbor": "deepseek-v4.1-flash",
     "gemini": "gemini-3.8-flash",
     "groqAnswer": "openai/gpt-oss-120b",
     "groqOcr": "qwen/qwen3.8-27b"
@@ -207,7 +208,7 @@ Aturan:
 - `images[]`: pakai `base64` bila ekstensi berhasil mengambil gambar; jika tidak, kirim `url` saja dan server mencoba mengambilnya (lihat §8).
 - `files[]`: opsional; maksimal dua lampiran lokal PDF/teks, masing-masing ≤500 KB. Hanya diterima untuk `claude-haiku-5.5` melalui Harbor. Jangan mengambil tautan file dari Moodle.
 - `models.harbor`, `models.gemini`, `models.groqAnswer`, dan `models.groqOcr` opsional; jika diberikan harus cocok dengan allowlist §7. `answerProvider` memilih Harbor atau Groq GPT-OSS. `imageToText` menyalakan OCR Qwen; `disableGemini` mematikan fallback Gemini. Field `onlyHarbor` tetap diterima untuk kompatibilitas versi ekstensi lama.
-- Batas: payload ≤ **3,5 MB** total (batas body Vercel ±4,5 MB), maksimal **4 gambar** dan **2 file** per soal.
+- Batas: payload ≤ **3,5 MB** total (batas body Vercel ±4,5 MB), maksimal **6 gambar** (5 opsi bergambar + 1 gambar soal) dan **2 file** per soal.
 
 **Response sukses (200)**
 ```json
@@ -262,13 +263,12 @@ Model yang tersedia untuk pilihan manual:
 
 | Provider | ID model |
 |---|---|
-| Harbor utama | `qwen3.8-flash:free` |
-| Harbor | `deepseek-v4.1-flash:free` |
-| Harbor | `mimo-v2.6-flash:free` |
+| Harbor utama | `deepseek-v4.1-flash` |
+| Harbor | `deepseek-v4.1-flash-1017` |
+| Harbor | `muse-ember` |
+| Harbor | `minimax-m3.1-flash` |
 | Harbor | `glm-5.3-flash` |
-| Harbor | `glm-5.3-flashx` |
 | Harbor | `gpt-6-luna` |
-| Harbor | `gpt-6-luna-fast` |
 | Harbor | `qwen3.8-flash` |
 | Harbor | `claude-haiku-5.5` (teks, gambar, PDF/file teks) |
 | Gemini fallback | `gemini-3.5-flash-lite` |
@@ -282,10 +282,9 @@ Ketentuan:
 - Model Claude Haiku menggunakan endpoint Anthropic-compatible Harbor `/v1/messages`; provider Harbor lain menggunakan `/v1/chat/completions`. Lampiran PDF/TXT/MD/CSV diterima hanya untuk Haiku, dipilih lokal oleh pengguna, dan dibatasi dua file 500 KB per file. Backend tidak mengambil tautan file dari Moodle.
 
 - Environment `HARBOR_MODEL`, `GEMINI_MODEL`, `GROQ_OCR_MODEL`, dan `GROQ_ANSWER_MODEL` menjadi default. Ekstensi mengirim pilihan provider dan model; backend menerima hanya ID allowlist di atas.
-- Route MiMo `mimo-v2.6-flash:free` saat ini hanya menerima teks. Jika dipilih tanpa OCR pada soal bergambar, Harbor dicoba tanpa gambar dan UI memberi peringatan; provider fallback yang mendukung gambar masih dapat memprosesnya.
-- GPT-6 Luna Fast saat ini hanya menerima teks. GLM 5.3 Flash, GLM 5.3 FlashX, GPT-6 Luna, dan Qwen3.8 Flash menerima gambar melalui route Harbor.
+- Allowlist di `lib/constants.js` adalah sumber kebenaran daftar model; tabel di atas mengikutinya. Semua model Harbor diperlakukan menerima gambar. Bila sebuah model menolak bagian gambar (HTTP 400/413/415/422), API tidak gagal total: ia lanjut ke provider berikutnya (Gemini, bila aktif, dengan gambar) lalu terakhir Harbor tanpa gambar dengan `warning: "IMAGE_UNAVAILABLE"`.
 - Harbor menjadi provider utama secara default. Jika Groq GPT-OSS dipilih sebagai utama, Harbor dicoba sebagai fallback. Kegagalan jaringan, timeout, HTTP 408/429/5xx, dan output jawaban yang tidak valid dapat memicu provider berikutnya; error autentikasi langsung dilaporkan.
-- OCR Groq Qwen adalah opsi terpisah. Saat aktif, Qwen menyalin gambar menjadi teks bersih sebelum dikirim ke model jawaban. Qwen memproses maksimal tiga gambar per permintaan, sehingga empat gambar dibagi menjadi beberapa kelompok paralel. Jika OCR gagal, backend kembali mencoba gambar langsung dengan model jawaban yang mendukungnya.
+- OCR Groq Qwen adalah opsi terpisah. Saat aktif, Qwen menyalin gambar menjadi teks bersih sebelum dikirim ke model jawaban. Qwen memproses maksimal tiga gambar per permintaan, sehingga lebih dari tiga gambar dibagi menjadi beberapa kelompok paralel. Jika OCR gagal, backend kembali mencoba gambar langsung dengan model jawaban yang mendukungnya.
 - GPT-OSS 120B hanya menerima teks. Jika dipilih pada soal bergambar dan OCR tidak aktif/gagal, GPT-OSS dilewati; Harbor dan Gemini (bila aktif) menjadi jalur jawaban.
 - Harbor, Groq GPT-OSS, dan Gemini mengirim prompt untuk menghasilkan objek JSON. Respons dinormalisasi di server sebelum dikirim ke ekstensi.
 - Gunakan temperatur rendah dan thinking minimal di Gemini. Batasi output untuk soal biasa; sediakan output lebih panjang untuk mode esai/paragraf. Retry Gemini paling banyak satu kali untuk 429/5xx.
@@ -311,20 +310,22 @@ Ketentuan:
 
 Urutan strategi:
 
-1. **Content script** mengumpulkan semua `<img>` yang relevan (lihat §9) dan mengirim URL ke background.
-2. **Background** mengambil gambar dengan `fetch(url, { credentials: "include" })` (butuh `host_permissions` untuk `*.googleusercontent.com`, `*.ggpht.com`, `*.gstatic.com`) → `blob` → base64.
-   - Batas ukuran per gambar ≈ 1,5 MB. Jika lebih besar, jangan kirim base64; kirim `url` saja.
+1. **Content script** mengumpulkan semua `<img>` yang relevan (lihat §9). Untuk Google Forms ia lebih dulu mencoba membaca gambar yang sudah dimuat: canvas (gambar `docs.google.com/forms-images-rt/` same-origin) atau `fetch` CORS ke CDN Google (`*.googleusercontent.com`, `*.ggpht.com`, `*.gstatic.com`, yang mengizinkan origin `docs.google.com`). Total base64 per soal ≤ ±1,8 MB. Yang gagal dikirim sebagai URL ke background.
+2. **Background** mengambil gambar yang masih berupa URL dengan `fetch(url, { credentials: "include" })` (butuh `host_permissions` untuk `*.googleusercontent.com`, `*.ggpht.com`, `*.gstatic.com`) → `blob` → base64.
+   - Batas ukuran per gambar ≈ 1,5 MB dan total base64 per soal ≈ 2,4 MB (agar payload < 3,5 MB). Jika lebih besar, jangan kirim base64; kirim `url` saja.
    - Ambil `mimeType` dari `blob.type`; hanya terima `image/png`, `image/jpeg`, `image/webp`, `image/gif`.
 3. **Fallback server** (`lib/images.js`): jika hanya ada `url`, server mengambil gambar dengan:
    - Terima URL HTTPS dari host publik; resolve DNS, tolak alamat privat, pin koneksi ke alamat publik hasil resolusi, validasi redirect, ukuran, dan tipe konten untuk mencegah SSRF.
    - HTTPS saja, batas 4 MB, timeout 5 dtk, validasi `content-type`.
-4. Jika toggle OCR aktif, API mengirim gambar ke Groq Qwen 3.8 27B terlebih dahulu untuk menyalin angka, rumus, tabel, dan label diagram menjadi teks; hasil OCR lalu dimasukkan ke prompt model jawaban. Maksimal 3 gambar per permintaan Qwen; kelompokkan bila soal memiliki 4 gambar.
+   - Kirim header `User-Agent` dan `Accept` pada setiap hop. Tanpa `User-Agent`, `docs.google.com/forms-images-rt/` membalas 302 ke URL `lh7-rt.googleusercontent.com/rd-forms-images-rt/...` yang selalu HTTP 400 (terverifikasi), sehingga fallback server tidak pernah berhasil.
+4. Jika toggle OCR aktif, API mengirim gambar ke Groq Qwen 3.8 27B terlebih dahulu untuk menyalin angka, rumus, tabel, dan label diagram menjadi teks; hasil OCR lalu dimasukkan ke prompt model jawaban. Maksimal 3 gambar per permintaan Qwen; kelompokkan bila soal memiliki lebih dari 3 gambar.
 5. Jika OCR gagal, API kembali memakai gambar langsung pada model yang mendukungnya. Bila gambar tidak tersedia, API tetap menjawab dari teks dan menambahkan `warning: "IMAGE_UNAVAILABLE"` di response; UI menampilkan peringatan kecil.
 
 Deteksi gambar di parser:
 - **Gambar soal:** `<img>` di blok soal yang **bukan** bagian dari elemen opsi.
-- **Gambar opsi:** `<img>` di dalam elemen opsi. Kirim sebagai `options[i].image`.
-- Abaikan ikon/dekorasi: lebar/tinggi tampil < 40 px, atau `src` berupa `data:` SVG kecil.
+- **Gambar opsi:** `<img>` di dalam elemen opsi **atau di dalam `<label>` yang membungkus kontrol opsi**. Di DOM asli Google Forms gambar opsi adalah saudara `[role=radio]` di dalam `<label>`, bukan keturunannya. Kirim sebagai `options[i].image`.
+- Abaikan ikon/dekorasi: lebar/tinggi tampil < 40 px (hanya bila sudah terukur; ukuran 0 berarti belum dimuat/disembunyikan dan gambar tidak dibuang), atau `src` berupa `data:` SVG kecil.
+- Opsi placeholder dropdown ("Choose"/"Pilih", `data-value=""`) tidak dianggap pilihan.
 - Lewati `<img>` yang masih lazy (cek `complete`/`naturalWidth`; jika belum, tunggu sampai 1 dtk).
 
 ---
@@ -350,7 +351,7 @@ Deteksi gambar di parser:
   "background": { "service_worker": "background.js" },
   "content_scripts": [{
     "matches": ["https://docs.google.com/forms/*", "https://hebat.elearning.unair.ac.id/mod/quiz/attempt.php*"],
-    "js": ["content/00-utils.js", "content/10-parser.js", "content/20-ui.js", "content/30-main.js"],
+    "js": ["content/00-utils.js", "content/10-parser.js", "content/20-ui.js", "content/25-fill.js", "content/30-main.js"],
     "css": ["content/styles.css"],
     "run_at": "document_idle"
   }],
@@ -401,7 +402,8 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
   - Animasi muncul halus ≤ 200 ms
 - Mode gelap mengikuti `prefers-color-scheme`.
 - Pesan galat ramah: "Koneksi gagal, coba lagi", "Terlalu banyak permintaan, tunggu sebentar", "Tipe soal ini belum didukung".
-- **Dilarang** mengklik/mengisi/mengubah nilai input form oleh ekstensi.
+- Secara default, ekstensi tidak mengubah/mengisi input form; pengisian langsung ke input Google Forms (pilihan ganda, kotak centang, dropdown, isian singkat, esai/paragraf, dsb.) **hanya boleh** berjalan ketika diaktifkan secara manual oleh pengguna. Pada Moodle HEBAT, ekstensi dilarang mengubah/mengisi nilai input form.
+- **Isi langsung (`content/25-fill.js`)**: pengaturan `directFill`, default `false`, hanya diubah pengguna (checkbox di panel pengaturan Google Forms atau item menu **Isi langsung** di menu Bantuan). Saat aktif, setelah saran muncul `30-main.js` memanggil `FormHelperFill.fillAnswer(block, answer)`; panel menampilkan status (`✓ Terisi ke form` / `⚠ alasan`) dan tombol **Isi ke form**. Aturan keras: (1) tidak pernah di HEBAT/Moodle (dicek di `handleAsk`, `runDirectFill`, dan `fillAnswer`; opsi disembunyikan dan tidak disimpan dari HEBAT); (2) pengaturan dibaca ulang saat eksekusi sehingga mematikan toggle langsung berlaku; (3) tidak menekan tombol Berikutnya/Kembali/Kirim dan tidak memanipulasi navigasi; (4) opsi *Lainnya* tidak diisi otomatis; (5) hasil diverifikasi dari keadaan DOM, tanpa pura-pura sukses; (6) tanpa penyamaran atau anti-deteksi. Teknik per tipe yang terverifikasi di Google Forms sungguhan: teks/paragraf = set `value` + event `input`/`change`; radio/kotak centang = satu `click()` lalu cek `aria-checked`; dropdown = klik opsi yang sedang terpilih untuk membuka daftar (klik pada elemen listbox tidak membukanya; rangkaian pointer/mouse + click membuka lalu menutup lagi), cari ulang opsi karena Google membuat ulang elemennya, klik opsi target, cek `aria-selected`.
 
 ### 9.3 Background (`background.js`)
 
@@ -431,7 +433,7 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
   TOKENHARBOR_API_KEY=
   GEMINI_API_KEY=
   GROQ_API_KEY=
-  HARBOR_MODEL=qwen3.8-flash:free
+  HARBOR_MODEL=deepseek-v4.1-flash
   GEMINI_MODEL=gemini-3.8-flash
   GROQ_ANSWER_MODEL=openai/gpt-oss-120b
   GROQ_OCR_MODEL=qwen/qwen3.8-27b
@@ -539,6 +541,22 @@ Taktik:
 - [x] Tulis panduan pemasangan singkat di README
 - [ ] (Opsional) Cadangan untuk browser berbasis Chromium: zip folder `extension/` dan catat cara muat manual
 
+### Fase 7 — Perbaikan gambar & isi langsung Google Forms
+- [x] Audit DOM asli Google Forms (render Chromium) dan simpan potongannya sebagai fixture (`tests/fixtures/gforms-real.html`)
+- [x] Perbaiki gambar: gambar opsi (saudara `[role=radio]`) → opsi yang benar; placeholder dropdown "Choose"; ukuran 0 tidak membuang gambar; batas 6 gambar; tangkap gambar di content script (canvas / fetch CORS); anggaran total base64 di background
+- [x] Perbaiki server: `User-Agent`/`Accept` saat mengunduh gambar (Google 302 → 400 tanpa header); Harbor yang menolak gambar tidak lagi menggagalkan permintaan
+- [x] `25-fill.js` + pengaturan `directFill` (default mati), menu **Isi langsung**, status & tombol **Isi ke form** di panel; tidak aktif di HEBAT
+- [x] Verifikasi E2E di Chromium pada form uji: isian teks, dropdown, radio (tercatat di `FormData` Google); default mati tidak mengubah form
+- [ ] Verifikasi di Google Forms sungguhan untuk kotak centang, paragraf, skala linier, kisi, tanggal, waktu (belum ada form uji berisi tipe tersebut)
+
+### Fase 8 — DB pengetahuan (UNAIR/FST, Surabaya, psikotes)
+- [x] Kumpulkan sumber publik lewat Chromium (id.wikipedia, unair.ac.id) dengan jeda antar halaman; `fst.unair.ac.id` memblokir akses otomatis (WAF 468) → tidak diakses/tidak ditembus
+- [x] Entri bergaya `{q, t, x?, alt?, c?}` dikurasi di `db-pengetahuan/*.json`, dibangun ke `extension/db/{unair,surabaya,psikotes}.json` lewat `npm run build:knowledge` (membuang duplikat, jawaban yang bocor di soal, dan paraphrase dengan angka berbeda)
+- [x] `db-match.js`: indeks token per DB (WeakMap), mode `kind:"knowledge"` (alias singkatan, stem ringan, penjangkaran ke opsi, token umum tidak cukup sebagai bukti), paraphrase `alt` dan jawaban alternatif `x`
+- [x] `series-solver.js` untuk deret angka/huruf (DB dengan `series:true`); opsi DB `pengetahuan` menggabungkan ketiganya di memori
+- [x] Tes: `tests/series-solver.test.js`, `tests/knowledge-db.test.js` (struktur, self-match, tanpa false positive pada soal fisika)
+- [ ] Verifikasi sampel entri DB terhadap sumber oleh manusia; fakta FST terbatas karena situs FST tidak dapat dibaca otomatis
+
 ---
 
 ## 14. Checklist Penerimaan Akhir
@@ -551,7 +569,8 @@ Taktik:
 - [ ] Jawaban esai pada HEBAT dan Google Forms mengikuti panjang soal dan tidak dipotong menjadi tiga kalimat
 - [ ] Soal bergambar dan opsi bergambar terkirim dan terjawab
 - [ ] Waktu rata-rata ≤ ±3 dtk pada soal teks saat warm
-- [ ] Ekstensi tidak pernah mengubah/mengisi input form
+- [ ] Secara default ekstensi tidak mengubah/mengisi input form; input langsung pada Google Forms (pilihan ganda, esai, dll.) hanya aktif saat diaktifkan secara manual oleh pengguna (HEBAT tetap saran saja)
+- [ ] Isi langsung tidak pernah menekan Berikutnya/Kembali/Kirim dan tidak pernah aktif di HEBAT, termasuk setelah menyimpan pengaturan dari HEBAT
 - [ ] API key tidak ada di repo/ekstensi/log; token salah → 401
 - [ ] Payload terlalu besar / URL gambar bukan HTTPS atau mengarah ke jaringan privat → ditolak
 - [ ] Toggle di panel pengaturan benar-benar mematikan tombol soal

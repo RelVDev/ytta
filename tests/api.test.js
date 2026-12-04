@@ -266,3 +266,81 @@ test("jawaban essay melewati API secara utuh dan memakai batas output lebih besa
     if (previous.gemini === undefined) delete process.env.GEMINI_API_KEY; else process.env.GEMINI_API_KEY = previous.gemini;
   }
 });
+
+function envGuard() {
+  const previous = { fetch: global.fetch, token: process.env.CLIENT_TOKEN, harbor: process.env.TOKENHARBOR_API_KEY, gemini: process.env.GEMINI_API_KEY, info: console.info };
+  process.env.CLIENT_TOKEN = "test-client-token";
+  process.env.TOKENHARBOR_API_KEY = "test-harbor-key";
+  process.env.GEMINI_API_KEY = "test-gemini-key";
+  console.info = () => {};
+  return () => {
+    global.fetch = previous.fetch;
+    console.info = previous.info;
+    if (previous.token === undefined) delete process.env.CLIENT_TOKEN; else process.env.CLIENT_TOKEN = previous.token;
+    if (previous.harbor === undefined) delete process.env.TOKENHARBOR_API_KEY; else process.env.TOKENHARBOR_API_KEY = previous.harbor;
+    if (previous.gemini === undefined) delete process.env.GEMINI_API_KEY; else process.env.GEMINI_API_KEY = previous.gemini;
+  };
+}
+
+const geminiAnswer = () => providerResponse(200, {
+  steps: [{ type: "model_output", content: [{ type: "text", text: JSON.stringify({ keys: ["D"], texts: ["CH3COOH"], rows: [], confidence: 0.9, explanation: "Dari gambar." }) }] }]
+});
+
+test("Harbor menolak gambar (HTTP 400) -> Gemini menjawab dengan gambar, bukan gagal total", async () => {
+  const restore = envGuard();
+  const calls = [];
+  global.fetch = async (url, options) => {
+    calls.push({ url: String(url), body: JSON.parse(options.body) });
+    if (String(url).includes("tokenharbor.ai")) return providerResponse(400, { error: { message: "image input is not supported" } });
+    return geminiAnswer();
+  };
+  try {
+    const req = request();
+    req.body.question.images = [{ mimeType: "image/png", base64: "iVBORw0KGgo=" }];
+    const res = fakeResponse();
+    await answerHandler(req, res);
+    assert.equal(res.statusCode, 200);
+    assert.equal(res.body.provider, "gemini");
+    assert.ok(calls[1].body.input.some((part) => part.type === "image"), "Gemini menerima gambar");
+  } finally { restore(); }
+});
+
+test("Harbor menolak gambar dan Gemini dimatikan -> Harbor dicoba lagi tanpa gambar dengan peringatan", async () => {
+  const restore = envGuard();
+  const harborBodies = [];
+  global.fetch = async (_url, options) => {
+    const body = JSON.parse(options.body);
+    harborBodies.push(body);
+    const hasImage = body.messages[1].content.some((part) => part.type === "image_url");
+    if (hasImage) return providerResponse(422, { error: { message: "unprocessable content" } });
+    return providerResponse(200, { choices: [{ message: { content: JSON.stringify({ keys: ["D"], texts: ["CH3COOH"], rows: [], confidence: 0.6, explanation: "Dari teks.", discussion: "" }) } }] });
+  };
+  try {
+    const req = request();
+    req.body.disableGemini = true;
+    req.body.question.images = [{ mimeType: "image/png", base64: "iVBORw0KGgo=" }];
+    const res = fakeResponse();
+    await answerHandler(req, res);
+    assert.equal(res.statusCode, 200);
+    assert.equal(res.body.provider, "harbor");
+    assert.equal(res.body.warning, "IMAGE_UNAVAILABLE");
+    assert.equal(harborBodies.length, 2);
+  } finally { restore(); }
+});
+
+test("kegagalan 400 tanpa gambar tetap tidak diulang (tidak ada retry berlebihan)", async () => {
+  const restore = envGuard();
+  let harborCalls = 0;
+  global.fetch = async (url) => {
+    if (String(url).includes("tokenharbor.ai")) { harborCalls += 1; return providerResponse(400, { error: { message: "bad request" } }); }
+    return geminiAnswer();
+  };
+  try {
+    const req = request();
+    req.body.disableGemini = true;
+    const res = fakeResponse();
+    await answerHandler(req, res);
+    assert.equal(res.statusCode, 502);
+    assert.equal(harborCalls, 1);
+  } finally { restore(); }
+});

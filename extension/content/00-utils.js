@@ -26,6 +26,8 @@
     pembahasanShortcut: "Alt+Shift+P",
     dbModeEnabled: false,
     dbSelected: "fisika",
+    // Pengisian langsung ke Google Forms: default MATI, hanya aktif bila pengguna menyalakannya sendiri.
+    directFill: false,
     dataConsentAccepted: false
   };
 

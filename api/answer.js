@@ -105,7 +105,9 @@ module.exports = async function answer(req, res) {
 
     let answer = null;
     let lastProviderError = null;
-    for (const route of routes) {
+    // routes dapat bertambah saat berjalan (cadangan teks-saja bila model menolak gambar).
+    for (let routeIndex = 0; routeIndex < routes.length; routeIndex += 1) {
+      const route = routes[routeIndex];
       provider = route.provider;
       selectedModel = route.model;
       stage = route.provider;
@@ -116,7 +118,7 @@ module.exports = async function answer(req, res) {
         if (route.provider === "groq") {
           rawOutput = await callGroqAnswer({ ...args, model: route.model, timeoutMs: Math.min(30_000, timeoutBudgetMs) });
         } else if (route.provider === "harbor") {
-          const imagesUnsupported = answerImages.length > 0 && !HARBOR_IMAGE_MODELS.has(route.model);
+          const imagesUnsupported = answerImages.length > 0 && (route.textOnly === true || !HARBOR_IMAGE_MODELS.has(route.model));
           routeImagesUnsupported = imagesUnsupported;
           rawOutput = await callHarbor({
             ...args,
@@ -135,6 +137,14 @@ module.exports = async function answer(req, res) {
       } catch (error) {
         lastProviderError = error;
         if (route.provider === "groq" && error instanceof ProviderError && error.reason === "NOT_CONFIGURED") groqUnavailable = true;
+        // Model teks-saja biasanya menolak bagian gambar dengan HTTP 400/413/415/422. Jangan gagalkan
+        // seluruh permintaan: coba provider berikutnya (mis. Gemini), lalu terakhir Harbor tanpa gambar.
+        const imageRejected = route.provider === "harbor" && !route.textOnly && answerImages.length > 0
+          && error instanceof ProviderError && [400, 413, 415, 422].includes(error.status);
+        if (imageRejected) {
+          routes.push({ provider: "harbor", model: route.model, textOnly: true });
+          continue;
+        }
         const retryableFailure = (error instanceof ProviderError && error.retryable)
           || (error instanceof AppError && error.code === "MODEL_ERROR");
         if (!retryableFailure) throw error;

@@ -59,8 +59,8 @@ test("Google Forms mendukung menu Mode Pembahasan, Mode DB, shortcut dinamis, da
       <div role="listitem" id="q1">
         <div class="geS5n">
           <div role="heading">Tekanan hidrostatis pada kedalaman 5 m?</div>
-          <div role="radio" aria-label="50.000 Pa"></div>
-          <div role="radio" aria-label="100.000 Pa"></div>
+          <div role="radio" aria-label="50.000 Pa" aria-checked="false"></div>
+          <div role="radio" aria-label="100.000 Pa" aria-checked="false"></div>
         </div>
       </div>
     </form>
@@ -169,6 +169,9 @@ test("Google Forms mendukung menu Mode Pembahasan, Mode DB, shortcut dinamis, da
     assert.equal(gformCard.querySelector(".fh-answer-host"), null);
     assert.ok(gformCard.querySelector('[role="heading"]'), "elemen soal Google Forms tetap utuh saat jawaban ditutup");
     assert.equal(formClicks, 0, "klik tutup tidak membocorkan event ke form Google Forms");
+    assert.equal(gformCard.querySelector('[role="radio"]').getAttribute("aria-checked"), "false", "secara default Google Forms tidak mengisi input secara langsung");
+    const settingsText = dom.window.document.getElementById("fh-settings-host").testShadowRoot.textContent;
+    assert.match(settingsText, /diaktifkan manual oleh pengguna/i);
   } finally {
     dom.window.Element.prototype.attachShadow = attachShadow;
     dom.window.close();

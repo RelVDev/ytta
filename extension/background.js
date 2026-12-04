@@ -1,16 +1,24 @@
 "use strict";
 
 if (typeof globalThis.FormHelperDbMatch === "undefined" && typeof importScripts === "function") {
-  importScripts("lib/db-match.js");
+  importScripts("lib/series-solver.js", "lib/db-match.js");
 }
 
 const extensionApi = globalThis.browser || globalThis.chrome;
 const dbCache = new Map();
+// Nilai berupa satu berkas, atau daftar berkas yang digabung di memori (tanpa menggandakan data di paket).
 const DB_FILES = {
-  fisika: "db/fisika.json"
+  fisika: "db/fisika.json",
+  unair: "db/unair.json",
+  surabaya: "db/surabaya.json",
+  psikotes: "db/psikotes.json",
+  pengetahuan: ["db/unair.json", "db/surabaya.json", "db/psikotes.json"]
 };
+const DB_MERGED_NAMES = { pengetahuan: "Pengetahuan (UNAIR, Surabaya, Psikotes)" };
 const IMAGE_HOST = /(^|\.)(googleusercontent\.com|ggpht\.com|gstatic\.com)$/i;
 const MAX_IMAGE_BYTES = 1536 * 1024;
+// Total base64 gambar per soal; server menolak payload > 3,5 MB, jadi sisakan ruang untuk teks/opsi.
+const MAX_TOTAL_IMAGE_BASE64 = 2_400_000;
 const IMAGE_FETCH_TIMEOUT_MS = 8000;
 const activeRequests = new Map();
 const cancelledRequests = new Set();
@@ -86,8 +94,9 @@ async function readImageBlob(response) {
   return new Blob(chunks, { type: response.headers.get("content-type") || "" });
 }
 
-async function convertImage(image) {
+async function convertImage(image, budget) {
   if (!image || image.base64 || !image.url || !isAllowedImageUrl(image.url)) return image;
+  if (budget && budget.used >= MAX_TOTAL_IMAGE_BASE64) return image;
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), IMAGE_FETCH_TIMEOUT_MS);
   try {
@@ -99,7 +108,11 @@ async function convertImage(image) {
     const bytes = new Uint8Array(await blob.arrayBuffer());
     const mimeType = detectImageMimeType(bytes);
     if (!mimeType) return image;
-    return { ...image, mimeType, base64: bytesToBase64(bytes) };
+    const base64 = bytesToBase64(bytes);
+    // Lewati inline bila melebihi anggaran; URL tetap dikirim dan diambil server.
+    if (budget && budget.used + base64.length > MAX_TOTAL_IMAGE_BASE64) return image;
+    if (budget) budget.used += base64.length;
+    return { ...image, mimeType, base64 };
   } catch {
     return image;
   } finally {
@@ -110,18 +123,28 @@ async function convertImage(image) {
 async function prepareQuestionImages(question) {
   const prepared = { ...question };
   let hebatImageSkipped = false;
+  // Gambar yang sudah inline dari content script dihitung lebih dulu terhadap anggaran.
+  const budget = { used: 0 };
+  for (const image of [...(question.images || []), ...(question.options || []).map((option) => option.image)]) {
+    if (image && image.base64) budget.used += image.base64.length;
+  }
   const questionImages = (question.images || []).filter((image) => {
     if (!image?.base64 && isHebatImageUrl(image?.url)) { hebatImageSkipped = true; return false; }
     return true;
   });
-  prepared.images = await Promise.all(questionImages.map(convertImage));
-  prepared.options = await Promise.all((question.options || []).map(async (option) => {
-    if (option.image && !option.image.base64 && isHebatImageUrl(option.image.url)) {
-      hebatImageSkipped = true;
-      return { ...option, image: null };
-    }
-    return { ...option, image: option.image ? await convertImage(option.image) : null };
-  }));
+  // Paralel agar latensi tetap rendah; pengecekan + penambahan anggaran terjadi sinkron sehingga tidak ada race.
+  const [convertedImages, convertedOptions] = await Promise.all([
+    Promise.all(questionImages.map((image) => convertImage(image, budget))),
+    Promise.all((question.options || []).map(async (option) => {
+      if (option.image && !option.image.base64 && isHebatImageUrl(option.image.url)) {
+        hebatImageSkipped = true;
+        return { ...option, image: null };
+      }
+      return { ...option, image: option.image ? await convertImage(option.image, budget) : null };
+    }))
+  ]);
+  prepared.images = convertedImages;
+  prepared.options = convertedOptions;
   if (hebatImageSkipped) prepared.imagesTruncated = true;
   return prepared;
 }
@@ -160,16 +183,31 @@ async function apiFetch(path, options = {}, requestId = "") {
   }
 }
 
-async function getDatabase(dbName) {
-  const relPath = DB_FILES[dbName];
-  if (!relPath) return null;
-  if (dbCache.has(dbName)) return dbCache.get(dbName);
-  const url = extensionApi.runtime.getURL(relPath);
-  const response = await fetch(url);
+async function loadDbFile(relPath) {
+  if (dbCache.has(relPath)) return dbCache.get(relPath);
+  const response = await fetch(extensionApi.runtime.getURL(relPath));
   if (!response.ok) return null;
   const data = await response.json();
-  dbCache.set(dbName, data);
+  dbCache.set(relPath, data);
   return data;
+}
+
+async function getDatabase(dbName) {
+  const source = DB_FILES[dbName];
+  if (!source) return null;
+  if (typeof source === "string") return loadDbFile(source);
+  if (dbCache.has(dbName)) return dbCache.get(dbName);
+  const parts = (await Promise.all(source.map(loadDbFile))).filter(Boolean);
+  if (!parts.length) return null;
+  const merged = {
+    id: dbName,
+    name: DB_MERGED_NAMES[dbName] || dbName,
+    kind: parts.every((part) => part.kind === "knowledge") ? "knowledge" : undefined,
+    series: parts.some((part) => part.series === true),
+    entries: parts.flatMap((part) => part.entries)
+  };
+  dbCache.set(dbName, merged);
+  return merged;
 }
 
 async function sendAnswer(payload, requestId) {

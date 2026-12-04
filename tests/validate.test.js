@@ -68,3 +68,15 @@ test("kode opsi harus huruf tunggal dan opsi gambar tetap diterima", () => {
   image.question.options[0].image.url = "http://cdn.example.org/private.png";
   assert.throws(() => validatePayload(image), { code: "BAD_REQUEST" });
 });
+
+test("soal dengan lima opsi bergambar plus gambar soal (6 gambar) diterima, tujuh ditolak", () => {
+  const png = "iVBORw0KGgo=";
+  const six = validPayload();
+  six.question.images = [{ mimeType: "image/png", base64: png }];
+  six.question.options = ["A", "B", "C", "D", "E"].map((key) => ({ key, text: `Opsi ${key}`, image: { mimeType: "image/png", base64: png } }));
+  assert.equal(validatePayload(six).question.options.filter((option) => option.image).length, 5);
+  const seven = validPayload();
+  seven.question.images = [{ mimeType: "image/png", base64: png }, { mimeType: "image/png", base64: png }];
+  seven.question.options = ["A", "B", "C", "D", "E"].map((key) => ({ key, text: `Opsi ${key}`, image: { mimeType: "image/png", base64: png } }));
+  assert.throws(() => validatePayload(seven), { code: "BAD_REQUEST" });
+});

@@ -23,7 +23,11 @@
     ["groq", "Groq — OpenAI GPT-OSS 120B (teks saja)"]
   ];
   const DB_OPTIONS = [
-    ["fisika", "Fisika Dasar"]
+    ["fisika", "Fisika Dasar"],
+    ["pengetahuan", "Pengetahuan (UNAIR, Surabaya, Psikotes)"],
+    ["unair", "UNAIR & FST"],
+    ["surabaya", "Surabaya (sejarah & tempat)"],
+    ["psikotes", "Psikotes, Penalaran & Pola Bilangan"]
   ];
 
   let settingsActions = null;
@@ -34,6 +38,7 @@
   let cachedPembahasanMode = false;
   let cachedDbModeEnabled = false;
   let cachedDbSelected = DEFAULTS.dbSelected || "fisika";
+  let cachedDirectFill = false;
   let cacheEpoch = 0;
   let toastTimer = null;
 
@@ -88,6 +93,7 @@
       cachedPembahasanMode = settings.pembahasanMode === true;
       cachedDbModeEnabled = settings.dbModeEnabled === true;
       cachedDbSelected = settings.dbSelected || "fisika";
+      cachedDirectFill = settings.directFill === true;
       refreshFooterModeControls();
     }).catch(() => {});
   }
@@ -99,6 +105,7 @@
       if (changes.pembahasanMode) cachedPembahasanMode = changes.pembahasanMode.newValue === true;
       if (changes.dbModeEnabled) cachedDbModeEnabled = changes.dbModeEnabled.newValue === true;
       if (changes.dbSelected) cachedDbSelected = changes.dbSelected.newValue || "fisika";
+      if (changes.directFill) cachedDirectFill = changes.directFill.newValue === true;
       refreshFooterModeControls();
     });
   }
@@ -192,6 +199,7 @@
       addHelpMenuItem(menu, "load-page", "Muat soal halaman ini", settingsActions.loadPage);
       addHelpMenuItem(menu, "model-picker", "Ganti model", () => modelPickerActions?.open());
       addHelpMenuItem(menu, "google-pembahasan", `Pembahasan: ${cachedPembahasanMode ? "ON" : "OFF"}`, () => togglePembahasanMode(true));
+      addHelpMenuItem(menu, "google-direct-fill", `Isi langsung: ${cachedDirectFill ? "ON" : "OFF"}`, () => toggleDirectFill(true));
       addGoogleDbMenuItem(menu);
       addHelpMenuItem(menu, "settings", "Pengaturan Form Helper", settingsActions.openSettings);
     }
@@ -214,6 +222,9 @@
     }
     for (const item of document.querySelectorAll('[data-form-helper-menu-item="google-pembahasan"] span')) {
       setTextIfChanged(item, pembText);
+    }
+    for (const item of document.querySelectorAll('[data-form-helper-menu-item="google-direct-fill"] span')) {
+      setTextIfChanged(item, `Isi langsung: ${cachedDirectFill ? "ON" : "OFF"}`);
     }
     for (const btn of document.querySelectorAll('[data-form-helper-menu-item="hebat-db-toggle"]')) {
       setTextIfChanged(btn, dbText);
@@ -238,6 +249,19 @@
     const panelCheckbox = settingsHost?.shadowRoot?.querySelector("#pembahasanMode");
     if (panelCheckbox) panelCheckbox.checked = next;
     if (announce) showToast(`Mode Pembahasan: ${next ? "Aktif" : "Nonaktif"}`);
+  }
+
+  // Isi langsung hanya untuk Google Forms dan hanya berubah lewat aksi manual pengguna.
+  async function toggleDirectFill(announce = true) {
+    cacheEpoch += 1;
+    const next = !cachedDirectFill;
+    cachedDirectFill = next;
+    refreshFooterModeControls();
+    await api.storage.local.set({ directFill: next });
+    const settingsHost = document.getElementById("fh-settings-host");
+    const panelCheckbox = settingsHost?.shadowRoot?.querySelector("#directFill");
+    if (panelCheckbox) panelCheckbox.checked = next;
+    if (announce) showToast(`Isi langsung: ${next ? "Aktif" : "Nonaktif"}`);
   }
 
   function syncHebatFooterMenu() {
@@ -481,6 +505,10 @@
         </div>
         <p class="note">Klik kotak shortcut lalu tekan kombinasi tombol (wajib memakai Alt, Ctrl, atau Meta) untuk toggle dinamis.</p>
       </div>
+      <div class="group" id="directFillGroup">
+        <label class="toggle"><input id="directFill" type="checkbox"> Isi jawaban langsung ke Google Forms</label>
+        <p class="note">Default mati. Jika Anda aktifkan, saran AI yang muncul otomatis dimasukkan ke kolom soal tersebut (pilihan ganda, kotak centang, dropdown, isian, esai, skala, kisi, tanggal/waktu). Ekstensi tidak menekan Berikutnya/Kirim. Hanya berlaku di Google Forms, tidak pernah di HEBAT. Periksa jawaban sebelum mengirim.</p>
+      </div>
       <div class="group">
         <label class="toggle"><input id="dbModeEnabled" type="checkbox"> Aktifkan Mode DB</label>
         <label for="dbSelected">Pilih Database Soal</label><select id="dbSelected"></select>
@@ -489,7 +517,7 @@
       <label class="consent"><input id="dataConsent" type="checkbox"> Saya memahami bahwa teks dan gambar soal dikirim ke API Vercel. Tergantung pengaturan, data dapat diproses oleh Harbor, Gemini, atau Groq.</label>
       <div class="row"><button class="primary" id="save">Simpan</button><button class="secondary" id="ping">Cek konfigurasi</button><button class="secondary" id="close">Tutup</button></div>
       <div class="status" id="status" role="status" aria-live="polite"></div>
-      <p class="note">Gunakan sesuai aturan dosen/penyelenggara ujian. Ekstensi hanya menampilkan saran dan tidak mengisi jawaban. Isi pertanyaan tidak disimpan di ekstensi atau log server.</p>
+      <p class="note">Gunakan sesuai aturan dosen/penyelenggara ujian. Secara default ekstensi hanya menampilkan saran; input langsung ke Google Forms (pilihan ganda, isian, maupun esai) hanya berjalan jika diaktifkan manual oleh pengguna, sedangkan HEBAT tetap hanya saran. Isi pertanyaan tidak disimpan di ekstensi atau log server.</p>
     `;
     fillModelOptions(panel.querySelector("#harborModel"), HARBOR_MODELS, DEFAULTS.harborModel);
     fillModelOptions(panel.querySelector("#geminiModel"), GEMINI_MODELS, DEFAULTS.geminiModel);
@@ -635,6 +663,8 @@
       panel.querySelector("#geminiModel").disabled = settings.onlyHarbor === true;
       panel.querySelector("#pembahasanMode").checked = settings.pembahasanMode === true;
       panel.querySelector("#pembahasanShortcut").value = settings.pembahasanShortcut || "Alt+Shift+P";
+      panel.querySelector("#directFill").checked = settings.directFill === true;
+      panel.querySelector("#directFillGroup").hidden = isHebatHost();
       panel.querySelector("#dbModeEnabled").checked = settings.dbModeEnabled === true;
       panel.querySelector("#dbSelected").value = settings.dbSelected || "fisika";
       panel.querySelector("#dbSelected").disabled = settings.dbModeEnabled !== true;
@@ -684,6 +714,9 @@
         dbSelected: panel.querySelector("#dbSelected").value,
         dataConsentAccepted: panel.querySelector("#dataConsent").checked
       };
+      // Penyimpanan dipakai bersama Google Forms dan HEBAT: dari HEBAT jangan menyentuh directFill
+      // (grup pengaturannya disembunyikan di sana) agar pilihan pengguna di Google Forms tidak ter-reset.
+      if (!isHebatHost()) values.directFill = panel.querySelector("#directFill").checked;
       if (values.enabled && !values.dataConsentAccepted) {
         setStatus("Setujui pemrosesan teks dan gambar soal sebelum mengaktifkan saran.", true);
         return false;
@@ -703,6 +736,7 @@
         cachedPembahasanMode = values.pembahasanMode;
         cachedDbModeEnabled = values.dbModeEnabled;
         cachedDbSelected = values.dbSelected;
+        if (!isHebatHost()) cachedDirectFill = values.directFill;
         refreshFooterModeControls();
         if (!quiet) setStatus("Pengaturan tersimpan.");
         global.FormHelperMain && global.FormHelperMain.refresh();
@@ -934,6 +968,16 @@
       removePanel() {
         if (control.panel) control.panel.remove();
         control.panel = null;
+        control.fillStatusEl = null;
+      },
+      // Menampilkan hasil pengisian langsung (hanya dipakai di Google Forms saat "Isi langsung" aktif).
+      setFillStatus(status) {
+        const el = control.fillStatusEl;
+        if (!el || !el.isConnected) return;
+        el.hidden = false;
+        el.className = `fillstatus${status.ok === true ? " ok" : status.ok === false ? " bad" : ""}`;
+        el.textContent = status.ok === true ? `✓ ${status.message}` : status.ok === false ? `⚠ ${status.message}` : status.message;
+        if (control.fillButton) control.fillButton.disabled = status.ok === null;
       },
       showMessage(message, isError, onClose) {
         control.removePanel();
@@ -980,6 +1024,11 @@
           .disc-body{white-space:pre-wrap}
           .disc-final{margin-top:3px;font-weight:700}
           .warning{color:#9a4d00;font-size:12px;margin-top:6px;font-weight:500}
+          .fillstatus{margin-top:8px;font-size:12px;font-weight:600}
+          .fillstatus[hidden]{display:none}
+          .fillstatus.ok{color:#137333}
+          .fillstatus.bad{color:#b3261e}
+          .top-actions button[disabled]{opacity:.55;cursor:default}
         `);
         const card = document.createElement("div"); card.className = "card";
         const topBar = document.createElement("div"); topBar.className = "top-bar";
@@ -1025,6 +1074,18 @@
           panelHost.remove();
           control.panel = null;
         });
+        control.fillButton = null;
+        if (typeof options?.onFill === "function") {
+          const fill = document.createElement("button"); fill.type = "button"; fill.textContent = "Isi ke form";
+          fill.title = "Masukkan jawaban saran ke kolom soal ini";
+          fill.addEventListener("click", async (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            await options.onFill();
+          });
+          control.fillButton = fill;
+          topActions.append(fill);
+        }
         topActions.append(copy, close);
         topBar.append(badge, topActions);
         card.append(topBar);
@@ -1073,6 +1134,14 @@
         for (const code of warningCodes) {
           if (!warningMessages[code]) continue;
           const warning = document.createElement("div"); warning.className = "warning"; warning.textContent = warningMessages[code]; card.append(warning);
+        }
+        if (typeof options?.onFill === "function") {
+          const fillStatus = document.createElement("div");
+          fillStatus.className = "fillstatus";
+          fillStatus.hidden = true;
+          fillStatus.setAttribute("role", "status");
+          card.append(fillStatus);
+          control.fillStatusEl = fillStatus;
         }
         panelRoot.append(card);
         mountAnswerHost(block, panelHost, platform);

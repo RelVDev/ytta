@@ -1,0 +1,5233 @@
+[
+ {
+  "q": "Apa rumus suku ke-n (Un) barisan aritmetika dengan suku pertama a dan beda b?",
+  "t": "Un = a + (n - 1)b",
+  "x": [
+   "Un = a + (n-1)b",
+   "Un = a + (n - 1) b",
+   "a + (n - 1)b"
+  ],
+  "alt": [
+   "Bagaimana rumus Un pada barisan aritmetika?",
+   "Rumus mencari suku ke-n barisan aritmetika adalah?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_aritmetika"
+ },
+ {
+  "q": "Apa rumus jumlah n suku pertama (Sn) deret aritmetika dengan suku pertama a dan beda b?",
+  "t": "Sn = n/2 (2a + (n - 1)b)",
+  "x": [
+   "Sn = n/2 (2a + (n-1)b)",
+   "Sn = (n/2)(2a + (n - 1)b)"
+  ],
+  "alt": [
+   "Bagaimana rumus Sn pada deret aritmetika dengan suku pertama a dan beda b?",
+   "Rumus jumlah n suku pertama deret aritmetika adalah?"
+  ],
+  "c": "rumus",
+  "s": "Deret_aritmetika"
+ },
+ {
+  "q": "Selain memakai a dan b, rumus Sn deret aritmetika dapat ditulis memakai suku pertama (a) dan suku terakhir (Un) sebagai?",
+  "t": "Sn = n/2 (a + Un)",
+  "x": [
+   "Sn = (n/2)(a + Un)",
+   "Sn = n/2 (U1 + Un)"
+  ],
+  "alt": [
+   "Rumus jumlah n suku pertama deret aritmetika jika suku pertama a dan suku ke-n Un diketahui adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Bagaimana cara menghitung beda (b) pada barisan aritmetika?",
+  "t": "b = Un - U(n-1)",
+  "x": [
+   "b = U2 - U1",
+   "selisih dua suku berurutan",
+   "b = Un - Un-1"
+  ],
+  "alt": [
+   "Rumus beda barisan aritmetika adalah?",
+   "Beda barisan aritmetika diperoleh dari?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Bagaimana rumus suku tengah (Ut) suatu barisan aritmetika dengan suku pertama a dan suku terakhir Un?",
+  "t": "Ut = (a + Un)/2",
+  "x": [
+   "Ut = 1/2 (a + Un)",
+   "Ut = (U1 + Un)/2"
+  ],
+  "alt": [
+   "Rumus suku tengah barisan aritmetika adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Bagaimana hubungan Un dengan Sn pada deret aritmetika?",
+  "t": "Un = Sn - S(n-1)",
+  "x": [
+   "Un = Sn - Sn-1"
+  ],
+  "alt": [
+   "Rumus suku ke-n jika diketahui jumlah n suku pertama (Sn) adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Jika disisipkan k bilangan di antara dua suku barisan aritmetika yang beda awalnya b, berapakah beda baru (b')?",
+  "t": "b' = b/(k + 1)",
+  "x": [
+   "b' = b / (k+1)",
+   "b/(k+1)"
+  ],
+  "alt": [
+   "Rumus beda barisan aritmetika setelah disisipi k suku adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa banyak suku baru barisan aritmetika setelah disisipkan k suku di antara setiap dua suku berurutan, jika banyak suku awal n?",
+  "t": "n + (n - 1)k",
+  "x": [
+   "n + (n-1)k"
+  ],
+  "alt": [
+   "Banyak suku barisan aritmetika setelah disisipi k suku di antara tiap dua suku dari n suku adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Barisan aritmetika dengan beda positif disebut barisan?",
+  "t": "naik",
+  "x": [
+   "barisan naik",
+   "aritmetika naik"
+  ],
+  "alt": [
+   "Jika beda barisan aritmetika bernilai positif, barisannya disebut?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Barisan aritmetika dengan beda negatif disebut barisan?",
+  "t": "turun",
+  "x": [
+   "barisan turun",
+   "aritmetika turun"
+  ],
+  "alt": [
+   "Jika beda barisan aritmetika bernilai negatif, barisannya disebut?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus suku ke-n (Un) barisan geometri dengan suku pertama a dan rasio r?",
+  "t": "Un = a . r^(n-1)",
+  "x": [
+   "Un = a·r^(n-1)",
+   "Un = a r^(n-1)",
+   "Un = a x r^(n-1)",
+   "a.r^(n-1)"
+  ],
+  "alt": [
+   "Bagaimana rumus Un pada barisan geometri?",
+   "Rumus mencari suku ke-n barisan geometri adalah?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_geometri"
+ },
+ {
+  "q": "Apa rumus Sn deret geometri dengan rasio r > 1?",
+  "t": "Sn = a(r^n - 1)/(r - 1)",
+  "x": [
+   "Sn = a(r^n-1)/(r-1)",
+   "Sn = a (r^n - 1) / (r - 1)"
+  ],
+  "alt": [
+   "Rumus jumlah n suku pertama deret geometri untuk r > 1 adalah?"
+  ],
+  "c": "rumus",
+  "s": "Deret_geometri"
+ },
+ {
+  "q": "Apa rumus Sn deret geometri dengan rasio r < 1?",
+  "t": "Sn = a(1 - r^n)/(1 - r)",
+  "x": [
+   "Sn = a(1-r^n)/(1-r)",
+   "Sn = a (1 - r^n) / (1 - r)"
+  ],
+  "alt": [
+   "Rumus jumlah n suku pertama deret geometri untuk r < 1 adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Bagaimana cara menghitung rasio (r) pada barisan geometri?",
+  "t": "r = Un / U(n-1)",
+  "x": [
+   "r = U2/U1",
+   "r = Un/Un-1",
+   "hasil bagi dua suku berurutan"
+  ],
+  "alt": [
+   "Rumus rasio barisan geometri adalah?",
+   "Rasio barisan geometri diperoleh dari?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_geometri"
+ },
+ {
+  "q": "Apa rumus jumlah deret geometri tak hingga dengan suku pertama a dan rasio r?",
+  "t": "S tak hingga = a/(1 - r)",
+  "x": [
+   "S = a/(1-r)",
+   "S tak hingga = a/(1-r)",
+   "S∞ = a/(1 - r)",
+   "a/(1 - r)"
+  ],
+  "alt": [
+   "Bagaimana rumus jumlah deret geometri tak hingga yang konvergen?",
+   "Rumus S tak hingga deret geometri adalah?"
+  ],
+  "c": "rumus",
+  "s": "Deret_geometri"
+ },
+ {
+  "q": "Apa syarat agar deret geometri tak hingga konvergen (memiliki jumlah)?",
+  "t": "-1 < r < 1",
+  "x": [
+   "|r| < 1",
+   "nilai mutlak r kurang dari 1",
+   "-1<r<1"
+  ],
+  "alt": [
+   "Deret geometri tak hingga konvergen jika rasionya memenuhi?",
+   "Syarat konvergensi deret geometri tak hingga adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Jika rasio deret geometri tak hingga memenuhi |r| >= 1, deret tersebut disebut?",
+  "t": "divergen",
+  "x": [
+   "deret divergen",
+   "tidak konvergen"
+  ],
+  "alt": [
+   "Deret geometri tak hingga dengan |r| lebih dari atau sama dengan 1 bersifat?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Bagaimana rumus suku tengah (Ut) barisan geometri dengan suku pertama a dan suku terakhir Un?",
+  "t": "Ut = akar(a . Un)",
+  "x": [
+   "Ut = √(a·Un)",
+   "Ut = sqrt(a x Un)",
+   "Ut = √(U1·Un)"
+  ],
+  "alt": [
+   "Rumus suku tengah barisan geometri adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Barisan geometri dengan rasio negatif memiliki ciri suku-suku yang?",
+  "t": "berselang-seling tanda (positif dan negatif)",
+  "x": [
+   "berganti tanda",
+   "bergantian positif negatif",
+   "berselang-seling"
+  ],
+  "alt": [
+   "Ciri barisan geometri yang rasionya negatif adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus rekursif barisan Fibonacci?",
+  "t": "F(n) = F(n-1) + F(n-2)",
+  "x": [
+   "Fn = Fn-1 + Fn-2",
+   "jumlah dua suku sebelumnya",
+   "F(n)=F(n-1)+F(n-2)"
+  ],
+  "alt": [
+   "Bagaimana definisi rekursif barisan Fibonacci?",
+   "Setiap suku Fibonacci diperoleh dari?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Berapa nilai awal barisan Fibonacci F0 dan F1?",
+  "t": "F0 = 0 dan F1 = 1",
+  "x": [
+   "0 dan 1",
+   "F(0) = 0, F(1) = 1"
+  ],
+  "alt": [
+   "Barisan Fibonacci dimulai dari suku awal F0 dan F1 yaitu?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa nama rumus eksplisit untuk suku ke-n barisan Fibonacci yang memakai bilangan emas?",
+  "t": "rumus Binet",
+  "x": [
+   "Rumus Binet",
+   "formula Binet"
+  ],
+  "alt": [
+   "Rumus eksplisit F(n) = (phi^n - psi^n)/akar lima dikenal sebagai?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa nilai bilangan emas (phi) yang merupakan limit rasio suku Fibonacci berurutan?",
+  "t": "(1 + akar 5)/2 = 1,618",
+  "x": [
+   "1,618",
+   "1.618",
+   "(1+√5)/2",
+   "1,6180339"
+  ],
+  "alt": [
+   "Rasio dua suku Fibonacci berurutan mendekati bilangan emas yang bernilai?",
+   "Nilai pendekatan rasio emas (phi) adalah?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Berapa suku awal barisan Lucas L0 dan L1?",
+  "t": "L0 = 2 dan L1 = 1",
+  "x": [
+   "2 dan 1",
+   "L(0) = 2, L(1) = 1"
+  ],
+  "alt": [
+   "Barisan Lucas dimulai dari suku awal L0 dan L1 yaitu?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus rekursif barisan Lucas?",
+  "t": "L(n) = L(n-1) + L(n-2)",
+  "x": [
+   "Ln = Ln-1 + Ln-2",
+   "jumlah dua suku sebelumnya"
+  ],
+  "alt": [
+   "Bagaimana aturan pembentukan suku-suku barisan Lucas?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Siapa ahli teori bilangan abad ke-19 yang pertama memberi nama \"barisan Fibonacci\"?",
+  "t": "Edouard Lucas",
+  "x": [
+   "Édouard Lucas",
+   "Lucas"
+  ],
+  "alt": [
+   "Nama \"barisan Fibonacci\" pertama kali digunakan pada abad ke-19 oleh?"
+  ],
+  "c": "rumus",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Apa hubungan antara bilangan Lucas dan Fibonacci?",
+  "t": "L(n) = F(n-1) + F(n+1)",
+  "x": [
+   "Ln = Fn-1 + Fn+1"
+  ],
+  "alt": [
+   "Bilangan Lucas ke-n sama dengan jumlah dua bilangan Fibonacci di sekitarnya, yaitu?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah bilangan pada baris ke-n segitiga Pascal (baris teratas dihitung baris nol)?",
+  "t": "2^n",
+  "x": [
+   "2 pangkat n",
+   "2n (pangkat)"
+  ],
+  "alt": [
+   "Rumus jumlah elemen pada baris ke-n segitiga Pascal adalah?",
+   "Jumlah semua bilangan pada baris ke-n segitiga Pascal sama dengan?"
+  ],
+  "c": "rumus",
+  "s": "Segitiga_Pascal"
+ },
+ {
+  "q": "Bagaimana cara membentuk bilangan pada segitiga Pascal?",
+  "t": "Setiap bilangan adalah jumlah dua bilangan di atasnya",
+  "x": [
+   "jumlah dua bilangan di atasnya",
+   "dijumlahkan dari dua bilangan di atas"
+  ],
+  "alt": [
+   "Aturan pembentukan segitiga Pascal adalah?"
+  ],
+  "c": "rumus",
+  "s": "Segitiga_Pascal"
+ },
+ {
+  "q": "Apa rumus bilangan pada baris ke-n dan posisi ke-k segitiga Pascal?",
+  "t": "C(n,k) = n!/(k!(n-k)!)",
+  "x": [
+   "nCk = n!/(k!(n-k)!)",
+   "koefisien binomial",
+   "C(n,k)"
+  ],
+  "alt": [
+   "Elemen segitiga Pascal sama dengan koefisien binomial yang rumusnya?"
+  ],
+  "c": "rumus",
+  "s": "Segitiga_Pascal"
+ },
+ {
+  "q": "Berapa banyak bilangan pada baris ke-n segitiga Pascal (baris teratas dihitung baris nol)?",
+  "t": "n + 1",
+  "x": [
+   "(n+1) bilangan"
+  ],
+  "alt": [
+   "Banyaknya elemen pada baris ke-n segitiga Pascal adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Segitiga Pascal dipakai untuk menentukan koefisien dari ekspansi bentuk?",
+  "t": "(a + b)^n",
+  "x": [
+   "binomial Newton",
+   "(a+b)^n",
+   "ekspansi binomial"
+  ],
+  "alt": [
+   "Koefisien suku-suku hasil penjabaran apa yang dapat dibaca dari segitiga Pascal?"
+  ],
+  "c": "rumus",
+  "s": "Segitiga_Pascal"
+ },
+ {
+  "q": "Bilangan apakah yang selalu menjadi bilangan di tepi (kiri dan kanan) setiap baris segitiga Pascal?",
+  "t": "1",
+  "alt": [
+   "Elemen paling kiri dan paling kanan pada tiap baris segitiga Pascal bernilai?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah bilangan pada baris ke-5 segitiga Pascal (1, 5, 10, 10, 5, 1)?",
+  "t": "32",
+  "x": [
+   "2^5"
+  ],
+  "alt": [
+   "Hitunglah 1 + 5 + 10 + 10 + 5 + 1."
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa koefisien suku tengah pada penjabaran (a + b)^4?",
+  "t": "6",
+  "alt": [
+   "Penjabaran (a + b)^4 memiliki koefisien suku tengah sebesar?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus bilangan segitiga ke-n?",
+  "t": "n(n + 1)/2",
+  "x": [
+   "Tn = n(n+1)/2",
+   "n(n+1)/2",
+   "n (n + 1) / 2"
+  ],
+  "alt": [
+   "Bagaimana rumus bilangan segitiga ke-n?",
+   "Rumus jumlah n bilangan asli pertama adalah?"
+  ],
+  "c": "rumus",
+  "s": "Bilangan_segitiga"
+ },
+ {
+  "q": "Apa rumus bilangan persegi panjang (pronic) ke-n?",
+  "t": "n(n + 1)",
+  "x": [
+   "n(n+1)",
+   "n x (n + 1)",
+   "n kali (n+1)",
+   "n(n + 1)"
+  ],
+  "alt": [
+   "Bagaimana rumus bilangan persegi panjang ke-n?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus bilangan kuadrat ke-n?",
+  "t": "n^2",
+  "x": [
+   "n kuadrat",
+   "n x n",
+   "n2"
+  ],
+  "alt": [
+   "Bagaimana rumus bilangan persegi (kuadrat) ke-n?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus bilangan kubik ke-n?",
+  "t": "n^3",
+  "x": [
+   "n kubik",
+   "n x n x n",
+   "n3"
+  ],
+  "alt": [
+   "Bagaimana rumus bilangan kubik ke-n?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus jumlah kuadrat n bilangan asli pertama?",
+  "t": "n(n + 1)(2n + 1)/6",
+  "x": [
+   "n(n+1)(2n+1)/6"
+  ],
+  "alt": [
+   "Rumus jumlah kuadrat n bilangan asli pertama adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus jumlah kubik n bilangan asli pertama?",
+  "t": "[n(n + 1)/2]^2",
+  "x": [
+   "(n(n+1)/2)^2",
+   "kuadrat dari bilangan segitiga ke-n"
+  ],
+  "alt": [
+   "Rumus jumlah pangkat tiga n bilangan asli pertama adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah n bilangan ganjil positif pertama?",
+  "t": "n^2",
+  "x": [
+   "n kuadrat",
+   "n2"
+  ],
+  "alt": [
+   "Rumus jumlah n bilangan ganjil pertama adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah n bilangan genap positif pertama?",
+  "t": "n(n + 1)",
+  "x": [
+   "n(n+1)",
+   "n kali (n + 1)"
+  ],
+  "alt": [
+   "Rumus jumlah n bilangan genap pertama adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah bilangan asli dari 1 sampai 100?",
+  "t": "5050",
+  "alt": [
+   "Hitunglah jumlah seluruh bilangan bulat positif dari 1 hingga 100."
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah bilangan asli dari 1 sampai 10?",
+  "t": "55",
+  "alt": [
+   "Hitunglah jumlah seluruh bilangan bulat positif dari 1 hingga 10."
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa definisi faktorial n (n!)?",
+  "t": "n x (n-1) x (n-2) x ... x 2 x 1",
+  "x": [
+   "hasil kali bilangan asli dari 1 sampai n",
+   "n! = n x (n-1)!",
+   "n.(n-1)!"
+  ],
+  "alt": [
+   "Faktorial dari n didefinisikan sebagai?",
+   "Bagaimana rumus n! (n faktorial)?"
+  ],
+  "c": "rumus",
+  "s": "Segitiga_Pascal"
+ },
+ {
+  "q": "Berapakah nilai 0! (nol faktorial)?",
+  "t": "1",
+  "alt": [
+   "Nilai 0! menurut definisi adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah nilai 5! (5 faktorial)?",
+  "t": "120",
+  "alt": [
+   "Hitunglah 5!",
+   "Hasil dari 5 faktorial adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah nilai 6! (6 faktorial)?",
+  "t": "720",
+  "alt": [
+   "Hitunglah 6!",
+   "Hasil dari 6 faktorial adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah nilai 8! (8 faktorial)?",
+  "t": "40320",
+  "alt": [
+   "Hitunglah 8!",
+   "Hasil dari 8 faktorial adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah nilai 10! (10 faktorial)?",
+  "t": "3628800",
+  "alt": [
+   "Hitunglah 10!",
+   "Hasil dari 10 faktorial adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa banyak cara menyusun n objek berbeda dalam satu baris (permutasi n objek)?",
+  "t": "n!",
+  "x": [
+   "n faktorial"
+  ],
+  "alt": [
+   "Banyaknya permutasi dari n unsur berbeda adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus permutasi r unsur dari n unsur berbeda (nPr)?",
+  "t": "n!/(n - r)!",
+  "x": [
+   "P(n,r) = n!/(n-r)!"
+  ],
+  "alt": [
+   "Rumus nPr adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus kombinasi r unsur dari n unsur (nCr)?",
+  "t": "n!/(r!(n - r)!)",
+  "x": [
+   "C(n,r) = n!/(r!(n-r)!)"
+  ],
+  "alt": [
+   "Rumus nCr adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus jumlah n suku pertama deret 1 + 2 + 4 + 8 + ... (deret geometri dengan a = 1 dan r = 2)?",
+  "t": "2^n - 1",
+  "x": [
+   "2n - 1 (pangkat)"
+  ],
+  "alt": [
+   "Jumlah n suku pertama deret 1 + 2 + 4 + 8 + ... adalah?"
+  ],
+  "c": "rumus",
+  "s": "umum"
+ },
+ {
+  "q": "Apa yang dimaksud dengan barisan aritmetika?",
+  "t": "Barisan dengan selisih (beda) tetap antara dua suku berurutan",
+  "x": [
+   "selisih tetap",
+   "beda tetap"
+  ],
+  "alt": [
+   "Barisan bilangan yang selisih dua suku berurutannya selalu tetap disebut?",
+   "Definisi barisan aritmetika adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Barisan_aritmetika"
+ },
+ {
+  "q": "Barisan bilangan yang selisih dua suku berurutannya selalu tetap disebut barisan?",
+  "t": "aritmetika",
+  "x": [
+   "barisan aritmetika",
+   "deret hitung"
+  ],
+  "alt": [
+   "Barisan dengan beda tetap dinamakan barisan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Barisan bilangan yang rasio (hasil bagi) dua suku berurutannya selalu tetap disebut barisan?",
+  "t": "geometri",
+  "x": [
+   "barisan geometri",
+   "deret ukur"
+  ],
+  "alt": [
+   "Barisan dengan rasio tetap dinamakan barisan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Barisan_geometri"
+ },
+ {
+  "q": "Apa nama lain barisan aritmetika dalam istilah lama?",
+  "t": "deret hitung",
+  "x": [
+   "barisan hitung"
+  ],
+  "alt": [
+   "Barisan aritmetika sering juga disebut?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Apa nama lain barisan geometri dalam istilah lama?",
+  "t": "deret ukur",
+  "x": [
+   "barisan ukur"
+  ],
+  "alt": [
+   "Barisan geometri sering juga disebut?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Apa perbedaan barisan dan deret bilangan?",
+  "t": "Barisan adalah susunan bilangan berurutan, deret adalah jumlah suku-suku barisan",
+  "x": [
+   "deret adalah penjumlahan suku-suku barisan"
+  ],
+  "alt": [
+   "Deret adalah?",
+   "Apa beda antara barisan dan deret?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Deret__matematika_"
+ },
+ {
+  "q": "Jika selisih antara dua suku berurutan tidak tetap tetapi selisih dari selisihnya tetap, barisan tersebut disebut barisan?",
+  "t": "aritmetika bertingkat",
+  "x": [
+   "barisan aritmetika bertingkat",
+   "bertingkat dua",
+   "selisih bertingkat"
+  ],
+  "alt": [
+   "Barisan yang beda tingkat keduanya tetap disebut?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Pola bilangan 1, 4, 9, 16, 25, ... adalah pola bilangan?",
+  "t": "kuadrat",
+  "x": [
+   "persegi",
+   "bilangan kuadrat",
+   "bilangan persegi"
+  ],
+  "alt": [
+   "Barisan 1, 4, 9, 16, 25 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_kuadrat"
+ },
+ {
+  "q": "Pola bilangan 1, 8, 27, 64, 125, ... adalah pola bilangan?",
+  "t": "kubik",
+  "x": [
+   "kubus",
+   "bilangan kubik",
+   "pangkat tiga"
+  ],
+  "alt": [
+   "Barisan 1, 8, 27, 64, 125 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_kubik"
+ },
+ {
+  "q": "Pola bilangan 1, 3, 6, 10, 15, ... adalah pola bilangan?",
+  "t": "segitiga",
+  "x": [
+   "bilangan segitiga"
+  ],
+  "alt": [
+   "Barisan 1, 3, 6, 10, 15 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_segitiga"
+ },
+ {
+  "q": "Pola bilangan 2, 6, 12, 20, 30, ... adalah pola bilangan?",
+  "t": "persegi panjang",
+  "x": [
+   "bilangan persegi panjang",
+   "pronic",
+   "oblong"
+  ],
+  "alt": [
+   "Barisan 2, 6, 12, 20, 30 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Pola bilangan 1, 1, 2, 3, 5, 8, ... disebut barisan?",
+  "t": "Fibonacci",
+  "x": [
+   "barisan Fibonacci",
+   "bilangan Fibonacci"
+  ],
+  "alt": [
+   "Barisan 1, 1, 2, 3, 5, 8 disebut barisan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Pola bilangan 2, 1, 3, 4, 7, 11, ... disebut barisan?",
+  "t": "Lucas",
+  "x": [
+   "barisan Lucas",
+   "bilangan Lucas"
+  ],
+  "alt": [
+   "Barisan 2, 1, 3, 4, 7, 11 disebut barisan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Pola bilangan 2, 3, 5, 7, 11, 13, ... adalah barisan bilangan?",
+  "t": "prima",
+  "x": [
+   "bilangan prima"
+  ],
+  "alt": [
+   "Barisan 2, 3, 5, 7, 11, 13 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Pola bilangan 1, 3, 5, 7, 9, ... adalah barisan bilangan?",
+  "t": "ganjil",
+  "x": [
+   "bilangan ganjil",
+   "asli ganjil"
+  ],
+  "alt": [
+   "Barisan 1, 3, 5, 7, 9 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Pola bilangan 2, 4, 6, 8, 10, ... adalah barisan bilangan?",
+  "t": "genap",
+  "x": [
+   "bilangan genap",
+   "asli genap"
+  ],
+  "alt": [
+   "Barisan 2, 4, 6, 8, 10 disebut barisan bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Pola bilangan 1, 2, 6, 24, 120, ... adalah barisan?",
+  "t": "faktorial",
+  "x": [
+   "bilangan faktorial",
+   "faktorial"
+  ],
+  "alt": [
+   "Barisan 1, 2, 6, 24, 120 disebut barisan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa beda barisan 5, 9, 13, 17, ...?",
+  "t": "4",
+  "alt": [
+   "Tentukan beda dari barisan aritmetika 5, 9, 13, 17, ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa rasio barisan 2, 6, 18, 54, ...?",
+  "t": "3",
+  "alt": [
+   "Tentukan rasio dari barisan geometri 2, 6, 18, 54, ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa rasio barisan 80, 40, 20, 10, ...?",
+  "t": "1/2",
+  "x": [
+   "0,5",
+   "0.5",
+   "setengah"
+  ],
+  "alt": [
+   "Tentukan rasio dari barisan geometri 80, 40, 20, 10, ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa beda barisan 30, 25, 20, 15, ...?",
+  "t": "-5",
+  "x": [
+   "minus 5",
+   "negatif 5"
+  ],
+  "alt": [
+   "Tentukan beda dari barisan aritmetika 30, 25, 20, 15, ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Apa definisi bilangan prima?",
+  "t": "Bilangan asli lebih dari 1 yang hanya habis dibagi 1 dan dirinya sendiri",
+  "x": [
+   "bilangan asli > 1 dengan tepat dua faktor",
+   "memiliki tepat dua faktor positif"
+  ],
+  "alt": [
+   "Bilangan prima adalah bilangan yang?",
+   "Bilangan asli yang tepat memiliki dua faktor positif disebut?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Apa satu-satunya bilangan prima yang genap?",
+  "t": "2",
+  "alt": [
+   "Bilangan prima genap hanya satu, yaitu?",
+   "Satu-satunya bilangan prima genap adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Apa bilangan prima terkecil?",
+  "t": "2",
+  "alt": [
+   "Bilangan prima paling kecil adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Apakah bilangan 1 termasuk bilangan prima?",
+  "t": "Bukan bilangan prima",
+  "x": [
+   "Tidak",
+   "bukan prima",
+   "tidak termasuk bilangan prima"
+  ],
+  "alt": [
+   "Apakah 1 merupakan bilangan prima?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Bilangan asli lebih dari 1 yang bukan prima disebut bilangan?",
+  "t": "komposit",
+  "x": [
+   "bilangan komposit"
+  ],
+  "alt": [
+   "Bilangan asli lebih dari 1 yang memiliki lebih dari dua faktor positif disebut bilangan?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Ada berapa bilangan prima yang kurang dari 100?",
+  "t": "25",
+  "x": [
+   "25 bilangan"
+  ],
+  "alt": [
+   "Banyaknya bilangan prima di bawah 100 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Ada berapa bilangan prima yang kurang dari 20?",
+  "t": "8",
+  "alt": [
+   "Banyaknya bilangan prima di bawah 20 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan semua bilangan prima yang kurang dari 20.",
+  "t": "2, 3, 5, 7, 11, 13, 17, 19",
+  "alt": [
+   "Daftar bilangan prima di bawah 20 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan semua bilangan prima antara 20 dan 50.",
+  "t": "23, 29, 31, 37, 41, 43, 47",
+  "alt": [
+   "Daftar bilangan prima di antara 20 dan 50 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan semua bilangan prima antara 50 dan 100.",
+  "t": "53, 59, 61, 67, 71, 73, 79, 83, 89, 97",
+  "alt": [
+   "Daftar bilangan prima di antara 50 dan 100 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Bilangan prima ke-10 adalah?",
+  "t": "29",
+  "alt": [
+   "Bilangan prima urutan ke-10 adalah?",
+   "Suku ke-10 dari barisan bilangan prima adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Bilangan prima ke-25 adalah?",
+  "t": "97",
+  "alt": [
+   "Bilangan prima urutan ke-25 adalah?",
+   "Suku ke-25 dari barisan bilangan prima adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Bilangan prima terbesar yang kurang dari 100 adalah?",
+  "t": "97",
+  "alt": [
+   "Prima terbesar di bawah 100 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Bilangan prima terkecil yang lebih dari 100 adalah?",
+  "t": "101",
+  "alt": [
+   "Prima pertama setelah 100 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Apa nama pasangan bilangan prima yang berselisih 2, seperti 11 dan 13?",
+  "t": "prima kembar",
+  "x": [
+   "bilangan prima kembar",
+   "twin prime"
+  ],
+  "alt": [
+   "Dua bilangan prima yang selisihnya 2, misalnya 11 dan 13, disebut?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Sebutkan semua pasangan prima kembar yang kurang dari 50.",
+  "t": "(3,5), (5,7), (11,13), (17,19), (29,31), (41,43)",
+  "x": [
+   "3 dan 5; 5 dan 7; 11 dan 13; 17 dan 19; 29 dan 31; 41 dan 43"
+  ],
+  "alt": [
+   "Pasangan bilangan prima kembar di bawah 50 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa matematikawan Yunani yang membuktikan bahwa bilangan prima tak terhingga banyaknya?",
+  "t": "Euclid",
+  "x": [
+   "Euklides",
+   "Euclides"
+  ],
+  "alt": [
+   "Bukti bahwa jumlah bilangan prima tak berhingga dikemukakan oleh?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Teorema dasar aritmetika menyatakan bahwa setiap bilangan asli lebih dari 1 dapat dinyatakan sebagai?",
+  "t": "hasil kali bilangan prima (faktorisasi prima) secara unik",
+  "x": [
+   "perkalian bilangan prima",
+   "faktorisasi prima"
+  ],
+  "alt": [
+   "Setiap bilangan asli lebih dari 1 dapat difaktorkan menjadi?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Apa nama metode kuno untuk mencari semua bilangan prima sampai batas tertentu dengan mencoret kelipatan?",
+  "t": "Saringan Eratosthenes",
+  "x": [
+   "Sieve of Eratosthenes",
+   "Saringan Eratostenes",
+   "ayakan Eratosthenes"
+  ],
+  "alt": [
+   "Metode penyaringan kelipatan untuk menemukan bilangan prima disebut?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_prima"
+ },
+ {
+  "q": "Berapa faktorisasi prima dari 100?",
+  "t": "2^2 x 5^2",
+  "x": [
+   "2 x 2 x 5 x 5",
+   "2²×5²"
+  ],
+  "alt": [
+   "Tentukan faktorisasi prima dari 100."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa faktorisasi prima dari 72?",
+  "t": "2^3 x 3^2",
+  "x": [
+   "2 x 2 x 2 x 3 x 3",
+   "2³×3²"
+  ],
+  "alt": [
+   "Tentukan faktorisasi prima dari 72."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah FPB (faktor persekutuan terbesar) dari 12 dan 18?",
+  "t": "6",
+  "alt": [
+   "Tentukan FPB dari 12 dan 18."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah KPK (kelipatan persekutuan terkecil) dari 12 dan 18?",
+  "t": "36",
+  "alt": [
+   "Tentukan KPK dari 12 dan 18."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah FPB (faktor persekutuan terbesar) dari 48 dan 72?",
+  "t": "24",
+  "alt": [
+   "Tentukan FPB dari 48 dan 72."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah KPK (kelipatan persekutuan terkecil) dari 48 dan 72?",
+  "t": "144",
+  "alt": [
+   "Tentukan KPK dari 48 dan 72."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah FPB (faktor persekutuan terbesar) dari 30 dan 45?",
+  "t": "15",
+  "alt": [
+   "Tentukan FPB dari 30 dan 45."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah KPK (kelipatan persekutuan terkecil) dari 30 dan 45?",
+  "t": "90",
+  "alt": [
+   "Tentukan KPK dari 30 dan 45."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 11 kuadrat?",
+  "t": "121",
+  "alt": [
+   "Hasil dari 11 pangkat dua adalah?",
+   "Bilangan kuadrat dari 11 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 12 kuadrat?",
+  "t": "144",
+  "alt": [
+   "Hasil dari 12 pangkat dua adalah?",
+   "Bilangan kuadrat dari 12 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 13 kuadrat?",
+  "t": "169",
+  "alt": [
+   "Hasil dari 13 pangkat dua adalah?",
+   "Bilangan kuadrat dari 13 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 14 kuadrat?",
+  "t": "196",
+  "alt": [
+   "Hasil dari 14 pangkat dua adalah?",
+   "Bilangan kuadrat dari 14 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 15 kuadrat?",
+  "t": "225",
+  "alt": [
+   "Hasil dari 15 pangkat dua adalah?",
+   "Bilangan kuadrat dari 15 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 16 kuadrat?",
+  "t": "256",
+  "alt": [
+   "Hasil dari 16 pangkat dua adalah?",
+   "Bilangan kuadrat dari 16 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 17 kuadrat?",
+  "t": "289",
+  "alt": [
+   "Hasil dari 17 pangkat dua adalah?",
+   "Bilangan kuadrat dari 17 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 18 kuadrat?",
+  "t": "324",
+  "alt": [
+   "Hasil dari 18 pangkat dua adalah?",
+   "Bilangan kuadrat dari 18 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 19 kuadrat?",
+  "t": "361",
+  "alt": [
+   "Hasil dari 19 pangkat dua adalah?",
+   "Bilangan kuadrat dari 19 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 20 kuadrat?",
+  "t": "400",
+  "alt": [
+   "Hasil dari 20 pangkat dua adalah?",
+   "Bilangan kuadrat dari 20 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan 10 bilangan kuadrat pertama.",
+  "t": "1, 4, 9, 16, 25, 36, 49, 64, 81, 100",
+  "alt": [
+   "Daftar 10 bilangan kuadrat yang pertama adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_kuadrat"
+ },
+ {
+  "q": "Berapakah 6 kubik?",
+  "t": "216",
+  "alt": [
+   "Hasil dari 6 pangkat tiga adalah?",
+   "Bilangan kubik dari 6 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 7 kubik?",
+  "t": "343",
+  "alt": [
+   "Hasil dari 7 pangkat tiga adalah?",
+   "Bilangan kubik dari 7 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 8 kubik?",
+  "t": "512",
+  "alt": [
+   "Hasil dari 8 pangkat tiga adalah?",
+   "Bilangan kubik dari 8 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 9 kubik?",
+  "t": "729",
+  "alt": [
+   "Hasil dari 9 pangkat tiga adalah?",
+   "Bilangan kubik dari 9 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 10 kubik?",
+  "t": "1000",
+  "alt": [
+   "Hasil dari 10 pangkat tiga adalah?",
+   "Bilangan kubik dari 10 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 11 kubik?",
+  "t": "1331",
+  "alt": [
+   "Hasil dari 11 pangkat tiga adalah?",
+   "Bilangan kubik dari 11 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 12 kubik?",
+  "t": "1728",
+  "alt": [
+   "Hasil dari 12 pangkat tiga adalah?",
+   "Bilangan kubik dari 12 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan 10 bilangan kubik pertama.",
+  "t": "1, 8, 27, 64, 125, 216, 343, 512, 729, 1000",
+  "alt": [
+   "Daftar 10 bilangan kubik yang pertama adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Bilangan_kubik"
+ },
+ {
+  "q": "Berapakah 2^8?",
+  "t": "256",
+  "alt": [
+   "Hasil dari 2 pangkat 8 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 2^10?",
+  "t": "1024",
+  "alt": [
+   "Hasil dari 2 pangkat 10 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 2^12?",
+  "t": "4096",
+  "alt": [
+   "Hasil dari 2 pangkat 12 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 3^4?",
+  "t": "81",
+  "alt": [
+   "Hasil dari 3 pangkat 4 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 3^5?",
+  "t": "243",
+  "alt": [
+   "Hasil dari 3 pangkat 5 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah 5^4?",
+  "t": "625",
+  "alt": [
+   "Hasil dari 5 pangkat 4 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan 10 bilangan segitiga pertama.",
+  "t": "1, 3, 6, 10, 15, 21, 28, 36, 45, 55",
+  "alt": [
+   "Daftar 10 bilangan segitiga yang pertama adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah bilangan segitiga ke-8?",
+  "t": "36",
+  "alt": [
+   "Bilangan segitiga urutan ke-8 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah bilangan segitiga ke-10?",
+  "t": "55",
+  "alt": [
+   "Bilangan segitiga urutan ke-10 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah bilangan segitiga ke-15?",
+  "t": "120",
+  "alt": [
+   "Bilangan segitiga urutan ke-15 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan 10 suku pertama barisan Fibonacci (dimulai dari 1, 1).",
+  "t": "1, 1, 2, 3, 5, 8, 13, 21, 34, 55",
+  "x": [
+   "1 1 2 3 5 8 13 21 34 55"
+  ],
+  "alt": [
+   "10 suku pertama barisan Fibonacci yang dimulai dari 1, 1 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Sebutkan 10 suku pertama barisan Lucas (dimulai dari 2, 1).",
+  "t": "2, 1, 3, 4, 7, 11, 18, 29, 47, 76",
+  "alt": [
+   "10 suku pertama barisan Lucas yang dimulai dari 2, 1 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah bilangan Fibonacci ke-10 (F10) dengan F0 = 0 dan F1 = 1?",
+  "t": "55",
+  "alt": [
+   "Nilai F10 pada barisan Fibonacci (F0 = 0, F1 = 1) adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah bilangan Fibonacci ke-15 (F15) dengan F0 = 0 dan F1 = 1?",
+  "t": "610",
+  "alt": [
+   "Nilai F15 pada barisan Fibonacci (F0 = 0, F1 = 1) adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah suku ke-8 barisan Fibonacci 1, 1, 2, 3, 5, ...?",
+  "t": "21",
+  "alt": [
+   "Suku ke-8 dari barisan 1, 1, 2, 3, 5, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapakah suku ke-10 barisan Fibonacci 1, 1, 2, 3, 5, ...?",
+  "t": "55",
+  "alt": [
+   "Suku ke-10 dari barisan 1, 1, 2, 3, 5, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa matematikawan Italia yang memperkenalkan barisan Fibonacci ke Eropa lewat buku Liber Abaci?",
+  "t": "Leonardo Pisano (Fibonacci)",
+  "x": [
+   "Fibonacci",
+   "Leonardo dari Pisa",
+   "Leonardo Fibonacci"
+  ],
+  "alt": [
+   "Penulis Liber Abaci yang memperkenalkan barisan Fibonacci di Eropa adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Pada tahun berapa Fibonacci menerbitkan Liber Abaci?",
+  "t": "1202",
+  "alt": [
+   "Liber Abaci karya Fibonacci terbit pada tahun?"
+  ],
+  "c": "pola-bilangan",
+  "s": "Barisan_Fibonacci"
+ },
+ {
+  "q": "Suku ke-10 dari barisan 2, 5, 8, 11, ... adalah?",
+  "t": "29",
+  "alt": [
+   "Tentukan suku ke-10 barisan aritmetika 2, 5, 8, 11, ...",
+   "Nilai U10 dari barisan 2, 5, 8, 11, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-12 dari barisan 100, 95, 90, 85, ... adalah?",
+  "t": "45",
+  "alt": [
+   "Tentukan suku ke-12 barisan aritmetika 100, 95, 90, 85, ...",
+   "Nilai U12 dari barisan 100, 95, 90, 85, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-15 dari barisan 1, 3, 5, 7, ... adalah?",
+  "t": "29",
+  "alt": [
+   "Tentukan suku ke-15 barisan aritmetika 1, 3, 5, 7, ...",
+   "Nilai U15 dari barisan 1, 3, 5, 7, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-11 dari barisan 7, 12, 17, 22, ... adalah?",
+  "t": "57",
+  "alt": [
+   "Tentukan suku ke-11 barisan aritmetika 7, 12, 17, 22, ...",
+   "Nilai U11 dari barisan 7, 12, 17, 22, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-8 dari barisan 3, 6, 12, 24, ... adalah?",
+  "t": "384",
+  "alt": [
+   "Tentukan suku ke-8 barisan geometri 3, 6, 12, 24, ...",
+   "Nilai U8 dari barisan 3, 6, 12, 24, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-6 dari barisan 2, 6, 18, 54, ... adalah?",
+  "t": "486",
+  "alt": [
+   "Tentukan suku ke-6 barisan geometri 2, 6, 18, 54, ...",
+   "Nilai U6 dari barisan 2, 6, 18, 54, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-7 dari barisan 5, 10, 20, 40, ... adalah?",
+  "t": "320",
+  "alt": [
+   "Tentukan suku ke-7 barisan geometri 5, 10, 20, 40, ...",
+   "Nilai U7 dari barisan 5, 10, 20, 40, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-8 dari barisan 1, 3, 9, 27, ... adalah?",
+  "t": "2187",
+  "alt": [
+   "Tentukan suku ke-8 barisan geometri 1, 3, 9, 27, ...",
+   "Nilai U8 dari barisan 1, 3, 9, 27, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jumlah 10 suku pertama deret 2 + 4 + 6 + ... adalah?",
+  "t": "110",
+  "alt": [
+   "Hitunglah jumlah 10 suku pertama dari 2 + 4 + 6 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jumlah 20 suku pertama deret 1 + 2 + 3 + ... adalah?",
+  "t": "210",
+  "alt": [
+   "Hitunglah jumlah 20 suku pertama dari 1 + 2 + 3 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jumlah 10 suku pertama deret 3 + 7 + 11 + ... adalah?",
+  "t": "210",
+  "alt": [
+   "Hitunglah jumlah 10 suku pertama dari 3 + 7 + 11 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jumlah 10 suku pertama deret 10 + 9 + 8 + ... adalah?",
+  "t": "55",
+  "alt": [
+   "Hitunglah jumlah 10 suku pertama dari 10 + 9 + 8 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jumlah 6 suku pertama deret 3 + 6 + 12 + ... adalah?",
+  "t": "189",
+  "alt": [
+   "Hitunglah jumlah 6 suku pertama dari 3 + 6 + 12 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jumlah 5 suku pertama deret 2 + 6 + 18 + ... adalah?",
+  "t": "242",
+  "alt": [
+   "Hitunglah jumlah 5 suku pertama dari 2 + 6 + 18 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah deret geometri tak hingga 8 + 4 + 2 + 1 + ...?",
+  "t": "16",
+  "alt": [
+   "Hitunglah jumlah tak hingga 8 + 4 + 2 + 1 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah deret geometri tak hingga 18 + 6 + 2 + ...?",
+  "t": "27",
+  "alt": [
+   "Hitunglah jumlah tak hingga 18 + 6 + 2 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah deret geometri tak hingga 20 + 10 + 5 + ...?",
+  "t": "40",
+  "alt": [
+   "Hitunglah jumlah tak hingga 20 + 10 + 5 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah deret geometri tak hingga 12 + 6 + 3 + ...?",
+  "t": "24",
+  "alt": [
+   "Hitunglah jumlah tak hingga 12 + 6 + 3 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah deret geometri tak hingga 6 + 2 + 2/3 + ...?",
+  "t": "9",
+  "alt": [
+   "Hitunglah jumlah tak hingga 6 + 2 + 2/3 + ..."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah 10 bilangan ganjil positif pertama?",
+  "t": "100",
+  "alt": [
+   "Berapa jumlah dari 10 bilangan ganjil positif yang pertama?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa banyak suku pada barisan 2, 4, 6, ..., 100?",
+  "t": "50",
+  "alt": [
+   "Barisan bilangan genap 2, 4, 6, ..., 100 memiliki berapa suku?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa banyak bilangan kelipatan 3 dari 1 sampai 100?",
+  "t": "33",
+  "alt": [
+   "Ada berapa bilangan kelipatan 3 di antara 1 dan 100?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa suku tengah dari barisan aritmetika 3, 5, 7, ..., 23?",
+  "t": "13",
+  "alt": [
+   "Tentukan suku tengah barisan 3, 5, 7, ..., 23."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa suku ke-5 dari barisan dengan rumus Un = 2n + 1?",
+  "t": "11",
+  "alt": [
+   "Jika Un = 2n + 1, nilai suku ke-5 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa suku ke-6 dari barisan dengan rumus Un = n^2 + 1?",
+  "t": "37",
+  "alt": [
+   "Jika Un = n^2 + 1, nilai suku ke-6 adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku pertama barisan aritmetika adalah 4 dan bedanya 3. Berapakah suku ke-10?",
+  "t": "31",
+  "alt": [
+   "Barisan aritmetika memiliki a = 4 dan b = 3. Tentukan U10."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku ke-3 barisan aritmetika adalah 11 dan suku ke-7 adalah 27. Berapakah bedanya?",
+  "t": "4",
+  "alt": [
+   "Pada barisan aritmetika diketahui U3 = 11 dan U7 = 27. Tentukan beda barisan tersebut."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Suku pertama barisan geometri adalah 2 dan rasionya 3. Berapakah suku ke-5?",
+  "t": "162",
+  "alt": [
+   "Barisan geometri memiliki a = 2 dan r = 3. Tentukan U5."
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 5, 8, 11, 14, ... adalah?",
+  "t": "17",
+  "alt": [
+   "Suku berikutnya dari deret 2, 5, 8, 11, 14, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 5, 8, 11, 14, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 7, 14, 21, 28, ... adalah?",
+  "t": "35",
+  "alt": [
+   "Suku berikutnya dari deret 7, 14, 21, 28, ... adalah?",
+   "Angka selanjutnya dari barisan 7, 14, 21, 28, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 100, 90, 80, 70, ... adalah?",
+  "t": "60",
+  "alt": [
+   "Suku berikutnya dari deret 100, 90, 80, 70, ... adalah?",
+   "Angka selanjutnya dari barisan 100, 90, 80, 70, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 5, 11, 17, 23, ... adalah?",
+  "t": "29",
+  "alt": [
+   "Suku berikutnya dari deret 5, 11, 17, 23, ... adalah?",
+   "Angka selanjutnya dari barisan 5, 11, 17, 23, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 50, 45, 40, 35, ... adalah?",
+  "t": "30",
+  "alt": [
+   "Suku berikutnya dari deret 50, 45, 40, 35, ... adalah?",
+   "Angka selanjutnya dari barisan 50, 45, 40, 35, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 4, 7, 10, 13, ... adalah?",
+  "t": "16",
+  "alt": [
+   "Suku berikutnya dari deret 1, 4, 7, 10, 13, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 4, 7, 10, 13, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 3, 6, 12, 24, ... adalah?",
+  "t": "48",
+  "alt": [
+   "Suku berikutnya dari deret 3, 6, 12, 24, ... adalah?",
+   "Angka selanjutnya dari barisan 3, 6, 12, 24, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 6, 18, 54, ... adalah?",
+  "t": "162",
+  "alt": [
+   "Suku berikutnya dari deret 2, 6, 18, 54, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 6, 18, 54, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 3, 9, 27, ... adalah?",
+  "t": "81",
+  "alt": [
+   "Suku berikutnya dari deret 1, 3, 9, 27, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 3, 9, 27, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 5, 10, 20, 40, ... adalah?",
+  "t": "80",
+  "alt": [
+   "Suku berikutnya dari deret 5, 10, 20, 40, ... adalah?",
+   "Angka selanjutnya dari barisan 5, 10, 20, 40, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 256, 128, 64, 32, ... adalah?",
+  "t": "16",
+  "alt": [
+   "Suku berikutnya dari deret 256, 128, 64, 32, ... adalah?",
+   "Angka selanjutnya dari barisan 256, 128, 64, 32, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 81, 27, 9, 3, ... adalah?",
+  "t": "1",
+  "alt": [
+   "Suku berikutnya dari deret 81, 27, 9, 3, ... adalah?",
+   "Angka selanjutnya dari barisan 81, 27, 9, 3, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 4, 12, 36, 108, ... adalah?",
+  "t": "324",
+  "alt": [
+   "Suku berikutnya dari deret 4, 12, 36, 108, ... adalah?",
+   "Angka selanjutnya dari barisan 4, 12, 36, 108, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 4, 8, 16, 32, ... adalah?",
+  "t": "64",
+  "alt": [
+   "Suku berikutnya dari deret 2, 4, 8, 16, 32, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 4, 8, 16, 32, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 625, 125, 25, 5, ... adalah?",
+  "t": "1",
+  "alt": [
+   "Suku berikutnya dari deret 625, 125, 25, 5, ... adalah?",
+   "Angka selanjutnya dari barisan 625, 125, 25, 5, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 4, 16, 64, ... adalah?",
+  "t": "256",
+  "alt": [
+   "Suku berikutnya dari deret 1, 4, 16, 64, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 4, 16, 64, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 4, 9, 16, 25, ... adalah?",
+  "t": "36",
+  "alt": [
+   "Suku berikutnya dari deret 1, 4, 9, 16, 25, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 4, 9, 16, 25, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 4, 9, 16, 25, 36, ... adalah?",
+  "t": "49",
+  "alt": [
+   "Suku berikutnya dari deret 4, 9, 16, 25, 36, ... adalah?",
+   "Angka selanjutnya dari barisan 4, 9, 16, 25, 36, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 8, 27, 64, ... adalah?",
+  "t": "125",
+  "alt": [
+   "Suku berikutnya dari deret 1, 8, 27, 64, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 8, 27, 64, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 8, 27, 64, 125, ... adalah?",
+  "t": "216",
+  "alt": [
+   "Suku berikutnya dari deret 8, 27, 64, 125, ... adalah?",
+   "Angka selanjutnya dari barisan 8, 27, 64, 125, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 3, 6, 10, 15, ... adalah?",
+  "t": "21",
+  "alt": [
+   "Suku berikutnya dari deret 1, 3, 6, 10, 15, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 3, 6, 10, 15, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 3, 6, 10, 15, 21, ... adalah?",
+  "t": "28",
+  "alt": [
+   "Suku berikutnya dari deret 3, 6, 10, 15, 21, ... adalah?",
+   "Angka selanjutnya dari barisan 3, 6, 10, 15, 21, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 6, 12, 20, 30, ... adalah?",
+  "t": "42",
+  "alt": [
+   "Suku berikutnya dari deret 2, 6, 12, 20, 30, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 6, 12, 20, 30, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 8, 18, 32, 50, ... adalah?",
+  "t": "72",
+  "alt": [
+   "Suku berikutnya dari deret 2, 8, 18, 32, 50, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 8, 18, 32, 50, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 5, 10, 17, 26, ... adalah?",
+  "t": "37",
+  "alt": [
+   "Suku berikutnya dari deret 2, 5, 10, 17, 26, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 5, 10, 17, 26, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 0, 3, 8, 15, 24, ... adalah?",
+  "t": "35",
+  "alt": [
+   "Suku berikutnya dari deret 0, 3, 8, 15, 24, ... adalah?",
+   "Angka selanjutnya dari barisan 0, 3, 8, 15, 24, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 0, 2, 6, 12, 20, ... adalah?",
+  "t": "30",
+  "alt": [
+   "Suku berikutnya dari deret 0, 2, 6, 12, 20, ... adalah?",
+   "Angka selanjutnya dari barisan 0, 2, 6, 12, 20, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 5, 14, 30, 55, ... adalah?",
+  "t": "91",
+  "alt": [
+   "Suku berikutnya dari deret 1, 5, 14, 30, 55, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 5, 14, 30, 55, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 2, 3, 5, 8, 13, ... adalah?",
+  "t": "21",
+  "alt": [
+   "Suku berikutnya dari deret 1, 2, 3, 5, 8, 13, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 2, 3, 5, 8, 13, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 1, 2, 3, 5, 8, ... adalah?",
+  "t": "13",
+  "alt": [
+   "Suku berikutnya dari deret 1, 1, 2, 3, 5, 8, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 1, 2, 3, 5, 8, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 3, 5, 8, 13, ... adalah?",
+  "t": "21",
+  "alt": [
+   "Suku berikutnya dari deret 2, 3, 5, 8, 13, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 3, 5, 8, 13, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 1, 3, 4, 7, 11, ... adalah?",
+  "t": "18",
+  "alt": [
+   "Suku berikutnya dari deret 2, 1, 3, 4, 7, 11, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 1, 3, 4, 7, 11, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 3, 4, 7, 11, ... adalah?",
+  "t": "18",
+  "alt": [
+   "Suku berikutnya dari deret 1, 3, 4, 7, 11, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 3, 4, 7, 11, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 3, 4, 7, 11, 18, ... adalah?",
+  "t": "29",
+  "alt": [
+   "Suku berikutnya dari deret 3, 4, 7, 11, 18, ... adalah?",
+   "Angka selanjutnya dari barisan 3, 4, 7, 11, 18, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 5, 5, 10, 15, 25, ... adalah?",
+  "t": "40",
+  "alt": [
+   "Suku berikutnya dari deret 5, 5, 10, 15, 25, ... adalah?",
+   "Angka selanjutnya dari barisan 5, 5, 10, 15, 25, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 3, 5, 7, 11, 13, ... adalah?",
+  "t": "17",
+  "alt": [
+   "Suku berikutnya dari deret 2, 3, 5, 7, 11, 13, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 3, 5, 7, 11, 13, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 11, 13, 17, 19, 23, ... adalah?",
+  "t": "29",
+  "alt": [
+   "Suku berikutnya dari deret 11, 13, 17, 19, 23, ... adalah?",
+   "Angka selanjutnya dari barisan 11, 13, 17, 19, 23, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 4, 9, 25, 49, ... adalah?",
+  "t": "121",
+  "alt": [
+   "Suku berikutnya dari deret 4, 9, 25, 49, ... adalah?",
+   "Angka selanjutnya dari barisan 4, 9, 25, 49, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 2, 6, 24, 120, ... adalah?",
+  "t": "720",
+  "alt": [
+   "Suku berikutnya dari deret 1, 2, 6, 24, 120, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 2, 6, 24, 120, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 1, 2, 6, 24, ... adalah?",
+  "t": "120",
+  "alt": [
+   "Suku berikutnya dari deret 1, 1, 2, 6, 24, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 1, 2, 6, 24, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 4, 27, 256, ... adalah?",
+  "t": "3125",
+  "alt": [
+   "Suku berikutnya dari deret 1, 4, 27, 256, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 4, 27, 256, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 2, 4, 7, 11, 16, ... adalah?",
+  "t": "22",
+  "alt": [
+   "Suku berikutnya dari deret 1, 2, 4, 7, 11, 16, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 2, 4, 7, 11, 16, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 3, 5, 8, 12, ... adalah?",
+  "t": "17",
+  "alt": [
+   "Suku berikutnya dari deret 2, 3, 5, 8, 12, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 3, 5, 8, 12, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 3, 7, 13, 21, ... adalah?",
+  "t": "31",
+  "alt": [
+   "Suku berikutnya dari deret 1, 3, 7, 13, 21, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 3, 7, 13, 21, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 5, 6, 8, 11, 15, ... adalah?",
+  "t": "20",
+  "alt": [
+   "Suku berikutnya dari deret 5, 6, 8, 11, 15, ... adalah?",
+   "Angka selanjutnya dari barisan 5, 6, 8, 11, 15, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 20, 19, 17, 14, 10, ... adalah?",
+  "t": "5",
+  "alt": [
+   "Suku berikutnya dari deret 20, 19, 17, 14, 10, ... adalah?",
+   "Angka selanjutnya dari barisan 20, 19, 17, 14, 10, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 90, 80, 71, 63, 56, ... adalah?",
+  "t": "50",
+  "alt": [
+   "Suku berikutnya dari deret 90, 80, 71, 63, 56, ... adalah?",
+   "Angka selanjutnya dari barisan 90, 80, 71, 63, 56, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 7, 10, 16, 28, 52, ... adalah?",
+  "t": "100",
+  "alt": [
+   "Suku berikutnya dari deret 7, 10, 16, 28, 52, ... adalah?",
+   "Angka selanjutnya dari barisan 7, 10, 16, 28, 52, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 3, 5, 9, 17, 33, ... adalah?",
+  "t": "65",
+  "alt": [
+   "Suku berikutnya dari deret 3, 5, 9, 17, 33, ... adalah?",
+   "Angka selanjutnya dari barisan 3, 5, 9, 17, 33, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 4, 12, 48, 240, ... adalah?",
+  "t": "1440",
+  "alt": [
+   "Suku berikutnya dari deret 2, 4, 12, 48, 240, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 4, 12, 48, 240, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 3, 7, 15, 31, ... adalah?",
+  "t": "63",
+  "alt": [
+   "Suku berikutnya dari deret 1, 3, 7, 15, 31, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 3, 7, 15, 31, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 3, 5, 9, 17, ... adalah?",
+  "t": "33",
+  "alt": [
+   "Suku berikutnya dari deret 2, 3, 5, 9, 17, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 3, 5, 9, 17, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 4, 13, 40, ... adalah?",
+  "t": "121",
+  "alt": [
+   "Suku berikutnya dari deret 1, 4, 13, 40, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 4, 13, 40, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 4, 10, 22, ... adalah?",
+  "t": "46",
+  "alt": [
+   "Suku berikutnya dari deret 1, 4, 10, 22, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 4, 10, 22, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 2, 5, 4, 7, 6, 9, ... adalah?",
+  "t": "8",
+  "alt": [
+   "Suku berikutnya dari deret 2, 5, 4, 7, 6, 9, ... adalah?",
+   "Angka selanjutnya dari barisan 2, 5, 4, 7, 6, 9, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 10, 2, 20, 3, 30, ... adalah?",
+  "t": "4",
+  "alt": [
+   "Suku berikutnya dari deret 1, 10, 2, 20, 3, 30, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 10, 2, 20, 3, 30, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 5, 3, 10, 6, 15, 9, ... adalah?",
+  "t": "20",
+  "alt": [
+   "Suku berikutnya dari deret 5, 3, 10, 6, 15, 9, ... adalah?",
+   "Angka selanjutnya dari barisan 5, 3, 10, 6, 15, 9, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 1, 2, 4, 5, 7, 8, ... adalah?",
+  "t": "10",
+  "alt": [
+   "Suku berikutnya dari deret 1, 2, 4, 5, 7, 8, ... adalah?",
+   "Angka selanjutnya dari barisan 1, 2, 4, 5, 7, 8, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 3, 6, 5, 10, 9, 18, ... adalah?",
+  "t": "17",
+  "alt": [
+   "Suku berikutnya dari deret 3, 6, 5, 10, 9, 18, ... adalah?",
+   "Angka selanjutnya dari barisan 3, 6, 5, 10, 9, 18, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret 10, 9, 12, 11, 14, 13, ... adalah?",
+  "t": "16",
+  "alt": [
+   "Suku berikutnya dari deret 10, 9, 12, 11, 14, 13, ... adalah?",
+   "Angka selanjutnya dari barisan 10, 9, 12, 11, 14, 13, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret huruf A, C, E, G, ... adalah?",
+  "t": "I",
+  "alt": [
+   "Huruf berikutnya dari deret A, C, E, G, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret huruf B, D, F, H, ... adalah?",
+  "t": "J",
+  "alt": [
+   "Huruf berikutnya dari deret B, D, F, H, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Lanjutan deret huruf A, B, D, G, K, ... adalah?",
+  "t": "P",
+  "alt": [
+   "Huruf berikutnya dari deret A, B, D, G, K, ... adalah?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah huruf dalam alfabet Latin yang dipakai dalam bahasa Indonesia?",
+  "t": "26",
+  "alt": [
+   "Alfabet bahasa Indonesia terdiri atas berapa huruf?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jika hari ini hari Rabu, hari apakah 100 hari kemudian?",
+  "t": "Jumat",
+  "alt": [
+   "Hari ini Rabu. Hari apa 100 hari lagi?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Jika hari ini hari Senin, hari apakah 30 hari kemudian?",
+  "t": "Rabu",
+  "alt": [
+   "Hari ini Senin. Hari apa 30 hari lagi?"
+  ],
+  "c": "pola-bilangan",
+  "s": "umum"
+ },
+ {
+  "q": "Apa yang dimaksud dengan silogisme?",
+  "t": "Penarikan kesimpulan secara deduktif dari dua premis",
+  "x": [
+   "proses penarikan kesimpulan deduktif",
+   "kesimpulan dari premis mayor dan premis minor"
+  ],
+  "alt": [
+   "Silogisme adalah?",
+   "Cara menarik kesimpulan deduktif dari dua proposisi (premis) disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Silogisme"
+ },
+ {
+  "q": "Silogisme terdiri atas berapa bagian (proposisi)?",
+  "t": "3 (dua premis dan satu kesimpulan)",
+  "x": [
+   "tiga",
+   "dua premis dan satu kesimpulan",
+   "premis mayor, premis minor, dan kesimpulan"
+  ],
+  "alt": [
+   "Susunan silogisme terdiri atas?"
+  ],
+  "c": "penalaran",
+  "s": "Silogisme"
+ },
+ {
+  "q": "Dalam silogisme, premis yang bersifat umum disebut?",
+  "t": "premis mayor",
+  "x": [
+   "premis utama",
+   "premis umum"
+  ],
+  "alt": [
+   "Premis umum pada silogisme dinamakan?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Dalam silogisme, premis yang bersifat khusus disebut?",
+  "t": "premis minor",
+  "x": [
+   "premis khusus"
+  ],
+  "alt": [
+   "Premis khusus pada silogisme dinamakan?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa saja jenis silogisme?",
+  "t": "Kategorik, hipotetik, dan disjungtif",
+  "x": [
+   "silogisme kategorik, hipotetik, disjungtif"
+  ],
+  "alt": [
+   "Silogisme dibagi menjadi tiga jenis, yaitu?"
+  ],
+  "c": "penalaran",
+  "s": "Silogisme"
+ },
+ {
+  "q": "Filsuf Yunani manakah yang dikenal paling erat dengan silogisme dan logika tradisional?",
+  "t": "Aristoteles",
+  "alt": [
+   "Tokoh yang mengembangkan logika silogistik adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Silogisme"
+ },
+ {
+  "q": "Silogisme yang kedua premisnya berupa pernyataan bersyarat \"jika ..., maka ...\" disebut silogisme?",
+  "t": "hipotetik",
+  "x": [
+   "silogisme hipotetik"
+  ],
+  "alt": [
+   "Silogisme dengan premis \"jika ... maka ...\" disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Silogisme yang premis mayornya berbentuk \"atau\" (p atau q) disebut silogisme?",
+  "t": "disjungtif",
+  "x": [
+   "silogisme disjungtif",
+   "alternatif"
+  ],
+  "alt": [
+   "Silogisme dengan premis mayor berbentuk pilihan \"atau\" disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Silogisme"
+ },
+ {
+  "q": "Silogisme yang premis-premisnya berbentuk pernyataan \"semua\", \"sebagian\", atau \"tidak ada\" disebut silogisme?",
+  "t": "kategorik",
+  "x": [
+   "silogisme kategorik"
+  ],
+  "alt": [
+   "Silogisme dengan proposisi berkuantor (semua, sebagian, tidak ada) disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Silogisme"
+ },
+ {
+  "q": "Penalaran yang bertolak dari pernyataan umum untuk menarik kesimpulan khusus disebut penalaran?",
+  "t": "deduktif",
+  "x": [
+   "deduksi",
+   "penalaran deduktif"
+  ],
+  "alt": [
+   "Penalaran dari umum ke khusus disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Penalaran_deduktif"
+ },
+ {
+  "q": "Penalaran yang bertolak dari fakta khusus untuk menarik kesimpulan umum disebut penalaran?",
+  "t": "induktif",
+  "x": [
+   "induksi",
+   "penalaran induktif"
+  ],
+  "alt": [
+   "Penalaran dari khusus ke umum disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Penalaran_induktif"
+ },
+ {
+  "q": "Pada penalaran deduktif yang valid, jika semua premis benar maka kesimpulannya?",
+  "t": "pasti benar",
+  "x": [
+   "benar",
+   "harus benar"
+  ],
+  "alt": [
+   "Argumen deduktif yang valid dengan premis benar menghasilkan kesimpulan yang?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kesimpulan pada penalaran induktif bersifat?",
+  "t": "kemungkinan (probabilistik), tidak pasti",
+  "x": [
+   "probabilitas",
+   "mungkin benar",
+   "tidak pasti",
+   "probabilistik"
+  ],
+  "alt": [
+   "Sifat kesimpulan penalaran induktif adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Contoh penalaran deduktif: \"Semua manusia akan mati. Sokrates adalah manusia. Maka ...?\"",
+  "t": "Sokrates akan mati",
+  "x": [
+   "Sokrates pasti mati",
+   "Sokrates akan meninggal"
+  ],
+  "alt": [
+   "Lengkapi silogisme: semua manusia akan mati, Sokrates adalah manusia, jadi?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa yang dimaksud dengan analogi dalam penalaran?",
+  "t": "Membandingkan dua hal serupa lalu menyimpulkan kesamaan lainnya",
+  "x": [
+   "persamaan atau persesuaian antara dua hal yang berlainan",
+   "perbandingan dua hal yang berbeda"
+  ],
+  "alt": [
+   "Analogi adalah?",
+   "Pengertian analogi adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Analogi"
+ },
+ {
+  "q": "Analogi yang menyimpulkan bahwa yang berlaku pada satu fenomena juga berlaku pada fenomena serupa lainnya disebut analogi?",
+  "t": "induktif",
+  "x": [
+   "analogi induktif"
+  ],
+  "alt": [
+   "Jenis analogi yang menarik kesimpulan dari kesamaan prinsip dua fenomena adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Analogi"
+ },
+ {
+  "q": "Kata pembanding yang biasa dipakai dalam analogi antara lain?",
+  "t": "seperti, laksana, bagaikan, sebagaimana",
+  "x": [
+   "seperti",
+   "laksana",
+   "bagaikan",
+   "ibarat"
+  ],
+  "alt": [
+   "Ciri kebahasaan analogi adalah penggunaan kata?"
+  ],
+  "c": "penalaran",
+  "s": "Analogi"
+ },
+ {
+  "q": "Berapa unsur utama dalam setiap penarikan kesimpulan analogi?",
+  "t": "3",
+  "x": [
+   "tiga"
+  ],
+  "alt": [
+   "Kesimpulan analogi memiliki berapa elemen?"
+  ],
+  "c": "penalaran",
+  "s": "Analogi"
+ },
+ {
+  "q": "Semua mamalia berdarah panas. Semua kucing adalah mamalia. Kesimpulan yang tepat adalah?",
+  "t": "Semua kucing berdarah panas",
+  "x": [
+   "Kucing berdarah panas"
+  ],
+  "alt": [
+   "Premis pertama: semua mamalia berdarah panas. Premis kedua: semua kucing adalah mamalia. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua burung memiliki sayap. Merpati adalah burung. Kesimpulan yang tepat adalah?",
+  "t": "Merpati memiliki sayap",
+  "x": [
+   "Merpati bersayap"
+  ],
+  "alt": [
+   "Premis pertama: semua burung memiliki sayap. Premis kedua: merpati adalah burung. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua logam menghantarkan listrik. Besi adalah logam. Kesimpulan yang tepat adalah?",
+  "t": "Besi menghantarkan listrik",
+  "x": [
+   "Besi dapat menghantarkan listrik"
+  ],
+  "alt": [
+   "Premis pertama: semua logam menghantarkan listrik. Premis kedua: besi adalah logam. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua siswa rajin belajar. Budi adalah siswa. Kesimpulan yang tepat adalah?",
+  "t": "Budi rajin belajar",
+  "x": [
+   "Budi adalah siswa yang rajin belajar"
+  ],
+  "alt": [
+   "Premis pertama: semua siswa rajin belajar. Premis kedua: Budi adalah siswa. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Tidak ada kucing yang bersayap. Tom adalah kucing. Kesimpulan yang tepat adalah?",
+  "t": "Tom tidak bersayap",
+  "x": [
+   "Tom tidak memiliki sayap"
+  ],
+  "alt": [
+   "Premis pertama: tidak ada kucing yang bersayap. Premis kedua: Tom adalah kucing. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua dokter adalah sarjana. Sebagian pria adalah dokter. Kesimpulan yang tepat adalah?",
+  "t": "Sebagian pria adalah sarjana",
+  "x": [
+   "Beberapa pria adalah sarjana"
+  ],
+  "alt": [
+   "Premis pertama: semua dokter adalah sarjana. Premis kedua: sebagian pria adalah dokter. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua kucing berkaki empat. Seekor ayam tidak berkaki empat. Kesimpulan yang tepat adalah?",
+  "t": "Ayam bukan kucing",
+  "x": [
+   "Ayam itu bukan kucing"
+  ],
+  "alt": [
+   "Premis pertama: semua kucing berkaki empat. Premis kedua: seekor ayam tidak berkaki empat. Kesimpulannya?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua A adalah B. Semua B adalah C. Kesimpulan yang valid adalah?",
+  "t": "Semua A adalah C",
+  "alt": [
+   "Jika semua A adalah B dan semua B adalah C, maka?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua A adalah B. Tidak ada B yang C. Kesimpulan yang valid adalah?",
+  "t": "Tidak ada A yang C",
+  "x": [
+   "Tidak ada A adalah C",
+   "Semua A bukan C"
+  ],
+  "alt": [
+   "Jika semua A adalah B dan tidak ada B yang C, maka?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Tidak ada A yang B. Semua C adalah A. Kesimpulan yang valid adalah?",
+  "t": "Tidak ada C yang B",
+  "x": [
+   "Tidak ada C adalah B",
+   "Semua C bukan B"
+  ],
+  "alt": [
+   "Jika tidak ada A yang B dan semua C adalah A, maka?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua A adalah B. Sebagian C adalah A. Kesimpulan yang valid adalah?",
+  "t": "Sebagian C adalah B",
+  "x": [
+   "Beberapa C adalah B"
+  ],
+  "alt": [
+   "Jika semua A adalah B dan sebagian C adalah A, maka?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua A adalah B. Semua C adalah B. Kesimpulan yang dapat ditarik secara pasti adalah?",
+  "t": "Tidak ada kesimpulan yang pasti",
+  "x": [
+   "Tidak dapat ditarik kesimpulan",
+   "Tidak dapat disimpulkan",
+   "Tidak ada kesimpulan yang valid"
+  ],
+  "alt": [
+   "Jika semua A adalah B dan semua C adalah B, apakah semua A adalah C?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Sebagian A adalah B. Sebagian B adalah C. Kesimpulan yang dapat ditarik secara pasti adalah?",
+  "t": "Tidak ada kesimpulan yang pasti",
+  "x": [
+   "Tidak dapat ditarik kesimpulan",
+   "Tidak dapat disimpulkan",
+   "Tidak ada kesimpulan yang valid"
+  ],
+  "alt": [
+   "Jika sebagian A adalah B dan sebagian B adalah C, apakah sebagian A adalah C pasti benar?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua apel adalah buah. Sebagian buah berwarna merah. Apakah pasti benar bahwa sebagian apel berwarna merah?",
+  "t": "Tidak pasti (tidak dapat ditentukan)",
+  "x": [
+   "Tidak dapat ditentukan",
+   "Belum tentu",
+   "Tidak"
+  ],
+  "alt": [
+   "Semua apel adalah buah dan sebagian buah berwarna merah. Benarkah sebagian apel berwarna merah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua kucing adalah hewan. Semua anjing adalah hewan. Apakah pasti benar bahwa semua kucing adalah anjing?",
+  "t": "Salah",
+  "x": [
+   "Tidak benar",
+   "Tidak",
+   "Pasti salah"
+  ],
+  "alt": [
+   "Jika semua kucing dan semua anjing adalah hewan, benarkah semua kucing adalah anjing?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Semua A adalah B. Semua B adalah C. Apakah pasti benar bahwa semua C adalah A?",
+  "t": "Tidak pasti (tidak dapat ditentukan)",
+  "x": [
+   "Tidak dapat ditentukan",
+   "Belum tentu",
+   "Tidak"
+  ],
+  "alt": [
+   "Jika semua A adalah B dan semua B adalah C, apakah semua C pasti adalah A?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kesalahan penalaran \"Semua A adalah B, C adalah B, maka C adalah A\" disebut kesalahan?",
+  "t": "term tengah tidak terdistribusi",
+  "x": [
+   "undistributed middle",
+   "middle term tidak terdistribusi"
+  ],
+  "alt": [
+   "Silogisme kategorik dengan dua premis afirmatif yang berbagi predikat tidak menghasilkan kesimpulan valid karena?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Term yang muncul pada kedua premis tetapi tidak muncul pada kesimpulan disebut?",
+  "t": "term tengah",
+  "x": [
+   "middle term",
+   "term penengah",
+   "term menengah"
+  ],
+  "alt": [
+   "Istilah penghubung antara dua premis silogisme kategorik disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Premis pertama: p -> q. Premis kedua: p. Kesimpulan: q. Aturan penarikan kesimpulan ini disebut?",
+  "t": "modus ponens",
+  "x": [
+   "Modus Ponens"
+  ],
+  "alt": [
+   "Penarikan kesimpulan dengan premis p -> q dan p menghasilkan q disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Premis pertama: p -> q. Premis kedua: ~q. Kesimpulan: ~p. Aturan penarikan kesimpulan ini disebut?",
+  "t": "modus tollens",
+  "x": [
+   "Modus Tollens"
+  ],
+  "alt": [
+   "Penarikan kesimpulan dengan premis p -> q dan ~q menghasilkan ~p disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Premis pertama: p -> q. Premis kedua: q -> r. Kesimpulan: p -> r. Aturan penarikan kesimpulan ini disebut?",
+  "t": "silogisme (hipotetik)",
+  "x": [
+   "silogisme hipotetik",
+   "Silogisme"
+  ],
+  "alt": [
+   "Penarikan kesimpulan dengan premis p -> q dan q -> r menghasilkan p -> r disebut?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Premis pertama: p atau q. Premis kedua: bukan p. Kesimpulan: q. Aturan penarikan kesimpulan ini disebut?",
+  "t": "silogisme disjungtif",
+  "x": [
+   "Silogisme Disjungtif",
+   "disjungtif"
+  ],
+  "alt": [
+   "Penarikan kesimpulan dengan premis p v q dan ~p menghasilkan q disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika hujan maka jalan basah. Hari ini hujan. Kesimpulannya?",
+  "t": "Jalan basah",
+  "alt": [
+   "Jalan menjadi basah"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika hujan maka jalan basah. Jalan tidak basah. Kesimpulannya?",
+  "t": "Tidak hujan",
+  "alt": [
+   "Hari tidak hujan",
+   "Tidak turun hujan"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika Andi rajin belajar maka ia lulus. Jika Andi lulus maka ia senang. Andi rajin belajar. Kesimpulannya?",
+  "t": "Andi senang",
+  "alt": [
+   "Andi merasa senang"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika hujan maka jalan basah. Jalan basah. Kesimpulan apa yang dapat ditarik secara pasti?",
+  "t": "Tidak ada (tidak dapat disimpulkan bahwa hujan)",
+  "alt": [
+   "Tidak dapat disimpulkan",
+   "Tidak dapat ditentukan"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kesalahan penalaran \"p -> q, q, maka p\" disebut kesalahan?",
+  "t": "mengafirmasi konsekuen",
+  "x": [
+   "affirming the consequent",
+   "afirmasi konsekuen"
+  ],
+  "alt": [
+   "Menyimpulkan p dari p -> q dan q merupakan kesalahan yang disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kesalahan penalaran \"p -> q, ~p, maka ~q\" disebut kesalahan?",
+  "t": "menyangkal anteseden",
+  "x": [
+   "denying the antecedent",
+   "penyangkalan anteseden"
+  ],
+  "alt": [
+   "Menyimpulkan ~q dari p -> q dan ~p merupakan kesalahan yang disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Ani berada di rumah atau di kantor. Ani tidak di rumah. Kesimpulannya?",
+  "t": "Ani di kantor",
+  "alt": [
+   "Ani berada di kantor"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa invers dari pernyataan p -> q?",
+  "t": "~p -> ~q",
+  "x": [
+   "jika bukan p maka bukan q"
+  ],
+  "alt": [
+   "Invers dari implikasi p -> q adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Apa konvers dari pernyataan p -> q?",
+  "t": "q -> p",
+  "x": [
+   "jika q maka p"
+  ],
+  "alt": [
+   "Konvers dari implikasi p -> q adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Apa kontraposisi dari pernyataan p -> q?",
+  "t": "~q -> ~p",
+  "x": [
+   "jika bukan q maka bukan p"
+  ],
+  "alt": [
+   "Kontraposisi dari implikasi p -> q adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Pernyataan yang ekuivalen (setara) dengan implikasi p -> q adalah?",
+  "t": "kontraposisinya (~q -> ~p)",
+  "x": [
+   "kontraposisi",
+   "~q -> ~p",
+   "~p v q",
+   "~p atau q"
+  ],
+  "alt": [
+   "Bentuk yang selalu bernilai sama dengan p -> q adalah?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Konvers dan invers dari suatu implikasi memiliki hubungan?",
+  "t": "saling ekuivalen",
+  "x": [
+   "ekuivalen",
+   "setara"
+  ],
+  "alt": [
+   "Hubungan nilai kebenaran antara konvers dan invers suatu implikasi adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa konvers dari \"Jika hujan maka jalan basah\"?",
+  "t": "Jika jalan basah maka hujan",
+  "alt": [
+   "Konvers dari kalimat \"jika hujan maka jalan basah\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa invers dari \"Jika hujan maka jalan basah\"?",
+  "t": "Jika tidak hujan maka jalan tidak basah",
+  "alt": [
+   "Invers dari kalimat \"jika hujan maka jalan basah\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kontraposisi dari \"Jika hujan maka jalan basah\"?",
+  "t": "Jika jalan tidak basah maka tidak hujan",
+  "alt": [
+   "Kontraposisi dari kalimat \"jika hujan maka jalan basah\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi dari p -> q?",
+  "t": "p ^ ~q",
+  "x": [
+   "p dan bukan q",
+   "p ∧ ~q"
+  ],
+  "alt": [
+   "Negasi dari implikasi p -> q adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi dari \"Jika hujan maka banjir\"?",
+  "t": "Hujan dan tidak banjir",
+  "alt": [
+   "Negasi dari \"jika hujan maka banjir\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi (hukum De Morgan) dari p ^ q?",
+  "t": "~p v ~q",
+  "x": [
+   "~p ∨ ~q",
+   "bukan p atau bukan q"
+  ],
+  "alt": [
+   "Menurut hukum De Morgan, ~(p ^ q) ekuivalen dengan?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Apa negasi (hukum De Morgan) dari p v q?",
+  "t": "~p ^ ~q",
+  "x": [
+   "~p ∧ ~q",
+   "bukan p dan bukan q"
+  ],
+  "alt": [
+   "Menurut hukum De Morgan, ~(p v q) ekuivalen dengan?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Apa negasi dari \"Hari ini hujan dan dingin\"?",
+  "t": "Hari ini tidak hujan atau tidak dingin",
+  "alt": [
+   "Negasi dari pernyataan \"hari ini hujan dan dingin\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi dari \"Budi pandai atau rajin\"?",
+  "t": "Budi tidak pandai dan tidak rajin",
+  "alt": [
+   "Negasi dari pernyataan \"Budi pandai atau rajin\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi dari \"Semua siswa lulus ujian\"?",
+  "t": "Ada (sebagian) siswa yang tidak lulus ujian",
+  "x": [
+   "Beberapa siswa tidak lulus ujian",
+   "Tidak semua siswa lulus ujian",
+   "Sebagian siswa tidak lulus"
+  ],
+  "alt": [
+   "Negasi dari \"semua siswa lulus ujian\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi dari \"Ada mahasiswa yang rajin\"?",
+  "t": "Semua mahasiswa tidak rajin",
+  "x": [
+   "Tidak ada mahasiswa yang rajin",
+   "Semua mahasiswa malas"
+  ],
+  "alt": [
+   "Negasi dari \"ada mahasiswa yang rajin\" adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa negasi dari negasi p (~(~p))?",
+  "t": "p",
+  "x": [
+   "p itu sendiri"
+  ],
+  "alt": [
+   "Hukum negasi ganda menyatakan ~(~p) ekuivalen dengan?"
+  ],
+  "c": "penalaran",
+  "s": "Logika_matematika"
+ },
+ {
+  "q": "Kapan pernyataan implikasi p -> q bernilai salah?",
+  "t": "Jika p benar dan q salah",
+  "x": [
+   "p benar q salah",
+   "p benar dan q salah"
+  ],
+  "alt": [
+   "Implikasi p -> q hanya bernilai salah ketika?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kapan pernyataan konjungsi p ^ q bernilai benar?",
+  "t": "Hanya jika p dan q keduanya benar",
+  "x": [
+   "jika p dan q benar",
+   "keduanya benar"
+  ],
+  "alt": [
+   "Konjungsi p dan q bernilai benar jika?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kapan pernyataan disjungsi p v q bernilai salah?",
+  "t": "Hanya jika p dan q keduanya salah",
+  "x": [
+   "keduanya salah"
+  ],
+  "alt": [
+   "Disjungsi p atau q bernilai salah jika?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kapan pernyataan biimplikasi p <-> q bernilai benar?",
+  "t": "Jika p dan q bernilai sama (sama-sama benar atau sama-sama salah)",
+  "x": [
+   "nilai kebenaran p dan q sama",
+   "p dan q sama-sama benar atau sama-sama salah"
+  ],
+  "alt": [
+   "Biimplikasi p <-> q benar jika?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Pernyataan yang selalu bernilai benar untuk setiap nilai kebenaran komponennya disebut?",
+  "t": "tautologi",
+  "x": [
+   "Tautologi"
+  ],
+  "alt": [
+   "Contoh: p v ~p. Pernyataan yang selalu benar disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Pernyataan yang selalu bernilai salah untuk setiap nilai kebenaran komponennya disebut?",
+  "t": "kontradiksi",
+  "x": [
+   "Kontradiksi"
+  ],
+  "alt": [
+   "Contoh: p ^ ~p. Pernyataan yang selalu salah disebut?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa baris pada tabel kebenaran dengan 2 variabel pernyataan?",
+  "t": "4",
+  "alt": [
+   "Tabel kebenaran untuk 2 variabel (p dan q) memiliki berapa baris?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa baris pada tabel kebenaran dengan 3 variabel pernyataan?",
+  "t": "8",
+  "alt": [
+   "Tabel kebenaran untuk 3 variabel (p, q, r) memiliki berapa baris?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa baris pada tabel kebenaran dengan 4 variabel pernyataan?",
+  "t": "16",
+  "alt": [
+   "Tabel kebenaran untuk 4 variabel memiliki berapa baris?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa simbol yang dipakai untuk kuantor universal (\"untuk semua\")?",
+  "t": "∀",
+  "x": [
+   "untuk semua",
+   "kuantor universal",
+   "A terbalik"
+  ],
+  "alt": [
+   "Simbol \"untuk setiap\" dalam logika adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa simbol yang dipakai untuk kuantor eksistensial (\"terdapat/ada\")?",
+  "t": "∃",
+  "x": [
+   "terdapat",
+   "kuantor eksistensial",
+   "E terbalik"
+  ],
+  "alt": [
+   "Simbol \"terdapat\" dalam logika adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Panas : Dingin = Tinggi : ...",
+  "t": "Rendah",
+  "x": [
+   "rendah"
+  ],
+  "alt": [
+   "Analogi Panas : Dingin sebagaimana Tinggi : ...",
+   "Panas berbanding Dingin seperti Tinggi berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Siang : Malam = Terang : ...",
+  "t": "Gelap",
+  "alt": [
+   "Analogi Siang : Malam sebagaimana Terang : ...",
+   "Siang berbanding Malam seperti Terang berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Besar : Kecil = Jauh : ...",
+  "t": "Dekat",
+  "alt": [
+   "Analogi Besar : Kecil sebagaimana Jauh : ...",
+   "Besar berbanding Kecil seperti Jauh berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Burung : Sayap = Ikan : ...",
+  "t": "Sirip",
+  "alt": [
+   "Analogi Burung : Sayap sebagaimana Ikan : ...",
+   "Burung berbanding Sayap seperti Ikan berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Pisau : Memotong = Pena : ...",
+  "t": "Menulis",
+  "alt": [
+   "Analogi Pisau : Memotong sebagaimana Pena : ...",
+   "Pisau berbanding Memotong seperti Pena berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Mata : Melihat = Telinga : ...",
+  "t": "Mendengar",
+  "alt": [
+   "Analogi Mata : Melihat sebagaimana Telinga : ...",
+   "Mata berbanding Melihat seperti Telinga berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Haus : Minum = Lapar : ...",
+  "t": "Makan",
+  "alt": [
+   "Analogi Haus : Minum sebagaimana Lapar : ...",
+   "Haus berbanding Minum seperti Lapar berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Dokter : Rumah sakit = Guru : ...",
+  "t": "Sekolah",
+  "alt": [
+   "Analogi Dokter : Rumah sakit sebagaimana Guru : ...",
+   "Dokter berbanding Rumah sakit seperti Guru berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Buku : Perpustakaan = Uang : ...",
+  "t": "Bank",
+  "x": [
+   "bank"
+  ],
+  "alt": [
+   "Analogi Buku : Perpustakaan sebagaimana Uang : ...",
+   "Buku berbanding Perpustakaan seperti Uang berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jari : Tangan = Daun : ...",
+  "t": "Pohon",
+  "alt": [
+   "Analogi Jari : Tangan sebagaimana Daun : ...",
+   "Jari berbanding Tangan seperti Daun berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Hari : Minggu = Bulan : ...",
+  "t": "Tahun",
+  "alt": [
+   "Analogi Hari : Minggu sebagaimana Bulan : ...",
+   "Hari berbanding Minggu seperti Bulan berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Pandai : Cerdas = Rajin : ...",
+  "t": "Tekun",
+  "x": [
+   "giat",
+   "ulet"
+  ],
+  "alt": [
+   "Analogi Pandai : Cerdas sebagaimana Rajin : ...",
+   "Pandai berbanding Cerdas seperti Rajin berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Raja : Kerajaan = Presiden : ...",
+  "t": "Negara",
+  "alt": [
+   "Analogi Raja : Kerajaan sebagaimana Presiden : ...",
+   "Raja berbanding Kerajaan seperti Presiden berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Senin : Selasa = Januari : ...",
+  "t": "Februari",
+  "alt": [
+   "Analogi Senin : Selasa sebagaimana Januari : ...",
+   "Senin berbanding Selasa seperti Januari berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Kaki : Sepatu = Tangan : ...",
+  "t": "Sarung tangan",
+  "alt": [
+   "Analogi Kaki : Sepatu sebagaimana Tangan : ...",
+   "Kaki berbanding Sepatu seperti Tangan berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Ayam : Telur = Sapi : ...",
+  "t": "Susu",
+  "x": [
+   "susu sapi"
+  ],
+  "alt": [
+   "Analogi Ayam : Telur sebagaimana Sapi : ...",
+   "Ayam berbanding Telur seperti Sapi berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Pilot : Pesawat = Masinis : ...",
+  "t": "Kereta api",
+  "x": [
+   "kereta"
+  ],
+  "alt": [
+   "Analogi Pilot : Pesawat sebagaimana Masinis : ...",
+   "Pilot berbanding Pesawat seperti Masinis berbanding ..."
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Hubungan kata pada analogi \"Panas : Dingin\" termasuk hubungan?",
+  "t": "antonim (lawan kata)",
+  "x": [
+   "antonim",
+   "lawan kata"
+  ],
+  "alt": [
+   "Pasangan kata panas dan dingin memiliki hubungan?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Hubungan kata pada analogi \"Pandai : Cerdas\" termasuk hubungan?",
+  "t": "sinonim (persamaan kata)",
+  "x": [
+   "sinonim",
+   "persamaan kata"
+  ],
+  "alt": [
+   "Pasangan kata pandai dan cerdas memiliki hubungan?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Hubungan kata pada analogi \"Hujan : Banjir\" termasuk hubungan?",
+  "t": "sebab-akibat",
+  "x": [
+   "sebab akibat",
+   "kausal"
+  ],
+  "alt": [
+   "Pasangan kata hujan dan banjir memiliki hubungan?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Andi lebih tinggi daripada Budi. Budi lebih tinggi daripada Cici. Siapa yang paling pendek?",
+  "t": "Cici",
+  "alt": [
+   "Jika Andi lebih tinggi dari Budi dan Budi lebih tinggi dari Cici, siapa yang terpendek?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Andi lebih tinggi daripada Budi. Budi lebih tinggi daripada Cici. Siapa yang paling tinggi?",
+  "t": "Andi",
+  "alt": [
+   "Jika Andi lebih tinggi dari Budi dan Budi lebih tinggi dari Cici, siapa yang tertinggi?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Pita lebih berat daripada Rani, dan Rani lebih berat daripada Sari. Siapa yang paling ringan?",
+  "t": "Sari",
+  "alt": [
+   "Jika Pita lebih berat dari Rani dan Rani lebih berat dari Sari, siapa yang teringan?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika kemarin adalah hari Selasa, hari apakah besok?",
+  "t": "Kamis",
+  "alt": [
+   "Kemarin Selasa. Besok hari apa?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika lusa adalah hari Jumat, hari apakah hari ini?",
+  "t": "Rabu",
+  "alt": [
+   "Lusa hari Jumat. Hari ini hari apa?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika hari ini hari Rabu, hari apakah 3 hari kemudian?",
+  "t": "Sabtu",
+  "alt": [
+   "Hari ini Rabu. Hari apa 3 hari lagi?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Dalam penalaran verbal (benar/salah/tidak dapat ditentukan), jawaban apa yang tepat jika informasi dalam bacaan tidak cukup untuk menilai pernyataan?",
+  "t": "Tidak dapat ditentukan",
+  "x": [
+   "Tidak dapat ditentukan",
+   "tidak dapat disimpulkan",
+   "cannot say"
+  ],
+  "alt": [
+   "Jika teks tidak memuat informasi yang cukup untuk menilai suatu pernyataan, jawabannya adalah?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Seorang ayah berumur 40 tahun dan anaknya 10 tahun. Berapa tahun lagi umur ayah menjadi tiga kali umur anak?",
+  "t": "5",
+  "x": [
+   "5 tahun lagi",
+   "5 tahun"
+  ],
+  "alt": [
+   "Umur ayah 40 tahun dan umur anak 10 tahun. Dalam berapa tahun umur ayah tepat tiga kali umur anak?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Jika 5 mesin membuat 5 barang dalam 5 menit, berapa menit yang dibutuhkan 100 mesin untuk membuat 100 barang?",
+  "t": "5",
+  "x": [
+   "5 menit"
+  ],
+  "alt": [
+   "Lima mesin membuat 5 barang dalam 5 menit. Berapa menit 100 mesin membuat 100 barang?"
+  ],
+  "c": "penalaran",
+  "s": "umum"
+ },
+ {
+  "q": "Apa yang dimaksud dengan psikotes (tes psikologi)?",
+  "t": "Pengukuran aspek psikologis dengan tes terstandar oleh evaluator terlatih",
+  "x": [
+   "pengukuran psikologis terstandar",
+   "tes untuk mengukur kemampuan, kepribadian, atau perilaku individu"
+  ],
+  "alt": [
+   "Pengertian psikotes adalah?",
+   "Tes psikologi adalah?"
+  ],
+  "c": "psikotes",
+  "s": "Psikotes"
+ },
+ {
+  "q": "Ilmu yang mendukung pengembangan dan penggunaan tes psikologi disebut?",
+  "t": "psikometri",
+  "x": [
+   "Psikometri"
+  ],
+  "alt": [
+   "Bidang yang mempelajari pengukuran psikologis secara kuantitatif dan statistik adalah?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Siapa tokoh Inggris yang dikenal mencetuskan istilah \"psikometri\"?",
+  "t": "Francis Galton",
+  "x": [
+   "Galton",
+   "Sir Francis Galton"
+  ],
+  "alt": [
+   "Pencetus istilah psikometri adalah?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Apa arti validitas dalam tes psikologi?",
+  "t": "Sejauh mana tes mengukur apa yang seharusnya diukur",
+  "x": [
+   "tes mengukur apa yang hendak diukur",
+   "ketepatan alat ukur"
+  ],
+  "alt": [
+   "Validitas tes menunjukkan?",
+   "Tes dikatakan valid jika?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Apa arti reliabilitas dalam tes psikologi?",
+  "t": "Konsistensi hasil pengukuran tes",
+  "x": [
+   "keandalan",
+   "konsistensi skor",
+   "keajegan"
+  ],
+  "alt": [
+   "Reliabilitas tes menunjukkan?",
+   "Tes dikatakan reliabel jika?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Apa arti standardisasi dalam tes psikologi?",
+  "t": "Prosedur dan penskoran tes seragam bagi semua peserta",
+  "x": [
+   "prosedur tes yang seragam"
+  ],
+  "alt": [
+   "Standardisasi tes berarti?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Apa fungsi norma tes dalam psikologi?",
+  "t": "Sebagai pembanding untuk menafsirkan skor individu terhadap kelompoknya",
+  "x": [
+   "membandingkan skor individu dengan kelompok",
+   "menafsirkan skor"
+  ],
+  "alt": [
+   "Norma tes digunakan untuk?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Tes yang mengukur kemampuan maksimal (kecerdasan, bakat, prestasi) dibedakan dari tes yang mengukur perilaku khas seperti kepribadian. Tes jenis pertama disebut tes?",
+  "t": "kemampuan (ability test)",
+  "x": [
+   "tes kemampuan",
+   "tes performa maksimum",
+   "ability test"
+  ],
+  "alt": [
+   "Tes kecerdasan, bakat, dan prestasi termasuk tes?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes psikologi yang memakai stimulus samar/ambigu (misalnya bercak tinta atau gambar) agar peserta memproyeksikan isi kepribadiannya disebut tes?",
+  "t": "proyektif",
+  "x": [
+   "tes proyektif",
+   "projektif"
+  ],
+  "alt": [
+   "Rorschach, TAT, dan tes gambar termasuk jenis tes?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes kepribadian berbentuk kuesioner dengan butir pernyataan yang dijawab sendiri oleh peserta disebut?",
+  "t": "inventori kepribadian (tes objektif/self-report)",
+  "x": [
+   "inventori",
+   "tes objektif",
+   "self-report",
+   "tes laporan diri"
+  ],
+  "alt": [
+   "MMPI, EPPS, dan PAPI Kostick termasuk jenis tes?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa nama tes kepribadian modern paling awal yang dikembangkan pada Perang Dunia I untuk menyaring calon tentara Amerika Serikat?",
+  "t": "Woodworth Personal Data Sheet",
+  "x": [
+   "Inventori Woodworth",
+   "Woodworth Personal Data Sheet"
+  ],
+  "alt": [
+   "Inventori laporan diri awal yang dibuat di masa Perang Dunia I untuk Angkatan Darat AS adalah?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Pada tahun berapa Alfred Binet dan Théodore Simon menerbitkan skala kecerdasan pertama (tes Binet-Simon)?",
+  "t": "1905",
+  "alt": [
+   "Tes kecerdasan Binet-Simon diterbitkan pada tahun?",
+   "Kapan tes Binet-Simon pertama kali diterbitkan?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Siapa dua psikolog Prancis yang menyusun tes kecerdasan modern pertama pada tahun 1905?",
+  "t": "Alfred Binet dan Théodore Simon",
+  "x": [
+   "Binet dan Simon",
+   "Alfred Binet and Theodore Simon"
+  ],
+  "alt": [
+   "Tes Binet-Simon tahun 1905 disusun oleh?",
+   "Siapa pencipta skala kecerdasan Binet-Simon pada tahun 1905?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Apa tujuan awal Binet dan Simon menyusun tes kecerdasan pada tahun 1905?",
+  "t": "Mengidentifikasi anak sekolah dengan hambatan intelektual",
+  "x": [
+   "mengidentifikasi anak berkesulitan belajar",
+   "mendeteksi anak dengan hambatan intelektual"
+  ],
+  "alt": [
+   "Tes Binet-Simon pada tahun 1905 dibuat untuk?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Tes Binet-Simon menjadi dasar dari skala kecerdasan yang kemudian dikembangkan di Amerika, yaitu?",
+  "t": "Stanford-Binet",
+  "x": [
+   "Skala Kecerdasan Stanford-Binet",
+   "Stanford Binet"
+  ],
+  "alt": [
+   "Skala kecerdasan yang berasal dari tes Binet-Simon adalah?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "Siapa psikolog Amerika yang merevisi tes Binet menjadi Stanford-Binet pada tahun 1916?",
+  "t": "Lewis Terman",
+  "x": [
+   "Terman",
+   "Lewis M. Terman"
+  ],
+  "alt": [
+   "Stanford-Binet 1916 disusun oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa rumus Intelligence Quotient (IQ) klasik?",
+  "t": "IQ = (MA / CA) x 100",
+  "x": [
+   "IQ = MA/CA x 100",
+   "IQ = (usia mental / usia kronologis) x 100",
+   "(MA/CA) x 100",
+   "IQ = MA/CA × 100"
+  ],
+  "alt": [
+   "Bagaimana rumus menghitung IQ dari usia mental dan usia kronologis?",
+   "Rumus IQ menurut Stern adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada rumus IQ = (MA/CA) x 100, apa kepanjangan MA?",
+  "t": "Mental Age (usia mental)",
+  "x": [
+   "usia mental",
+   "Mental Age"
+  ],
+  "alt": [
+   "Pada rumus IQ = (MA/CA) x 100, MA adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada rumus IQ = (MA/CA) x 100, apa kepanjangan CA?",
+  "t": "Chronological Age (usia kronologis)",
+  "x": [
+   "usia kronologis",
+   "Chronological Age",
+   "usia sebenarnya",
+   "usia kalender"
+  ],
+  "alt": [
+   "Pada rumus IQ = (MA/CA) x 100, CA adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog Jerman yang mengusulkan konsep hasil bagi kecerdasan (intelligence quotient) pada tahun 1912?",
+  "t": "William Stern",
+  "x": [
+   "Stern",
+   "Wilhelm Stern"
+  ],
+  "alt": [
+   "Rumus IQ (hasil bagi usia mental dan usia kronologis) pertama kali diusulkan pada tahun 1912 oleh?",
+   "Siapa pencetus konsep IQ sebagai rasio usia mental terhadap usia kronologis pada tahun 1912?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Seorang anak berusia kronologis 10 tahun memiliki usia mental 12 tahun. Berapakah IQ-nya?",
+  "t": "120",
+  "x": [
+   "IQ 120"
+  ],
+  "alt": [
+   "Jika MA = 12 tahun dan CA = 10 tahun, IQ anak tersebut adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Seorang anak berusia kronologis 10 tahun memiliki usia mental 8 tahun. Berapakah IQ-nya?",
+  "t": "80",
+  "x": [
+   "IQ 80"
+  ],
+  "alt": [
+   "Jika MA = 8 tahun dan CA = 10 tahun, IQ anak tersebut adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Seorang anak berusia kronologis 8 tahun memiliki usia mental 10 tahun. Berapakah IQ-nya?",
+  "t": "125",
+  "x": [
+   "IQ 125"
+  ],
+  "alt": [
+   "Jika MA = 10 tahun dan CA = 8 tahun, IQ anak tersebut adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Seorang anak memiliki IQ 120 dan usia kronologis 10 tahun. Berapakah usia mentalnya?",
+  "t": "12 tahun",
+  "x": [
+   "12"
+  ],
+  "alt": [
+   "Jika IQ = 120 dan CA = 10 tahun, usia mental anak tersebut adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada tes IQ dengan skala Wechsler, berapakah nilai rata-rata (mean) IQ populasi?",
+  "t": "100",
+  "x": [
+   "IQ 100",
+   "seratus"
+  ],
+  "alt": [
+   "Rata-rata skor IQ standar adalah?",
+   "Skor IQ rata-rata populasi menurut skala deviasi adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada tes IQ skala Wechsler, berapakah simpangan baku (standar deviasi) IQ?",
+  "t": "15",
+  "x": [
+   "SD 15",
+   "simpangan baku 15"
+  ],
+  "alt": [
+   "Standar deviasi skor IQ pada skala Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa persen populasi yang memiliki IQ dalam rentang satu simpangan baku dari rata-rata (IQ 85-115)?",
+  "t": "sekitar 68%",
+  "x": [
+   "68%",
+   "68 persen",
+   "68,27%"
+  ],
+  "alt": [
+   "Rentang IQ 85 sampai 115 mencakup berapa persen populasi?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa persen populasi yang memiliki IQ dalam rentang dua simpangan baku dari rata-rata (IQ 70-130)?",
+  "t": "sekitar 95%",
+  "x": [
+   "95%",
+   "95 persen",
+   "95,45%"
+  ],
+  "alt": [
+   "Rentang IQ 70 sampai 130 mencakup berapa persen populasi?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa persen populasi yang memiliki IQ dalam rentang tiga simpangan baku dari rata-rata (IQ 55-145)?",
+  "t": "sekitar 99,7%",
+  "x": [
+   "99,7%",
+   "99.7%",
+   "99,73%"
+  ],
+  "alt": [
+   "Rentang IQ 55 sampai 145 mencakup berapa persen populasi?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Distribusi skor IQ pada populasi umum mengikuti kurva?",
+  "t": "normal (lonceng)",
+  "x": [
+   "kurva normal",
+   "distribusi normal",
+   "kurva lonceng",
+   "bell curve"
+  ],
+  "alt": [
+   "Bentuk distribusi skor IQ dalam populasi adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Skor IQ 130 berada berapa simpangan baku di atas rata-rata (SD 15)?",
+  "t": "2 simpangan baku",
+  "x": [
+   "2 SD",
+   "dua simpangan baku"
+  ],
+  "alt": [
+   "IQ 130 setara dengan berapa SD di atas rata-rata jika SD = 15?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 130 ke atas termasuk kategori?",
+  "t": "Sangat superior",
+  "x": [
+   "Very superior",
+   "sangat cerdas",
+   "jenius",
+   "Gifted"
+  ],
+  "alt": [
+   "Kategori IQ 130 ke atas pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 120-129 termasuk kategori?",
+  "t": "Superior",
+  "x": [
+   "Cerdas",
+   "superior"
+  ],
+  "alt": [
+   "Kategori IQ 120-129 pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 110-119 termasuk kategori?",
+  "t": "Di atas rata-rata (rata-rata atas)",
+  "x": [
+   "High average",
+   "rata-rata atas",
+   "di atas rata-rata"
+  ],
+  "alt": [
+   "Kategori IQ 110-119 pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 90-109 termasuk kategori?",
+  "t": "Rata-rata (normal)",
+  "x": [
+   "Average",
+   "rata-rata",
+   "normal"
+  ],
+  "alt": [
+   "Kategori IQ 90-109 pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 80-89 termasuk kategori?",
+  "t": "Di bawah rata-rata (rata-rata bawah)",
+  "x": [
+   "Low average",
+   "rata-rata bawah",
+   "di bawah rata-rata"
+  ],
+  "alt": [
+   "Kategori IQ 80-89 pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 70-79 termasuk kategori?",
+  "t": "Borderline (ambang batas)",
+  "x": [
+   "Borderline",
+   "perbatasan",
+   "ambang"
+  ],
+  "alt": [
+   "Kategori IQ 70-79 pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Menurut klasifikasi Wechsler, skor IQ 69 ke bawah termasuk kategori?",
+  "t": "Disabilitas intelektual (terbelakang mental)",
+  "x": [
+   "Retardasi mental",
+   "Terbelakang mental",
+   "Intellectual disability",
+   "Extremely low"
+  ],
+  "alt": [
+   "Kategori IQ 69 ke bawah pada klasifikasi Wechsler adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog Amerika yang menyusun skala kecerdasan Wechsler (WAIS, WISC)?",
+  "t": "David Wechsler",
+  "x": [
+   "Wechsler"
+  ],
+  "alt": [
+   "Pencipta skala WAIS dan WISC adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan WAIS?",
+  "t": "Wechsler Adult Intelligence Scale",
+  "x": [
+   "Skala Kecerdasan Dewasa Wechsler"
+  ],
+  "alt": [
+   "WAIS adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan WISC?",
+  "t": "Wechsler Intelligence Scale for Children",
+  "x": [
+   "Skala Kecerdasan Anak Wechsler"
+  ],
+  "alt": [
+   "WISC adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan WPPSI?",
+  "t": "Wechsler Preschool and Primary Scale of Intelligence",
+  "x": [
+   "Skala kecerdasan Wechsler untuk prasekolah dan sekolah dasar awal"
+  ],
+  "alt": [
+   "WPPSI adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog Inggris yang mengemukakan teori dua faktor kecerdasan, yaitu faktor umum (g) dan faktor khusus (s)?",
+  "t": "Charles Spearman",
+  "x": [
+   "Spearman",
+   "Charles E. Spearman"
+  ],
+  "alt": [
+   "Pencetus konsep faktor g (general intelligence) adalah?",
+   "Teori dua faktor kecerdasan dikemukakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa arti huruf \"g\" dalam teori Spearman?",
+  "t": "general intelligence (kecerdasan umum)",
+  "x": [
+   "kecerdasan umum",
+   "faktor umum",
+   "general factor"
+  ],
+  "alt": [
+   "Faktor g pada teori Spearman adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa tokoh yang mengemukakan teori kemampuan mental primer (Primary Mental Abilities)?",
+  "t": "L. L. Thurstone",
+  "x": [
+   "Thurstone",
+   "Louis Leon Thurstone",
+   "Louis L. Thurstone"
+  ],
+  "alt": [
+   "Teori Primary Mental Abilities dikemukakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah kemampuan mental primer menurut Thurstone?",
+  "t": "7",
+  "x": [
+   "tujuh",
+   "7 kemampuan"
+  ],
+  "alt": [
+   "Thurstone mengusulkan berapa kemampuan mental primer?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog yang mengembangkan model Struktur Intelek (Structure of Intellect) dengan tiga dimensi: operasi, konten, dan produk?",
+  "t": "J. P. Guilford",
+  "x": [
+   "Guilford",
+   "Joy Paul Guilford"
+  ],
+  "alt": [
+   "Model Structure of Intellect dikemukakan oleh?",
+   "Teori kecerdasan tiga dimensi (operasi, konten, produk) berasal dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa tokoh yang mengemukakan teori kecerdasan majemuk (multiple intelligences) pada tahun 1983?",
+  "t": "Howard Gardner",
+  "x": [
+   "Gardner"
+  ],
+  "alt": [
+   "Teori multiple intelligences tahun 1983 dikemukakan oleh?",
+   "Siapa pencetus teori kecerdasan majemuk pada tahun 1983?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Kecerdasan majemuk Howard Gardner meliputi linguistik, logis-matematis, spasial, musikal, kinestetik, interpersonal, intrapersonal, dan satu lagi, yaitu?",
+  "t": "naturalis",
+  "x": [
+   "kecerdasan naturalis",
+   "naturalistik"
+  ],
+  "alt": [
+   "Kedelapan kecerdasan majemuk Gardner adalah linguistik, logis-matematis, spasial, musikal, kinestetik, interpersonal, intrapersonal, dan?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog yang mengemukakan teori kecerdasan triarkis (triarchic theory of intelligence)?",
+  "t": "Robert J. Sternberg",
+  "x": [
+   "Sternberg",
+   "Robert Sternberg"
+  ],
+  "alt": [
+   "Teori triarkis kecerdasan dikemukakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan tiga komponen kecerdasan menurut teori triarkis Sternberg.",
+  "t": "Analitis, kreatif, dan praktis",
+  "x": [
+   "analitik, kreatif, praktis",
+   "analytical, creative, practical"
+  ],
+  "alt": [
+   "Tiga aspek kecerdasan menurut Sternberg adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog yang membedakan kecerdasan cair (fluid) dan kecerdasan terkristalisasi (crystallized)?",
+  "t": "Raymond Cattell",
+  "x": [
+   "Cattell",
+   "R. B. Cattell",
+   "Raymond B. Cattell"
+  ],
+  "alt": [
+   "Konsep fluid intelligence (Gf) dan crystallized intelligence (Gc) dikemukakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Kecerdasan yang berkaitan dengan kemampuan menalar dan memecahkan masalah baru tanpa bergantung pengetahuan yang dipelajari disebut kecerdasan?",
+  "t": "cair (fluid)",
+  "x": [
+   "fluid intelligence",
+   "kecerdasan fluid",
+   "Gf"
+  ],
+  "alt": [
+   "Fluid intelligence (Gf) adalah kemampuan?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa tokoh yang mempopulerkan konsep kecerdasan emosional (EQ) lewat buku tahun 1995?",
+  "t": "Daniel Goleman",
+  "x": [
+   "Goleman"
+  ],
+  "alt": [
+   "Penulis buku Emotional Intelligence (1995) yang mempopulerkan EQ adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa pencipta tes Kraepelin?",
+  "t": "Emil Kraepelin",
+  "x": [
+   "Kraepelin"
+  ],
+  "alt": [
+   "Tes Kraepelin dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes Kraepelin mengukur aspek apa?",
+  "t": "Kecepatan, ketelitian, ketahanan kerja, dan stabilitas emosi",
+  "x": [
+   "kecepatan, ketelitian, ketahanan, dan stabilitas",
+   "kecepatan dan ketelitian kerja",
+   "ketahanan kerja"
+  ],
+  "alt": [
+   "Aspek yang diukur oleh tes Kraepelin adalah?",
+   "Tes Kraepelin bertujuan mengukur?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa tugas peserta pada tes Kraepelin?",
+  "t": "Menjumlahkan deretan angka secara berpasangan dari bawah ke atas",
+  "x": [
+   "menjumlahkan angka berderet",
+   "penjumlahan dua angka berurutan",
+   "menjumlahkan dua angka berurutan"
+  ],
+  "alt": [
+   "Dalam tes Kraepelin, peserta diminta untuk?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa pencipta tes Pauli?",
+  "t": "Richard Pauli",
+  "x": [
+   "Pauli",
+   "R. Pauli"
+  ],
+  "alt": [
+   "Tes Pauli dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes Pauli mengukur aspek apa?",
+  "t": "Kecepatan, ketelitian, dan ketahanan kerja",
+  "x": [
+   "ketahanan kerja",
+   "kecepatan dan ketelitian kerja",
+   "ketekunan kerja"
+  ],
+  "alt": [
+   "Tes Pauli bertujuan mengukur?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes psikologi yang peserta diminta melengkapi gambar pada 8 kotak yang berisi stimulus dasar disebut tes?",
+  "t": "Wartegg",
+  "x": [
+   "Tes Wartegg",
+   "WZT",
+   "Wartegg Zeichen Test"
+  ],
+  "alt": [
+   "Tes yang menggunakan 8 kotak dengan stimulus (titik, garis, lengkung, dan sebagainya) adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah kotak stimulus pada tes Wartegg?",
+  "t": "8",
+  "x": [
+   "delapan",
+   "8 kotak"
+  ],
+  "alt": [
+   "Lembar tes Wartegg memiliki berapa kotak?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa pencipta tes Wartegg?",
+  "t": "Ehrig Wartegg",
+  "x": [
+   "Wartegg",
+   "Ehrig Wartegg (Jerman)"
+  ],
+  "alt": [
+   "Tes Wartegg dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes Wartegg termasuk jenis tes?",
+  "t": "proyektif (tes kepribadian)",
+  "x": [
+   "tes proyektif",
+   "kepribadian proyektif"
+  ],
+  "alt": [
+   "Tes Wartegg digolongkan sebagai tes?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan DAP dalam tes psikologi?",
+  "t": "Draw-A-Person",
+  "x": [
+   "Draw a Person",
+   "Draw-a-Person test",
+   "tes gambar orang"
+  ],
+  "alt": [
+   "DAP pada tes gambar singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun tes Draw-A-Man (gambar orang) untuk mengukur kecerdasan anak pada tahun 1926?",
+  "t": "Florence Goodenough",
+  "x": [
+   "Goodenough",
+   "Florence L. Goodenough"
+  ],
+  "alt": [
+   "Tes Draw-A-Man tahun 1926 dibuat oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog yang mengembangkan teknik proyektif Draw-A-Person untuk menilai kepribadian (1949)?",
+  "t": "Karen Machover",
+  "x": [
+   "Machover"
+  ],
+  "alt": [
+   "Penyusun tes proyektif DAP pada tahun 1949 adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan HTP dalam tes psikologi?",
+  "t": "House-Tree-Person",
+  "x": [
+   "House Tree Person",
+   "Rumah-Pohon-Orang"
+  ],
+  "alt": [
+   "HTP pada tes gambar singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa pencipta tes House-Tree-Person (HTP)?",
+  "t": "John Buck",
+  "x": [
+   "John N. Buck",
+   "Buck"
+  ],
+  "alt": [
+   "Tes HTP dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan MMPI?",
+  "t": "Minnesota Multiphasic Personality Inventory",
+  "x": [
+   "Inventori Kepribadian Multifasik Minnesota"
+  ],
+  "alt": [
+   "MMPI adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ },
+ {
+  "q": "MMPI termasuk jenis tes untuk mengukur?",
+  "t": "kepribadian dan psikopatologi (gangguan mental)",
+  "x": [
+   "kepribadian",
+   "psikopatologi",
+   "gangguan psikologis",
+   "kepribadian dan gangguan mental"
+  ],
+  "alt": [
+   "Tujuan tes MMPI adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan EPPS?",
+  "t": "Edwards Personal Preference Schedule",
+  "x": [
+   "Jadwal Preferensi Pribadi Edwards"
+  ],
+  "alt": [
+   "EPPS adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun tes EPPS?",
+  "t": "Allen L. Edwards",
+  "x": [
+   "Edwards",
+   "Allen Edwards"
+  ],
+  "alt": [
+   "EPPS dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "EPPS mengukur berapa kebutuhan (needs) psikologis berdasarkan teori Murray?",
+  "t": "15",
+  "x": [
+   "15 kebutuhan",
+   "lima belas"
+  ],
+  "alt": [
+   "Jumlah kebutuhan yang diukur EPPS adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "EPPS disusun berdasarkan teori kebutuhan dari tokoh?",
+  "t": "Henry Murray",
+  "x": [
+   "Murray",
+   "Henry A. Murray"
+  ],
+  "alt": [
+   "Teori kebutuhan yang mendasari EPPS dikemukakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan DISC dalam tes kepribadian?",
+  "t": "Dominance, Influence, Steadiness, Compliance",
+  "x": [
+   "Dominance Influence Steadiness Conscientiousness",
+   "Dominan, Pengaruh, Stabil, Patuh",
+   "Dominance, Inducement, Submission, Compliance"
+  ],
+  "alt": [
+   "Singkatan DISC terdiri atas?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa tokoh yang mendasari model perilaku DISC lewat buku Emotions of Normal People (1928)?",
+  "t": "William Moulton Marston",
+  "x": [
+   "Marston",
+   "William Marston"
+  ],
+  "alt": [
+   "Teori DISC bermula dari gagasan tokoh yang menulis buku Emotions of Normal People pada 1928, yaitu?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan MBTI?",
+  "t": "Myers-Briggs Type Indicator",
+  "x": [
+   "Myers Briggs Type Indicator"
+  ],
+  "alt": [
+   "MBTI adalah singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa pencipta MBTI?",
+  "t": "Katharine Cook Briggs dan Isabel Briggs Myers",
+  "x": [
+   "Isabel Myers dan Katharine Briggs",
+   "Briggs dan Myers",
+   "ibu dan anak Briggs dan Myers"
+  ],
+  "alt": [
+   "MBTI dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Teori tipe psikologis siapakah yang mendasari MBTI?",
+  "t": "Carl Gustav Jung",
+  "x": [
+   "Carl Jung",
+   "Jung",
+   "C. G. Jung"
+  ],
+  "alt": [
+   "MBTI didasarkan pada teori tipe kepribadian dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah tipe kepribadian pada MBTI?",
+  "t": "16",
+  "x": [
+   "16 tipe",
+   "enam belas"
+  ],
+  "alt": [
+   "MBTI membagi kepribadian menjadi berapa tipe?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan empat dikotomi (pasangan dimensi) pada MBTI.",
+  "t": "E-I, S-N, T-F, J-P",
+  "x": [
+   "Extraversion-Introversion, Sensing-Intuition, Thinking-Feeling, Judging-Perceiving",
+   "EI SN TF JP"
+  ],
+  "alt": [
+   "Empat dimensi MBTI adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan huruf OCEAN pada model kepribadian Big Five?",
+  "t": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
+  "x": [
+   "Keterbukaan, Kehati-hatian, Ekstraversi, Keramahan, Neurotisisme",
+   "Openness, Conscientiousness, Extraversion, Agreeableness, Neurotism"
+  ],
+  "alt": [
+   "Lima faktor kepribadian Big Five (OCEAN) adalah?",
+   "OCEAN pada Big Five Personality singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah dimensi dalam model kepribadian Big Five?",
+  "t": "5",
+  "x": [
+   "lima",
+   "5 faktor"
+  ],
+  "alt": [
+   "Big Five terdiri atas berapa dimensi?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada Big Five, dimensi yang mengukur kecenderungan cemas, mudah marah, dan labil secara emosi disebut?",
+  "t": "Neuroticism",
+  "x": [
+   "Neurotisisme",
+   "neurotik",
+   "Neurotism"
+  ],
+  "alt": [
+   "Dimensi Big Five yang menggambarkan ketidakstabilan emosi adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada Big Five, dimensi yang menggambarkan keteraturan, disiplin, dan tanggung jawab disebut?",
+  "t": "Conscientiousness",
+  "x": [
+   "Kehati-hatian",
+   "Kesungguhan",
+   "Conscientiousness"
+  ],
+  "alt": [
+   "Dimensi Big Five yang menggambarkan ketelitian dan kedisiplinan adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Pada Big Five, dimensi yang menggambarkan keingintahuan, kreativitas, dan keterbukaan pada pengalaman baru disebut?",
+  "t": "Openness",
+  "x": [
+   "Openness to Experience",
+   "Keterbukaan"
+  ],
+  "alt": [
+   "Dimensi Big Five yang menggambarkan keterbukaan terhadap pengalaman adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan TIU pada seleksi CPNS?",
+  "t": "Tes Intelegensia Umum",
+  "x": [
+   "Tes Intelegensi Umum",
+   "Tes Inteligensi Umum"
+  ],
+  "alt": [
+   "TIU singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan TKD dalam seleksi CPNS?",
+  "t": "Tes Kompetensi Dasar",
+  "x": [
+   "SKD",
+   "Seleksi Kompetensi Dasar"
+  ],
+  "alt": [
+   "TKD singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan tiga subtes Seleksi Kompetensi Dasar (SKD) CPNS.",
+  "t": "TWK, TIU, dan TKP",
+  "x": [
+   "Tes Wawasan Kebangsaan, Tes Intelegensia Umum, Tes Karakteristik Pribadi"
+  ],
+  "alt": [
+   "Subtes SKD CPNS terdiri atas?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes apa yang digunakan pada Perang Dunia I untuk menyaring rekrutan Angkatan Darat AS yang bisa membaca (verbal)?",
+  "t": "Army Alpha",
+  "x": [
+   "Tes Army Alpha",
+   "Alpha"
+  ],
+  "alt": [
+   "Tes kecerdasan kelompok verbal untuk rekrutan AS yang melek huruf adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tes apa yang digunakan pada Perang Dunia I untuk rekrutan Angkatan Darat AS yang buta huruf atau tidak bisa berbahasa Inggris (nonverbal)?",
+  "t": "Army Beta",
+  "x": [
+   "Tes Army Beta",
+   "Beta"
+  ],
+  "alt": [
+   "Tes kecerdasan kelompok nonverbal untuk rekrutan yang buta huruf adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikolog yang memimpin penyusunan tes Army Alpha dan Army Beta?",
+  "t": "Robert Yerkes",
+  "x": [
+   "Yerkes",
+   "Robert M. Yerkes"
+  ],
+  "alt": [
+   "Tes Army Alpha dan Beta disusun di bawah pimpinan?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan CFIT?",
+  "t": "Culture Fair Intelligence Test",
+  "x": [
+   "Tes Kecerdasan Bebas Budaya",
+   "Culture Free Intelligence Test"
+  ],
+  "alt": [
+   "CFIT singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun CFIT?",
+  "t": "Raymond B. Cattell",
+  "x": [
+   "Cattell",
+   "Raymond Cattell"
+  ],
+  "alt": [
+   "CFIT dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Tujuan utama CFIT (Culture Fair Intelligence Test) adalah mengukur kecerdasan fluid yang?",
+  "t": "relatif bebas dari pengaruh budaya",
+  "x": [
+   "bebas budaya",
+   "tidak dipengaruhi budaya",
+   "culture fair"
+  ],
+  "alt": [
+   "CFIT dirancang agar hasilnya?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun tes Progressive Matrices?",
+  "t": "John C. Raven",
+  "x": [
+   "Raven",
+   "John Raven",
+   "J. C. Raven"
+  ],
+  "alt": [
+   "Raven's Progressive Matrices dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Raven's Progressive Matrices terutama mengukur?",
+  "t": "penalaran abstrak/nonverbal (faktor g, kecerdasan fluid)",
+  "x": [
+   "kemampuan penalaran nonverbal",
+   "kecerdasan umum nonverbal",
+   "penalaran abstrak",
+   "fluid intelligence"
+  ],
+  "alt": [
+   "Tes Progressive Matrices Raven mengukur?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa psikiater Swiss yang menciptakan tes bercak tinta proyektif tahun 1921?",
+  "t": "Hermann Rorschach",
+  "x": [
+   "Rorschach"
+  ],
+  "alt": [
+   "Tes Rorschach tahun 1921 diciptakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan TAT dalam tes psikologi?",
+  "t": "Thematic Apperception Test",
+  "x": [
+   "Tes Apersepsi Tematik"
+  ],
+  "alt": [
+   "TAT singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun TAT?",
+  "t": "Henry Murray dan Christiana Morgan",
+  "x": [
+   "Murray dan Morgan",
+   "Henry A. Murray"
+  ],
+  "alt": [
+   "TAT dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan PAPI Kostick?",
+  "t": "Personality and Preference Inventory",
+  "x": [
+   "Perception and Preference Inventory",
+   "Personality and Preference Inventory (PAPI)"
+  ],
+  "alt": [
+   "PAPI singkatan dari?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun PAPI?",
+  "t": "Max Kostick",
+  "x": [
+   "Kostick",
+   "Maximilian Kostick"
+  ],
+  "alt": [
+   "PAPI Kostick dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah pasang pernyataan pada PAPI Kostick?",
+  "t": "90",
+  "x": [
+   "90 butir",
+   "90 pasang"
+  ],
+  "alt": [
+   "PAPI Kostick terdiri atas berapa butir?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun tes IST (Intelligenz-Struktur-Test)?",
+  "t": "Rudolf Amthauer",
+  "x": [
+   "Amthauer"
+  ],
+  "alt": [
+   "IST dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah subtes pada IST (Intelligenz-Struktur-Test)?",
+  "t": "9",
+  "x": [
+   "sembilan",
+   "9 subtes"
+  ],
+  "alt": [
+   "IST terdiri atas berapa subtes?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Sebutkan nama kesembilan subtes IST.",
+  "t": "SE, WA, AN, GE, ME, RA, ZR, FA, WU",
+  "x": [
+   "SE WA AN GE ME RA ZR FA WU"
+  ],
+  "alt": [
+   "Subtes IST adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa penyusun tes Bender-Gestalt (1938)?",
+  "t": "Lauretta Bender",
+  "x": [
+   "Bender"
+  ],
+  "alt": [
+   "Tes Bender Visual Motor Gestalt tahun 1938 dikembangkan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Apa kepanjangan RIASEC pada tes minat karier Holland?",
+  "t": "Realistic, Investigative, Artistic, Social, Enterprising, Conventional",
+  "x": [
+   "Realistik, Investigatif, Artistik, Sosial, Enterprising, Konvensional"
+  ],
+  "alt": [
+   "Enam tipe kepribadian karier Holland (RIASEC) adalah?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Siapa pencipta teori minat karier RIASEC?",
+  "t": "John L. Holland",
+  "x": [
+   "Holland",
+   "John Holland"
+  ],
+  "alt": [
+   "Teori tipe kepribadian karier RIASEC dikemukakan oleh?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Berapa jumlah tipe dalam teori RIASEC?",
+  "t": "6",
+  "x": [
+   "enam",
+   "6 tipe"
+  ],
+  "alt": [
+   "Teori Holland membagi tipe kepribadian karier menjadi berapa?"
+  ],
+  "c": "psikotes",
+  "s": "umum"
+ },
+ {
+  "q": "Jenis tes yang mengukur penguasaan materi yang telah dipelajari disebut tes?",
+  "t": "prestasi (achievement)",
+  "x": [
+   "tes prestasi",
+   "tes pencapaian",
+   "achievement test"
+  ],
+  "alt": [
+   "Tes untuk mengukur tingkat pengetahuan dalam mata pelajaran tertentu disebut tes?"
+  ],
+  "c": "psikotes",
+  "s": "Tes_psikologi"
+ }
+]

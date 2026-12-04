@@ -15,11 +15,11 @@
   ],
   "optional_host_permissions": ["https://*/*"],
   "background": {
-    "scripts": ["lib/db-match.js", "background.js"]
+    "scripts": ["lib/series-solver.js", "lib/db-match.js", "background.js"]
   },
   "content_scripts": [{
     "matches": ["https://docs.google.com/forms/*", "https://hebat.elearning.unair.ac.id/mod/quiz/*"],
-    "js": ["content/00-utils.js", "content/10-parser.js", "content/20-ui.js", "content/30-main.js"],
+    "js": ["content/00-utils.js", "content/10-parser.js", "content/20-ui.js", "content/25-fill.js", "content/30-main.js"],
     "css": ["content/styles.css"],
     "run_at": "document_idle"
   }],

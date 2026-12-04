@@ -1,0 +1,5197 @@
+[
+ {
+  "q": "Pada tahun berapa Kebun Binatang Surabaya (KBS) pertama kali didirikan?",
+  "t": "1916",
+  "x": [
+   "31 Agustus 1916"
+  ],
+  "alt": [
+   "Kapan Kebun Binatang Surabaya (KBS) berdiri?",
+   "Tahun berdirinya Kebun Binatang Surabaya adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Kebun Binatang Surabaya didirikan pada tahun 1916. Apa nama awal kebun binatang tersebut?",
+  "t": "Soerabaiasche Planten-en Dierentuin",
+  "x": [
+   "Kebun Botani dan Binatang Surabaya"
+  ],
+  "alt": [
+   "Apa nama asli Kebun Binatang Surabaya ketika didirikan pada 1916?"
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Siapa jurnalis yang berjasa mendirikan Kebun Binatang Surabaya?",
+  "t": "H.F.K. Kommer",
+  "x": [
+   "HFK Kommer",
+   "Kommer"
+  ],
+  "alt": [
+   "Jurnalis yang memiliki hobi mengumpulkan binatang dan berjasa mendirikan Kebun Binatang Surabaya adalah ...",
+   "Siapakah pendiri Kebun Binatang Surabaya yang berprofesi jurnalis?"
+  ],
+  "c": "tokoh",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Di mana lokasi pertama Kebun Binatang Surabaya pada tahun 1916?",
+  "t": "Kaliondo",
+  "alt": [
+   "Kebun Binatang Surabaya pada tahun 1916 pertama kali berlokasi di ..."
+  ],
+  "c": "lokasi",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Pada tahun 1920 Kebun Binatang Surabaya pindah ke daerah mana?",
+  "t": "Darmo",
+  "alt": [
+   "Ke daerah mana Kebun Binatang Surabaya dipindahkan pada tahun 1920?",
+   "Kebun Binatang Surabaya menempati lokasi baru di daerah ... sejak tahun 1920."
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Pada 28 September 1917 Kebun Binatang Surabaya pindah ke jalan apa?",
+  "t": "Jalan Groedo",
+  "x": [
+   "Groedo"
+  ],
+  "alt": [
+   "Ke jalan manakah Kebun Binatang Surabaya pindah pada 28 September 1917?"
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Perusahaan apa yang mengusahakan lahan baru di Darmo untuk Kebun Binatang Surabaya pada tahun 1920?",
+  "t": "Oost-Java Stoomtram Maatschapij",
+  "x": [
+   "OJS",
+   "Maskapai Kereta Api"
+  ],
+  "alt": [
+   "Maskapai kereta api apa yang membantu menyediakan lokasi Kebun Binatang Surabaya di Darmo pada 1920?"
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Berapa luas Kebun Binatang Surabaya menurut Wikipedia?",
+  "t": "15 hektare",
+  "x": [
+   "15 ha",
+   "15 hektar"
+  ],
+  "alt": [
+   "Luas area Kebun Binatang Surabaya adalah ...",
+   "Kebun Binatang Surabaya memiliki luas sekitar ... hektare."
+  ],
+  "c": "angka",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Kapan Kebun Binatang Surabaya pertama kali dibuka dengan karcis masuk?",
+  "t": "April 1918",
+  "x": [
+   "Bulan April 1918"
+  ],
+  "alt": [
+   "Kebun Binatang Surabaya pertama kali dibuka untuk umum dengan membayar karcis pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Siapa yang ditunjuk menggantikan J.P. Mooyman sebagai pimpinan Kebun Binatang Surabaya pada tahun 1923?",
+  "t": "W.A. Hompes",
+  "x": [
+   "Hompes"
+  ],
+  "alt": [
+   "Pada tahun 1923, siapa yang menggantikan J.P. Mooyman memimpin Kebun Binatang Surabaya?"
+  ],
+  "c": "tokoh",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Pada tahun 1940 selesailah pembuatan taman Kebun Binatang Surabaya dengan luas berapa?",
+  "t": "85.000 m2",
+  "x": [
+   "85.000 meter persegi",
+   "85.000 m²"
+  ],
+  "alt": [
+   "Taman Kebun Binatang Surabaya yang selesai dibuat pada tahun 1940 memiliki luas ..."
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Kebun Binatang Surabaya pernah dikenal sebagai kebun binatang apa di Asia Tenggara?",
+  "t": "Terlengkap se-Asia Tenggara",
+  "x": [
+   "Terlengkap di Asia Tenggara"
+  ],
+  "alt": [
+   "Predikat apa yang pernah disandang Kebun Binatang Surabaya di kawasan Asia Tenggara?"
+  ],
+  "c": "julukan",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Apa kepanjangan dari singkatan KBS di Surabaya?",
+  "t": "Kebun Binatang Surabaya",
+  "x": [
+   "Kebon Binatang Suroboyo"
+  ],
+  "alt": [
+   "KBS merupakan singkatan dari ..."
+  ],
+  "c": "istilah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Tindakan apa yang diambil rapat anggota pada 11 Mei 1923 di Simpang Restaurant terkait Kebun Binatang Surabaya?",
+  "t": "Mendirikan Perkumpulan Kebun Binatang yang baru",
+  "alt": [
+   "Apa keputusan rapat anggota Kebun Binatang Surabaya di Simpang Restaurant pada 11 Mei 1923?"
+  ],
+  "c": "sejarah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Berapa tinggi Tugu Pahlawan Surabaya?",
+  "t": "41,15 meter",
+  "x": [
+   "41,15 m",
+   "41,15"
+  ],
+  "alt": [
+   "Tugu Pahlawan di Surabaya memiliki ketinggian ...",
+   "Tinggi monumen Tugu Pahlawan adalah ... meter."
+  ],
+  "c": "angka",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Di jalan apa Tugu Pahlawan berada?",
+  "t": "Jalan Pahlawan",
+  "x": [
+   "Jl. Pahlawan"
+  ],
+  "alt": [
+   "Tugu Pahlawan terletak di jalan ... Surabaya."
+  ],
+  "c": "lokasi",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Di kecamatan apa Tugu Pahlawan Surabaya berada?",
+  "t": "Kecamatan Bubutan",
+  "x": [
+   "Bubutan"
+  ],
+  "alt": [
+   "Secara administratif, Tugu Pahlawan berada di kecamatan ..."
+  ],
+  "c": "lokasi",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Tugu Pahlawan berada di kelurahan apa?",
+  "t": "Alun-Alun Contong",
+  "x": [
+   "Kelurahan Alun-Alun Contong"
+  ],
+  "alt": [
+   "Secara administratif, Tugu Pahlawan terletak di kelurahan ..."
+  ],
+  "c": "lokasi",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Monumen apa yang berada di Kelurahan Alun-Alun Contong, Kecamatan Bubutan, Surabaya, dan dekat Kantor Gubernur Jawa Timur?",
+  "t": "Tugu Pahlawan",
+  "x": [
+   "Monumen Tugu Pahlawan"
+  ],
+  "alt": [
+   "Markah tanah Kota Surabaya yang berada di Jalan Pahlawan, Kecamatan Bubutan adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Tugu Pahlawan Surabaya berbentuk apa?",
+  "t": "Lingga atau paku terbalik",
+  "x": [
+   "Paku terbalik",
+   "Lingga"
+  ],
+  "alt": [
+   "Bentuk Tugu Pahlawan menyerupai ..."
+  ],
+  "c": "bentuk",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Berapa jumlah lengkungan (canalures) pada tubuh Tugu Pahlawan?",
+  "t": "10 lengkungan",
+  "x": [
+   "10",
+   "sepuluh"
+  ],
+  "alt": [
+   "Tubuh Tugu Pahlawan memiliki ... lengkungan (canalures)."
+  ],
+  "c": "angka",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Tubuh Tugu Pahlawan terbagi atas berapa ruas?",
+  "t": "11 ruas",
+  "x": [
+   "11",
+   "sebelas"
+  ],
+  "alt": [
+   "Berapa jumlah ruas pada tubuh Tugu Pahlawan?"
+  ],
+  "c": "angka",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Apa makna tinggi, ruas, dan lengkungan pada Tugu Pahlawan?",
+  "t": "Tanggal 10, bulan 11, tahun 1945",
+  "x": [
+   "10 November 1945"
+  ],
+  "alt": [
+   "Tinggi, ruas, dan canalures Tugu Pahlawan melambangkan ..."
+  ],
+  "c": "makna",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Peristiwa apa yang diperingati dengan pembangunan Tugu Pahlawan?",
+  "t": "Pertempuran 10 November 1945 di Surabaya",
+  "x": [
+   "Pertempuran Surabaya",
+   "Pertempuran 10 November"
+  ],
+  "alt": [
+   "Tugu Pahlawan dibangun untuk memperingati ..."
+  ],
+  "c": "sejarah",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Siapa yang meresmikan Tugu Pahlawan?",
+  "t": "Presiden Soekarno",
+  "x": [
+   "Soekarno",
+   "Ir. Soekarno",
+   "Bung Karno"
+  ],
+  "alt": [
+   "Tugu Pahlawan diresmikan oleh presiden ..."
+  ],
+  "c": "sejarah",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Kapan Tugu Pahlawan diresmikan oleh Presiden Soekarno?",
+  "t": "10 November 1952",
+  "x": [
+   "10 Nopember 1952"
+  ],
+  "alt": [
+   "Tugu Pahlawan diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Bangunan atau monumen apa yang diresmikan Presiden Soekarno pada 10 November 1952 di Surabaya?",
+  "t": "Tugu Pahlawan",
+  "x": [
+   "Monumen Tugu Pahlawan"
+  ],
+  "alt": [
+   "Monumen di Surabaya yang diresmikan pada 10 November 1952 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Berapa tinggi rencana awal Tugu Pahlawan sebelum disepakati 41,15 meter?",
+  "t": "45 meter",
+  "x": [
+   "45 m"
+  ],
+  "alt": [
+   "Sebelum disepakati setinggi 41,15 meter, Tugu Pahlawan direncanakan setinggi ..."
+  ],
+  "c": "angka",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Berapa luas tanah lapang tempat Tugu Pahlawan berdiri?",
+  "t": "1,3 hektare",
+  "x": [
+   "1,3 ha",
+   "1,3 hektar"
+  ],
+  "alt": [
+   "Tugu Pahlawan berdiri di atas tanah lapang seluas ..."
+  ],
+  "c": "angka",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Berapa diameter Tugu Pahlawan di bagian terbesarnya?",
+  "t": "3,1 meter",
+  "x": [
+   "3,1 m"
+  ],
+  "alt": [
+   "Diameter Tugu Pahlawan adalah ... meter."
+  ],
+  "c": "angka",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Siapa arsitek pemenang sayembara perancangan Tugu Pahlawan menurut Ir. Soendjasmono?",
+  "t": "Ir. R. Soeratmoko",
+  "x": [
+   "Soeratmoko"
+  ],
+  "alt": [
+   "Siapa yang merencanakan dan menggambar Tugu Pahlawan setelah memenangi sayembara arsitek?"
+  ],
+  "c": "tokoh",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Siapa Wali Kota Surabaya yang memberi perhatian khusus pada pembangunan Tugu Pahlawan?",
+  "t": "Doel Arnowo",
+  "x": [
+   "Dul Arnowo"
+  ],
+  "alt": [
+   "Wali Kota Surabaya yang memprakarsai Tugu Pahlawan menurut Gatot Barnowo adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Ukiran Trisula bergambar Cakra, Stamba, dan Padma di bawah Tugu Pahlawan melambangkan apa?",
+  "t": "Api perjuangan",
+  "x": [
+   "Simbol api perjuangan"
+  ],
+  "alt": [
+   "Apa simbol dari ukiran Trisula di bawah Tugu Pahlawan?"
+  ],
+  "c": "makna",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Museum yang berada di bawah tanah kawasan Tugu Pahlawan terletak pada kedalaman berapa?",
+  "t": "7 meter",
+  "x": [
+   "7 m"
+  ],
+  "alt": [
+   "Museum bawah tanah di kawasan Tugu Pahlawan berada sedalam ..."
+  ],
+  "c": "lokasi",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Kapan museum bawah tanah di kawasan Tugu Pahlawan diresmikan?",
+  "t": "19 Februari 2000",
+  "alt": [
+   "Museum di bawah Tugu Pahlawan diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Presiden siapa yang meresmikan museum di kawasan Tugu Pahlawan pada 19 Februari 2000?",
+  "t": "K.H. Abdurrahman Wahid",
+  "x": [
+   "Abdurrahman Wahid",
+   "Gus Dur"
+  ],
+  "alt": [
+   "Museum Sepuluh Nopember diresmikan pada 19 Februari 2000 oleh presiden ..."
+  ],
+  "c": "tokoh",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Siapa arsitek yang memimpin pembenahan kawasan Tugu Pahlawan pada tahun 1991-1996?",
+  "t": "Ir. Sugeng Gunadi, MLA",
+  "x": [
+   "Sugeng Gunadi"
+  ],
+  "alt": [
+   "Pembenahan kawasan Tugu Pahlawan tahun 1991-1996 dipimpin oleh arsitek ..."
+  ],
+  "c": "tokoh",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Tugu Pahlawan menjadi ikon Surabaya sebagai kota apa?",
+  "t": "Kota Pahlawan",
+  "alt": [
+   "Tugu Pahlawan adalah ikon Surabaya dengan julukan ..."
+  ],
+  "c": "julukan",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Di mana alamat Museum Sepuluh Nopember Surabaya?",
+  "t": "Jalan Pahlawan, Alun-Alun Contong, Kecamatan Bubutan",
+  "x": [
+   "Jl. Pahlawan"
+  ],
+  "alt": [
+   "Museum Sepuluh Nopember terletak di ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Kapan Museum Sepuluh Nopember didirikan?",
+  "t": "10 November 1991",
+  "x": [
+   "10 Nopember 1991"
+  ],
+  "alt": [
+   "Museum Sepuluh Nopember didirikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Kapan Museum Sepuluh Nopember mulai dibuka?",
+  "t": "10 November 1998",
+  "x": [
+   "10 Nopember 1998"
+  ],
+  "alt": [
+   "Museum Sepuluh Nopember mulai dibuka untuk umum pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Siapa Wali Kota Surabaya yang membuka Museum Sepuluh Nopember pada 10 November 1998?",
+  "t": "Sunarto Sumoprawiro",
+  "x": [
+   "Soenarto Soemoprawiro"
+  ],
+  "alt": [
+   "Pembukaan Museum Sepuluh Nopember pada 10 November 1998 dilakukan oleh wali kota ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Kapan Museum Sepuluh Nopember diresmikan?",
+  "t": "19 Februari 2000",
+  "alt": [
+   "Museum Sepuluh Nopember diresmikan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Siapa presiden yang meresmikan Museum Sepuluh Nopember?",
+  "t": "Abdurrahman Wahid",
+  "x": [
+   "K.H. Abdurrahman Wahid",
+   "Gus Dur"
+  ],
+  "alt": [
+   "Museum Sepuluh Nopember diresmikan oleh Presiden ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Apa koleksi unggulan Museum Sepuluh Nopember?",
+  "t": "Rekaman suara pidato Sutomo (Bung Tomo)",
+  "x": [
+   "Suara pidato Bung Tomo",
+   "Pidato Sutomo"
+  ],
+  "alt": [
+   "Koleksi unggulan di Museum Sepuluh Nopember berupa ..."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Mobil milik Bung Tomo dengan pelat nomor N 1708 A dipamerkan di museum mana di Surabaya?",
+  "t": "Museum Sepuluh Nopember",
+  "alt": [
+   "Opel Kapitan milik Bung Tomo dengan pelat N 1708 A dapat dilihat di museum ..."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Mobil merek apa milik Bung Tomo yang dipamerkan di Museum Sepuluh Nopember?",
+  "t": "Opel Kapitän",
+  "x": [
+   "Opel Kapitan"
+  ],
+  "alt": [
+   "Bung Tomo memiliki mobil bermerek ... yang dipamerkan di Museum Sepuluh Nopember."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Atap kaca Museum Sepuluh Nopember yang ikonik berbentuk apa?",
+  "t": "Piramida berundak",
+  "x": [
+   "Piramida berundak (skylight)"
+  ],
+  "alt": [
+   "Bagian atap Museum Sepuluh Nopember yang terlihat di permukaan tanah berbentuk ..."
+  ],
+  "c": "bentuk",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Mengapa Museum Sepuluh Nopember dibangun di bawah tanah?",
+  "t": "Agar pemandangan Tugu Pahlawan tidak terganggu",
+  "x": [
+   "Agar tidak mengganggu pemandangan Tugu Pahlawan"
+  ],
+  "alt": [
+   "Alasan sebagian besar bangunan Museum Sepuluh Nopember berada di bawah permukaan tanah adalah ..."
+  ],
+  "c": "makna",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Resolusi Jihad tanggal berapa yang menjadi bagian dari Museum Sepuluh Nopember dalam bentuk diorama pada tahun 2020?",
+  "t": "22 Oktober 1945",
+  "alt": [
+   "Diorama Resolusi Jihad yang ditambahkan ke Museum Sepuluh Nopember pada 2020 bertanggal ..."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Berapa jumlah lantai bangunan Museum Sepuluh Nopember?",
+  "t": "Dua lantai",
+  "x": [
+   "2 lantai",
+   "dua"
+  ],
+  "alt": [
+   "Bangunan Museum Sepuluh Nopember terbagi menjadi berapa lantai?"
+  ],
+  "c": "angka",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Pertempuran apa yang diperingati dengan didirikannya Museum Sepuluh Nopember?",
+  "t": "Pertempuran Surabaya",
+  "x": [
+   "Pertempuran 10 November 1945"
+  ],
+  "alt": [
+   "Museum Sepuluh Nopember didirikan untuk memperingati ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Berapa panjang total Jembatan Suramadu?",
+  "t": "5.438 meter",
+  "x": [
+   "5.438 m",
+   "5,4 kilometer",
+   "5,4 km"
+  ],
+  "alt": [
+   "Jembatan Suramadu memiliki panjang keseluruhan ...",
+   "Panjang Jembatan Nasional Suramadu adalah ... meter."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jembatan Suramadu menghubungkan Surabaya dengan kabupaten mana di Pulau Madura?",
+  "t": "Kabupaten Bangkalan",
+  "x": [
+   "Bangkalan"
+  ],
+  "alt": [
+   "Surabaya di Pulau Jawa dihubungkan Jembatan Suramadu dengan ... di Pulau Madura."
+  ],
+  "c": "lokasi",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Suramadu merupakan singkatan dari apa?",
+  "t": "Surabaya-Madura",
+  "x": [
+   "Jembatan Surabaya-Madura"
+  ],
+  "alt": [
+   "Nama Suramadu berasal dari singkatan ..."
+  ],
+  "c": "istilah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jembatan Suramadu melintasi selat apa?",
+  "t": "Selat Madura",
+  "alt": [
+   "Selat apa yang dilintasi Jembatan Suramadu?"
+  ],
+  "c": "lokasi",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Kapan Jembatan Suramadu resmi dibuka?",
+  "t": "10 Juni 2009",
+  "x": [
+   "Juni 2009"
+  ],
+  "alt": [
+   "Jembatan Suramadu diresmikan dan dibuka pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jembatan apa yang resmi dibuka pada 10 Juni 2009 dan menghubungkan Surabaya dengan Bangkalan?",
+  "t": "Jembatan Suramadu",
+  "x": [
+   "Jembatan Nasional Suramadu"
+  ],
+  "alt": [
+   "Jembatan yang dibuka pada 10 Juni 2009 untuk menghubungkan Pulau Jawa dan Pulau Madura adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Siapa presiden yang melakukan ground breaking pembangunan Jembatan Suramadu pada 20 Agustus 2003?",
+  "t": "Megawati Soekarnoputri",
+  "x": [
+   "Megawati"
+  ],
+  "alt": [
+   "Pembangunan Jembatan Suramadu dimulai dengan ground breaking oleh Presiden ... pada 20 Agustus 2003."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Presiden siapa yang meresmikan pembukaan Jembatan Suramadu pada tahun 2009?",
+  "t": "Susilo Bambang Yudhoyono",
+  "x": [
+   "SBY"
+  ],
+  "alt": [
+   "Jembatan Suramadu diresmikan pada tahun 2009 oleh Presiden ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Kapan ground breaking pembangunan Jembatan Suramadu dilakukan?",
+  "t": "20 Agustus 2003",
+  "alt": [
+   "Pembangunan Jembatan Suramadu mulai dilakukan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jembatan Suramadu termasuk jenis jembatan apa?",
+  "t": "Jembatan kabel pancang",
+  "x": [
+   "Cable stayed",
+   "Jembatan cable stayed"
+  ],
+  "alt": [
+   "Desain Jembatan Suramadu adalah ..."
+  ],
+  "c": "bentuk",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Berapa panjang bentang utama Jembatan Suramadu?",
+  "t": "434 meter",
+  "x": [
+   "434 m"
+  ],
+  "alt": [
+   "Bentang terpanjang Jembatan Suramadu adalah ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Berapa panjang masing-masing bentang samping pada bagian jembatan kabel Suramadu?",
+  "t": "192 meter",
+  "x": [
+   "192 m"
+  ],
+  "alt": [
+   "Dua bentang samping Jembatan Suramadu masing-masing sepanjang ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Berapa tinggi menara kembar Jembatan Suramadu?",
+  "t": "140 meter",
+  "x": [
+   "140 m"
+  ],
+  "alt": [
+   "Menara kembar penopang jembatan utama Suramadu setinggi ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Berapa tinggi ruang bebas Jembatan Suramadu dari permukaan laut untuk pelayaran kapal?",
+  "t": "35 meter",
+  "x": [
+   "35 m"
+  ],
+  "alt": [
+   "Jembatan Suramadu memberi ruang bebas dari permukaan laut setinggi ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Berapa lebar Jembatan Suramadu?",
+  "t": "30 meter",
+  "x": [
+   "30 m",
+   "kurang lebih 30 meter"
+  ],
+  "alt": [
+   "Lebar keseluruhan Jembatan Suramadu adalah ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Berapa perkiraan biaya pembangunan Jembatan Suramadu?",
+  "t": "4,5 triliun rupiah",
+  "x": [
+   "Rp 4,5 triliun"
+  ],
+  "alt": [
+   "Pembangunan Jembatan Suramadu diperkirakan menelan biaya ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jembatan Suramadu sepanjang 5,4 kilometer merupakan jembatan terpanjang di negara mana?",
+  "t": "Indonesia",
+  "x": [
+   "Jembatan terpanjang di Indonesia"
+  ],
+  "alt": [
+   "Dengan panjang 5,4 kilometer, Jembatan Suramadu adalah jembatan terpanjang di ..."
+  ],
+  "c": "julukan",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jembatan pertama yang melintasi Selat Madura adalah ...",
+  "t": "Jembatan Suramadu",
+  "alt": [
+   "Apa nama jembatan pertama yang melintasi Selat Madura?"
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Apa tujuan pembangunan Jembatan Suramadu?",
+  "t": "Mempercepat pembangunan infrastruktur dan ekonomi Pulau Madura",
+  "x": [
+   "Mempercepat pembangunan di Pulau Madura"
+  ],
+  "alt": [
+   "Jembatan Suramadu dibangun terutama untuk ..."
+  ],
+  "c": "tujuan",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Lembaga apa yang menjadi perancang Jembatan Suramadu?",
+  "t": "Badan Pengkajian dan Penerapan Teknologi",
+  "x": [
+   "BPPT"
+  ],
+  "alt": [
+   "Perancang Jembatan Suramadu adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Jalan layang Jembatan Suramadu sisi Surabaya terdiri dari berapa bentang?",
+  "t": "36 bentang",
+  "x": [
+   "36"
+  ],
+  "alt": [
+   "Jalan layang sisi Surabaya pada Jembatan Suramadu memiliki ... bentang."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Di jalan apa Monumen Kapal Selam (Monkasel) Surabaya berada?",
+  "t": "Jalan Pemuda No. 39",
+  "x": [
+   "Jl. Pemuda",
+   "Jalan Pemuda"
+  ],
+  "alt": [
+   "Alamat Monumen Kapal Selam di Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Monumen Kapal Selam terletak di sebelah pusat perbelanjaan apa?",
+  "t": "Plaza Surabaya",
+  "x": [
+   "Surabaya Plaza"
+  ],
+  "alt": [
+   "Monkasel berada tepat di sebelah ..."
+  ],
+  "c": "lokasi",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Monumen Kapal Selam berada di kelurahan dan kecamatan apa?",
+  "t": "Embong Kaliasin, Genteng",
+  "x": [
+   "Embong Kaliasin"
+  ],
+  "alt": [
+   "Monkasel terletak di Embong Kaliasin, kecamatan ..."
+  ],
+  "c": "lokasi",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Monkasel adalah singkatan dari apa?",
+  "t": "Monumen Kapal Selam",
+  "alt": [
+   "Apa kepanjangan Monkasel?"
+  ],
+  "c": "istilah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Apa nama kapal selam yang dijadikan Monumen Kapal Selam Surabaya?",
+  "t": "KRI Pasopati 410",
+  "x": [
+   "Pasopati",
+   "KRI Pasopati"
+  ],
+  "alt": [
+   "Kapal selam yang menjadi Monkasel Surabaya bernama ..."
+  ],
+  "c": "koleksi",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "KRI Pasopati 410 dibuat di mana pada tahun 1952?",
+  "t": "Vladivostok, Rusia (Uni Soviet)",
+  "x": [
+   "Vladivostok",
+   "Uni Soviet"
+  ],
+  "alt": [
+   "KRI Pasopati 410 buatan tahun 1952 diproduksi di kota ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "KRI Pasopati 410 termasuk kapal selam kelas apa?",
+  "t": "SS Whiskey Class",
+  "x": [
+   "Whiskey Class",
+   "Kelas Whiskey"
+  ],
+  "alt": [
+   "Jenis kapal selam KRI Pasopati 410 adalah ..."
+  ],
+  "c": "istilah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "KRI Pasopati 410 pernah dilibatkan dalam pertempuran apa?",
+  "t": "Pertempuran Laut Aru",
+  "x": [
+   "Laut Aru"
+  ],
+  "alt": [
+   "Dalam pertempuran apa kapal selam KRI Pasopati 410 terlibat untuk membebaskan Irian Barat?"
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Operasi militer apa yang dikenang melalui Monumen Kapal Selam?",
+  "t": "Operasi Trikora",
+  "x": [
+   "Trikora"
+  ],
+  "alt": [
+   "Monkasel dibangun untuk mengenang perjuangan operasi ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Kapan KRI Pasopati 410 dinonaktifkan oleh TNI Angkatan Laut?",
+  "t": "26 Januari 1990",
+  "alt": [
+   "KRI Pasopati 410 dinonaktifkan dan diubah menjadi monumen pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Kapan Monumen Kapal Selam Surabaya diresmikan?",
+  "t": "27 Juni 1998",
+  "alt": [
+   "Monkasel diresmikan oleh KSAL pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Siapa Kepala Staf TNI Angkatan Laut yang meresmikan Monumen Kapal Selam pada 27 Juni 1998?",
+  "t": "Laksamana TNI Arief Kushariadi",
+  "x": [
+   "Arief Kushariadi"
+  ],
+  "alt": [
+   "Monkasel pada 27 Juni 1998 diresmikan oleh KSAL ..."
+  ],
+  "c": "tokoh",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Kapan peletakan batu pertama pembangunan Monumen Kapal Selam?",
+  "t": "1 Juli 1995",
+  "alt": [
+   "Pembangunan Monkasel dimulai dengan peletakan batu pertama pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Kapan Monumen Kapal Selam dibuka untuk publik?",
+  "t": "15 Juli 1998",
+  "alt": [
+   "Monkasel mulai dibuka untuk umum pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Monumen Kapal Selam Surabaya merupakan monumen kapal selam terbesar di mana?",
+  "t": "Asia",
+  "x": [
+   "Terbesar di Asia"
+  ],
+  "alt": [
+   "Monkasel adalah monumen kapal selam terbesar di benua ..."
+  ],
+  "c": "julukan",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "KRI Pasopati 410 dibelah menjadi berapa bagian untuk dipindahkan ke lokasi monumen?",
+  "t": "16 bagian",
+  "x": [
+   "16"
+  ],
+  "alt": [
+   "Untuk dipindahkan menjadi monumen, KRI Pasopati 410 dipotong menjadi ... bagian."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Siapa mantan KKM KRI Pasopati 410 yang ditugaskan memajang kapal selam di samping Surabaya Plaza?",
+  "t": "Drajat Budiyanto",
+  "alt": [
+   "Mantan KKM KRI Pasopati 410 yang menangani pemajangan Monkasel adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Berapa jumlah awak KRI Pasopati 410 termasuk perwira?",
+  "t": "63 orang",
+  "x": [
+   "63"
+  ],
+  "alt": [
+   "KRI Pasopati 410 diawaki oleh ... orang termasuk perwira."
+  ],
+  "c": "angka",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "House of Sampoerna adalah museum apa?",
+  "t": "Museum tembakau",
+  "x": [
+   "Museum tembakau dan markas besar Sampoerna"
+  ],
+  "alt": [
+   "Jenis museum House of Sampoerna di Surabaya adalah ..."
+  ],
+  "c": "tempat",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Pada tahun berapa bangunan utama House of Sampoerna dibangun?",
+  "t": "1862",
+  "alt": [
+   "Bangunan bergaya kolonial Belanda yang menjadi House of Sampoerna dibangun pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Siapa pendiri Sampoerna yang membeli bangunan House of Sampoerna?",
+  "t": "Liem Seeng Tee",
+  "alt": [
+   "Pendiri perusahaan Sampoerna adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Pada tahun 1932 bangunan House of Sampoerna dibeli untuk dijadikan apa?",
+  "t": "Fasilitas produksi rokok besar pertama Sampoerna",
+  "x": [
+   "Pabrik rokok"
+  ],
+  "alt": [
+   "Setelah dibeli pada tahun 1932, bangunan House of Sampoerna difungsikan sebagai ..."
+  ],
+  "c": "sejarah",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Bangunan House of Sampoerna sebelumnya dipakai sebagai apa?",
+  "t": "Panti asuhan",
+  "x": [
+   "Panti asuhan Belanda"
+  ],
+  "alt": [
+   "Sebelum dibeli Liem Seeng Tee, bangunan House of Sampoerna dipakai sebagai ..."
+  ],
+  "c": "sejarah",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Kapan House of Sampoerna diresmikan sebagai museum untuk umum?",
+  "t": "2003",
+  "alt": [
+   "House of Sampoerna dibuka sebagai museum pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Pada tahun berapa perusahaan Sampoerna berdiri?",
+  "t": "1913",
+  "alt": [
+   "Sampoerna didirikan oleh Liem Seeng Tee pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "House of Sampoerna berlokasi di jalan atau taman apa?",
+  "t": "Taman Sampoerna No. 6",
+  "x": [
+   "Taman Sampoerna"
+  ],
+  "alt": [
+   "Alamat House of Sampoerna adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "House of Sampoerna berada di kecamatan apa?",
+  "t": "Kecamatan Pabean Cantian",
+  "x": [
+   "Pabean Cantian"
+  ],
+  "alt": [
+   "Kecamatan lokasi House of Sampoerna di Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Mobil klasik apa tahun 1941 yang menjadi koleksi House of Sampoerna?",
+  "t": "Packard 300 V8",
+  "x": [
+   "Packard"
+  ],
+  "alt": [
+   "Mobil klasik tahun 1941 yang dipamerkan di House of Sampoerna adalah ..."
+  ],
+  "c": "koleksi",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Masjid Nasional Al-Akbar Surabaya berada di kecamatan apa?",
+  "t": "Kecamatan Jambangan",
+  "x": [
+   "Jambangan"
+  ],
+  "alt": [
+   "Kecamatan lokasi Masjid Al-Akbar Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Masjid Al-Akbar Surabaya berada di kelurahan apa?",
+  "t": "Pagesangan",
+  "x": [
+   "Kelurahan Pagesangan"
+  ],
+  "alt": [
+   "Masjid Nasional Al-Akbar terletak di kelurahan ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Masjid Al-Akbar Surabaya terletak di samping jalan tol apa?",
+  "t": "Jalan Tol Surabaya-Gempol",
+  "x": [
+   "Tol Surabaya-Gempol"
+  ],
+  "alt": [
+   "Masjid Nasional Al-Akbar berada di samping ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Masjid Al-Akbar Surabaya merupakan masjid terbesar kedua di Indonesia setelah masjid apa?",
+  "t": "Masjid Istiqlal",
+  "x": [
+   "Istiqlal",
+   "Masjid Istiqlal Jakarta"
+  ],
+  "alt": [
+   "Setelah Masjid Istiqlal, masjid terbesar kedua di Indonesia adalah ..."
+  ],
+  "c": "julukan",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Berapa tinggi menara Masjid Al-Akbar Surabaya?",
+  "t": "99 meter",
+  "x": [
+   "99 m"
+  ],
+  "alt": [
+   "Menara Masjid Nasional Al-Akbar memiliki tinggi ..."
+  ],
+  "c": "angka",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Kapan peletakan batu pertama Masjid Al-Akbar Surabaya?",
+  "t": "4 Agustus 1995",
+  "alt": [
+   "Batu pertama Masjid Nasional Al-Akbar diletakkan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Siapa Wakil Presiden yang meletakkan batu pertama Masjid Al-Akbar Surabaya?",
+  "t": "Try Sutrisno",
+  "alt": [
+   "Peletakan batu pertama Masjid Al-Akbar dilakukan oleh Wakil Presiden ..."
+  ],
+  "c": "tokoh",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Siapa wali kota Surabaya yang menggagas pembangunan Masjid Al-Akbar?",
+  "t": "Soenarto Soemoprawiro",
+  "x": [
+   "Sunarto Sumoprawiro"
+  ],
+  "alt": [
+   "Gagasan pembangunan Masjid Al-Akbar berasal dari Wali Kota Surabaya ..."
+  ],
+  "c": "tokoh",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Kapan Masjid Al-Akbar Surabaya diresmikan?",
+  "t": "10 November 2000",
+  "x": [
+   "10 Nopember 2000"
+  ],
+  "alt": [
+   "Peresmian Masjid Nasional Al-Akbar dilakukan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Siapa presiden yang meresmikan Masjid Al-Akbar Surabaya?",
+  "t": "Abdurrahman Wahid",
+  "x": [
+   "Gus Dur",
+   "K.H. Abdurrahman Wahid"
+  ],
+  "alt": [
+   "Masjid Nasional Al-Akbar diresmikan oleh Presiden ..."
+  ],
+  "c": "tokoh",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Pembangunan Masjid Al-Akbar sempat dihentikan sementara karena peristiwa apa?",
+  "t": "Krisis keuangan Asia 1997",
+  "x": [
+   "Krisis moneter 1997",
+   "Krisis keuangan Asia"
+  ],
+  "alt": [
+   "Penyebab terhentinya sementara pembangunan Masjid Al-Akbar adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Berapa luas gabungan bangunan dan fasilitas penunjang Masjid Al-Akbar?",
+  "t": "22.300 meter persegi",
+  "x": [
+   "22.300 m2",
+   "22.300 m²"
+  ],
+  "alt": [
+   "Masjid Al-Akbar beserta fasilitas penunjangnya seluas ..."
+  ],
+  "c": "angka",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Berapa jumlah kubah kecil berwarna biru pada Masjid Al-Akbar?",
+  "t": "Empat",
+  "x": [
+   "4"
+  ],
+  "alt": [
+   "Kubah besar Masjid Al-Akbar disertai ... kubah kecil."
+  ],
+  "c": "bentuk",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Apa keistimewaan mihrab Masjid Al-Akbar Surabaya?",
+  "t": "Mihrab terbesar di Indonesia",
+  "alt": [
+   "Mihrab Masjid Al-Akbar tergolong ... di Indonesia."
+  ],
+  "c": "ciri",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Masjid Agung Ampel berada di kecamatan apa di Surabaya?",
+  "t": "Kecamatan Semampir",
+  "x": [
+   "Semampir"
+  ],
+  "alt": [
+   "Masjid Ampel terletak di Desa Ampel, kecamatan ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Ampel"
+ },
+ {
+  "q": "Masjid Agung Ampel didirikan pada tahun berapa?",
+  "t": "1421",
+  "alt": [
+   "Tahun berdirinya Masjid Ampel adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Ampel"
+ },
+ {
+  "q": "Siapa pendiri Masjid Agung Ampel?",
+  "t": "Sunan Ampel",
+  "alt": [
+   "Masjid Ampel di Surabaya didirikan oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Masjid_Ampel"
+ },
+ {
+  "q": "Masjid Muhammad Cheng Ho Surabaya berlokasi di jalan apa?",
+  "t": "Jalan Gading (No. 2)",
+  "x": [
+   "Jl. Gading",
+   "Jalan Gading No. 2"
+  ],
+  "alt": [
+   "Masjid Cheng Ho Surabaya terletak di jalan ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Masjid Cheng Ho Surabaya berada di kecamatan apa?",
+  "t": "Kecamatan Genteng",
+  "x": [
+   "Genteng"
+  ],
+  "alt": [
+   "Kecamatan lokasi Masjid Raya Cheng Ho Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Masjid bernuansa Tionghoa di Jalan Gading, Ketabang, Genteng, Surabaya, bernama apa?",
+  "t": "Masjid Cheng Ho",
+  "x": [
+   "Masjid Muhammad Cheng Hoo",
+   "Masjid Raya Cheng Ho Surabaya"
+  ],
+  "alt": [
+   "Masjid bergaya kelenteng yang berada di belakang Taman Makam Pahlawan Kusuma Bangsa Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Kapan Masjid Cheng Ho Surabaya diresmikan?",
+  "t": "13 Oktober 2002",
+  "alt": [
+   "Masjid Muhammad Cheng Hoo Surabaya diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Kapan peletakan batu pertama Masjid Cheng Ho Surabaya?",
+  "t": "15 Oktober 2001",
+  "alt": [
+   "Batu pertama Masjid Cheng Ho Surabaya diletakkan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Masjid Cheng Ho Surabaya dinamai untuk menghormati siapa?",
+  "t": "Laksamana Cheng Ho",
+  "x": [
+   "Cheng Ho",
+   "Cheng Hoo"
+  ],
+  "alt": [
+   "Nama Masjid Cheng Ho merupakan penghormatan kepada laksamana Muslim asal Tiongkok bernama ..."
+  ],
+  "c": "makna",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Masjid Cheng Ho Surabaya menyerupai bangunan ibadah apa?",
+  "t": "Kelenteng",
+  "x": [
+   "Klenteng"
+  ],
+  "alt": [
+   "Bentuk bangunan Masjid Cheng Ho Surabaya menyerupai ..."
+  ],
+  "c": "ciri",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Masjid Cheng Ho Surabaya terletak di kompleks gedung serba guna organisasi apa?",
+  "t": "PITI (Persatuan Islam Tionghoa Indonesia)",
+  "x": [
+   "PITI",
+   "Persatuan Islam Tionghoa Indonesia"
+  ],
+  "alt": [
+   "Kompleks gedung serba guna tempat Masjid Cheng Ho Surabaya berada dimiliki oleh ..."
+  ],
+  "c": "organisasi",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Warna apa yang mendominasi Masjid Cheng Ho Surabaya?",
+  "t": "Merah, hijau, dan kuning",
+  "x": [
+   "Merah, hijau, kuning"
+  ],
+  "alt": [
+   "Masjid Cheng Ho Surabaya didominasi warna ..."
+  ],
+  "c": "ciri",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Siapa arsitek Masjid Cheng Ho Surabaya?",
+  "t": "Ir. Abdul Aziz dari Bojonegoro",
+  "x": [
+   "Abdul Aziz",
+   "Ir. Abdul Aziz"
+  ],
+  "alt": [
+   "Masjid Muhammad Cheng Hoo Surabaya dirancang oleh arsitek ..."
+  ],
+  "c": "tokoh",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Apa makna angka 9 pada ukuran Masjid Cheng Ho Surabaya?",
+  "t": "Wali Songo",
+  "alt": [
+   "Pada Masjid Cheng Ho Surabaya, angka 9 melambangkan ..."
+  ],
+  "c": "makna",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Apa makna delapan sisi pada bagian atas bangunan utama Masjid Cheng Ho Surabaya?",
+  "t": "Pat Kwa (keberuntungan/kejayaan)",
+  "x": [
+   "Pat Kwa"
+  ],
+  "alt": [
+   "Delapan sisi pada bagian atas bangunan utama Masjid Cheng Ho melambangkan ..."
+  ],
+  "c": "makna",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Arsitektur Masjid Cheng Ho Surabaya diilhami oleh masjid mana di Beijing?",
+  "t": "Masjid Niu Jie (Ox Street)",
+  "x": [
+   "Niu Jie",
+   "Masjid Niu Jie"
+  ],
+  "alt": [
+   "Masjid di Beijing yang menginspirasi arsitektur Masjid Cheng Ho Surabaya adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Hotel Majapahit berada di jalan apa di Surabaya?",
+  "t": "Jalan Tunjungan No. 65",
+  "x": [
+   "Jl. Tunjungan",
+   "Jalan Tunjungan"
+  ],
+  "alt": [
+   "Alamat Hotel Majapahit Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Pada tahun berapa Hotel Majapahit pertama kali dibuka?",
+  "t": "1911",
+  "alt": [
+   "Hotel Majapahit pertama kali dibuka pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Apa nama Hotel Majapahit ketika pertama kali dibuka pada tahun 1911?",
+  "t": "Hotel Oranje",
+  "x": [
+   "Oranje"
+  ],
+  "alt": [
+   "Nama awal Hotel Majapahit saat dibuka pada 1911 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Apa nama Hotel Oranje pada masa pendudukan Jepang?",
+  "t": "Hotel Yamato",
+  "x": [
+   "Yamato"
+  ],
+  "alt": [
+   "Hotel Oranje berganti nama menjadi ... pada masa pendudukan Jepang."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Siapa yang membangun Hotel Oranje (kini Hotel Majapahit) di Surabaya?",
+  "t": "Lucas Martin Sarkies",
+  "x": [
+   "L. M. Sarkies",
+   "Sarkies Bersaudara"
+  ],
+  "alt": [
+   "Hotel Oranje dibangun oleh putra Martin Sarkies bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Peristiwa apa yang terjadi di Hotel Yamato pada tanggal 19 September 1945?",
+  "t": "Insiden perobekan bendera Belanda (Insiden Hotel Yamato)",
+  "x": [
+   "Insiden Hotel Yamato",
+   "Perobekan bendera"
+  ],
+  "alt": [
+   "Pada 19 September 1945 di Hotel Yamato Surabaya terjadi peristiwa ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Kapan terjadi insiden perobekan bendera Belanda di Hotel Yamato Surabaya?",
+  "t": "19 September 1945",
+  "alt": [
+   "Insiden Hotel Yamato terjadi pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Siapa orang Belanda yang memimpin pengibaran bendera Belanda di Hotel Yamato dan tewas dalam insiden tersebut?",
+  "t": "Mr. Ploegman",
+  "x": [
+   "Ploegman"
+  ],
+  "alt": [
+   "Pemimpin kelompok Belanda yang mengibarkan bendera di Hotel Yamato Surabaya adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Bagian warna apa dari bendera Belanda yang dirobek pejuang Indonesia di Hotel Yamato?",
+  "t": "Warna biru",
+  "x": [
+   "Biru"
+  ],
+  "alt": [
+   "Para pejuang merobek warna ... dari bendera Belanda di puncak Hotel Yamato."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Setelah insiden perobekan bendera di Hotel Yamato, hotel itu dikenal dengan nama apa?",
+  "t": "Hotel Merdeka",
+  "x": [
+   "Merdeka"
+  ],
+  "alt": [
+   "Setelah peristiwa perobekan bendera, Hotel Yamato dikenal dengan nama ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Pada tahun 1969 hotel di Jalan Tunjungan itu diberi nama Hotel Majapahit oleh siapa?",
+  "t": "Mantrust Holdings Co.",
+  "x": [
+   "Mantrust"
+  ],
+  "alt": [
+   "Pada tahun 1969, perusahaan apa yang mengambil alih hotel dan menamainya Hotel Majapahit?"
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Hotel Majapahit direnovasi pada tahun 1994 dipelopori oleh pengusaha siapa?",
+  "t": "Harry Susilo",
+  "alt": [
+   "Renovasi Hotel Majapahit tahun 1994 dipelopori oleh pengusaha Tionghoa bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Pada tahun 1946 Sarkies Bersaudara mengganti nama hotel itu menjadi apa?",
+  "t": "L. M. S. Hotel",
+  "x": [
+   "LMS Hotel"
+  ],
+  "alt": [
+   "Untuk mengenang Lucas Martin Sarkies, hotel itu pada 1946 dinamai ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Hotel mewah mana di Jalan Tunjungan, Surabaya, yang dahulu bernama Hotel Oranje dan Hotel Yamato?",
+  "t": "Hotel Majapahit",
+  "alt": [
+   "Hotel Oranje dan Hotel Yamato adalah nama lama dari ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Kapan Surabaya secara resmi berdiri sebagai Resort Gemeente (Haminte)?",
+  "t": "1 April 1906",
+  "alt": [
+   "Surabaya resmi menjadi Gemeente pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Siapa wali kota Surabaya pertama pada tahun 1916?",
+  "t": "A. Meyroos",
+  "x": [
+   "Meyroos"
+  ],
+  "alt": [
+   "Wali Kota Surabaya pertama yang diangkat pada 1916 adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Siapa wali kota Surabaya kedua yang mewujudkan pembangunan gedung Balai Kota?",
+  "t": "G.J. Dijkerman",
+  "x": [
+   "Dijkerman"
+  ],
+  "alt": [
+   "Rencana pembangunan Balai Kota Surabaya diwujudkan setelah terpilihnya Wali Kota kedua bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Gedung utama Balai Kota Surabaya dibangun di taman apa?",
+  "t": "Taman Surya (daerah Ketabang)",
+  "x": [
+   "Taman Surya",
+   "Ketabang"
+  ],
+  "alt": [
+   "Balai Kota Surabaya berdiri di daerah Ketabang, tepatnya di ..."
+  ],
+  "c": "lokasi",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa gedung utama Balai Kota Surabaya mulai dibangun?",
+  "t": "1923",
+  "alt": [
+   "Pembangunan gedung utama Balai Kota Surabaya dimulai pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa gedung Balai Kota Surabaya mulai ditempati?",
+  "t": "1927",
+  "alt": [
+   "Gedung Balai Kota Surabaya mulai digunakan pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Siapa arsitek gedung Balai Kota Surabaya?",
+  "t": "C. Citroen",
+  "x": [
+   "Citroen"
+  ],
+  "alt": [
+   "Balai Kota Surabaya dirancang oleh arsitek ..."
+  ],
+  "c": "tokoh",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Berapa panjang gedung utama Balai Kota Surabaya?",
+  "t": "102 meter",
+  "x": [
+   "102 m"
+  ],
+  "alt": [
+   "Gedung utama Balai Kota Surabaya memiliki panjang ..."
+  ],
+  "c": "angka",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Siapa wali kota Kota Besar Surabaya yang dilantik setelah proklamasi kemerdekaan RI?",
+  "t": "Radjamin Nasution",
+  "x": [
+   "Radjamin Nasoetion"
+  ],
+  "alt": [
+   "Setelah Indonesia merdeka, dilantiklah ... sebagai Wali Kota Kota Besar Surabaya."
+  ],
+  "c": "tokoh",
+  "s": "Balai_Kota_Surabaya"
+ },
+ {
+  "q": "Taman Bungkul Surabaya berada di jalan apa?",
+  "t": "Jalan Raya Darmo",
+  "x": [
+   "Jl. Raya Darmo"
+  ],
+  "alt": [
+   "Taman Bungkul terletak di jalan ..."
+  ],
+  "c": "lokasi",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Taman wisata kota di Jalan Raya Darmo, Surabaya, yang makamnya Mbah Bungkul berada di belakangnya, bernama apa?",
+  "t": "Taman Bungkul",
+  "alt": [
+   "Taman kota di Jalan Raya Darmo yang menjadi tempat wisata religi karena adanya makam Mbah Bungkul adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Kapan Taman Bungkul diresmikan?",
+  "t": "21 Maret 2007",
+  "alt": [
+   "Taman Bungkul dibuka pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Berapa luas Taman Bungkul?",
+  "t": "900 meter persegi",
+  "x": [
+   "900 m2",
+   "900 m²"
+  ],
+  "alt": [
+   "Taman Bungkul berdiri di area seluas ..."
+  ],
+  "c": "angka",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Nama Taman Bungkul diambil dari tokoh siapa?",
+  "t": "Ki Ageng Supo (Sunan Bungkul/Mbah Bungkul)",
+  "x": [
+   "Mbah Bungkul",
+   "Sunan Bungkul",
+   "Ki Ageng Supo"
+  ],
+  "alt": [
+   "Taman Bungkul dinamai menurut seorang ulama Majapahit yang bergelar ..."
+  ],
+  "c": "tokoh",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Mbah Bungkul adalah saudara ipar tokoh penyebar Islam siapa?",
+  "t": "Sunan Ampel (Raden Rahmat)",
+  "x": [
+   "Sunan Ampel",
+   "Raden Rahmat"
+  ],
+  "alt": [
+   "Sunan Bungkul merupakan ipar dari ..."
+  ],
+  "c": "tokoh",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Taman Bungkul meraih penghargaan apa pada tahun 2013?",
+  "t": "The 2013 Asian Townscape Award (Taman Terbaik se-Asia)",
+  "x": [
+   "Asian Townscape Award",
+   "Taman Terbaik se-Asia"
+  ],
+  "alt": [
+   "Penghargaan apa yang diterima Taman Bungkul pada tahun 2013?"
+  ],
+  "c": "penghargaan",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Berapa diameter amfiteater di Taman Bungkul?",
+  "t": "33 meter",
+  "x": [
+   "33 m"
+  ],
+  "alt": [
+   "Amfiteater Taman Bungkul berdiameter ..."
+  ],
+  "c": "angka",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Perusahaan apa yang mengadakan acara bagi-bagi es krim gratis di Taman Bungkul pada 11 Mei 2014 hingga merusak tanaman taman?",
+  "t": "Wall's (Unilever Indonesia)",
+  "x": [
+   "Wall's",
+   "Unilever Indonesia",
+   "Unilever"
+  ],
+  "alt": [
+   "Pada 11 Mei 2014, acara bagi-bagi es krim gratis di Taman Bungkul diadakan oleh perusahaan ..."
+  ],
+  "c": "sejarah",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Wali kota Surabaya yang marah melihat tanaman Taman Bungkul rusak pada insiden 11 Mei 2014 adalah ...",
+  "t": "Tri Rismaharini",
+  "x": [
+   "Risma"
+  ],
+  "alt": [
+   "Siapa wali kota Surabaya yang meminta penyelenggara acara dilaporkan setelah insiden Taman Bungkul 11 Mei 2014?"
+  ],
+  "c": "tokoh",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Hutan Mangrove Wonorejo berada di kecamatan apa?",
+  "t": "Kecamatan Rungkut",
+  "x": [
+   "Rungkut"
+  ],
+  "alt": [
+   "Ekowisata Hutan Mangrove Wonorejo terletak di kecamatan ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Hutan Mangrove Wonorejo berada di kelurahan apa?",
+  "t": "Kelurahan Wonorejo",
+  "x": [
+   "Wonorejo"
+  ],
+  "alt": [
+   "Kelurahan tempat Hutan Mangrove Wonorejo berada adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Berapa luas kawasan Hutan Mangrove Wonorejo?",
+  "t": "Sekitar 200 hektare",
+  "x": [
+   "200 hektare",
+   "200 ha",
+   "200 hektar"
+  ],
+  "alt": [
+   "Luas kawasan ekosistem Mangrove Wonorejo adalah ..."
+  ],
+  "c": "angka",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Wilayah konservasi pesisir tempat Mangrove Wonorejo berada dikenal dengan singkatan apa?",
+  "t": "Pamurbaya (Pantai Timur Surabaya)",
+  "x": [
+   "Pamurbaya",
+   "Pantai Timur Surabaya"
+  ],
+  "alt": [
+   "Kawasan konservasi pesisir Mangrove Wonorejo dikenal sebagai ..."
+  ],
+  "c": "istilah",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Pemerintah Kota Surabaya mulai membuka akses publik ke Mangrove Wonorejo pada tahun berapa?",
+  "t": "2010",
+  "alt": [
+   "Akses publik ke Hutan Mangrove Wonorejo mulai dibuka pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Alamat Mangrove Wonorejo adalah ...",
+  "t": "Jalan Raya Wonorejo No.1",
+  "x": [
+   "Jl. Raya Wonorejo"
+  ],
+  "alt": [
+   "Mangrove Wonorejo berlokasi di jalan ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Apa fungsi awal pengembangan kawasan mangrove di pesisir timur Surabaya?",
+  "t": "Mitigasi abrasi",
+  "x": [
+   "Mencegah abrasi"
+  ],
+  "alt": [
+   "Kawasan Mangrove Wonorejo awalnya dikembangkan sebagai upaya ..."
+  ],
+  "c": "fungsi",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Primata apa yang tercatat hidup di Hutan Mangrove Wonorejo?",
+  "t": "Kera ekor panjang (Macaca fascicularis)",
+  "x": [
+   "Kera ekor panjang",
+   "Macaca fascicularis"
+  ],
+  "alt": [
+   "Fauna primata yang terdapat di Mangrove Wonorejo adalah ..."
+  ],
+  "c": "fauna",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Hutan Mangrove Wonorejo merupakan bagian dari hilir daerah aliran sungai (DAS) apa?",
+  "t": "DAS Brantas",
+  "x": [
+   "Brantas",
+   "Sungai Brantas"
+  ],
+  "alt": [
+   "Mangrove Wonorejo berada pada zona hilir DAS ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Kecamatan Kenjeran di Surabaya berbatasan di sebelah utara dengan apa?",
+  "t": "Selat Madura",
+  "alt": [
+   "Batas utara Kecamatan Kenjeran, Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Kenjeran__Surabaya"
+ },
+ {
+  "q": "Kecamatan di Surabaya manakah yang dikenal sebagai titik selatan Jembatan Suramadu?",
+  "t": "Kenjeran",
+  "x": [
+   "Kecamatan Kenjeran"
+  ],
+  "alt": [
+   "Jembatan Suramadu di sisi Surabaya berada di kecamatan ..."
+  ],
+  "c": "lokasi",
+  "s": "Kenjeran__Surabaya"
+ },
+ {
+  "q": "Pantai Kenjeran sekarang termasuk dalam kecamatan apa?",
+  "t": "Kecamatan Bulak",
+  "x": [
+   "Bulak"
+  ],
+  "alt": [
+   "Setelah pemekaran, Pantai Kenjeran menjadi bagian dari kecamatan ..."
+  ],
+  "c": "lokasi",
+  "s": "Kenjeran__Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa Gedung Negara Grahadi dibangun?",
+  "t": "1795",
+  "alt": [
+   "Gedung Grahadi di Surabaya dibangun pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Gedung Grahadi dibangun pada masa Residen siapa?",
+  "t": "Dirk Van Hogendorps",
+  "x": [
+   "Dirk van Hogendorp"
+  ],
+  "alt": [
+   "Residen yang berkuasa saat Gedung Grahadi dibangun adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Gedung Negara Grahadi sekarang difungsikan sebagai apa?",
+  "t": "Rumah dinas Gubernur Jawa Timur",
+  "x": [
+   "Rumah dinas gubernur"
+  ],
+  "alt": [
+   "Fungsi Gedung Grahadi Surabaya saat ini adalah ..."
+  ],
+  "c": "fungsi",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Pada awalnya Gedung Grahadi menghadap ke sungai apa?",
+  "t": "Kalimas",
+  "x": [
+   "Kali Mas"
+  ],
+  "alt": [
+   "Mula-mula Gedung Grahadi menghadap ke utara ke arah sungai ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Pada tahun berapa Gedung Grahadi diubah letaknya menghadap ke selatan?",
+  "t": "1802",
+  "alt": [
+   "Arah hadap Gedung Grahadi diubah ke selatan pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Sejak tahun berapa Gedung Grahadi dibuka untuk wisata bersama Kantor Gubernur Jawa Timur?",
+  "t": "1991",
+  "alt": [
+   "Pemerintah Provinsi Jawa Timur membuka Gedung Grahadi untuk wisata sejak tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Awalnya Gedung Grahadi dihajatkan sebagai apa bagi pejabat Belanda?",
+  "t": "Rumah kebun untuk peristirahatan",
+  "x": [
+   "Rumah kebun"
+  ],
+  "alt": [
+   "Pada awal keberadaannya, Grahadi berfungsi sebagai ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Siapa arsitek Belanda Kantor Gubernur Jawa Timur yang berada di seberang Tugu Pahlawan?",
+  "t": "Ir. W. Lemci",
+  "x": [
+   "W. Lemci",
+   "Lemci"
+  ],
+  "alt": [
+   "Kantor Gubernur Jawa Timur di seberang Tugu Pahlawan dirancang oleh arsitek Belanda bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Siapa gubernur yang pada 9 November 1945 menolak ultimatum menyerah tanpa syarat dari gedung Kantor Gubernur Jawa Timur?",
+  "t": "Gubernur Soerjo",
+  "x": [
+   "Soerjo",
+   "R.M.T.A. Soerjo"
+  ],
+  "alt": [
+   "Dari Kantor Gubernur Jawa Timur pada 9 November 1945, siapa yang menolak ultimatum Sekutu?"
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Gedung Setan di Surabaya dahulu merupakan bekas bangunan apa?",
+  "t": "Kantor Gubernur VOC",
+  "x": [
+   "Kantor Gubernur VOC di Jawa Timur"
+  ],
+  "alt": [
+   "Gedung Setan adalah bekas ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Gedung Setan Surabaya berada di kecamatan apa?",
+  "t": "Kecamatan Sawahan",
+  "x": [
+   "Sawahan"
+  ],
+  "alt": [
+   "Kecamatan lokasi Gedung Setan di Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Gedung Setan Surabaya berlokasi di kelurahan apa?",
+  "t": "Banyu Urip (Banyu Urip Wetan)",
+  "x": [
+   "Banyu Urip",
+   "Banyu Urip Wetan"
+  ],
+  "alt": [
+   "Gedung Setan di Sawahan, Surabaya, berada di kelurahan ..."
+  ],
+  "c": "lokasi",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Siapa arsitek Gedung Setan di Surabaya?",
+  "t": "J.A. Middelkoop",
+  "x": [
+   "Middelkoop"
+  ],
+  "alt": [
+   "Gedung Setan dirancang oleh arsitek ..."
+  ],
+  "c": "tokoh",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Gedung Setan mulai dibangun pada tahun berapa?",
+  "t": "1809",
+  "alt": [
+   "Pembangunan Gedung Setan di Surabaya dimulai tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Pada tahun 1948 Gedung Setan dijadikan tempat pengungsian bagi siapa?",
+  "t": "Orang-orang Tionghoa",
+  "x": [
+   "Etnis Tionghoa"
+  ],
+  "alt": [
+   "Pada 1948, Gedung Setan menjadi tempat pengungsian bagi ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Mengapa bangunan tersebut dijuluki Gedung Setan?",
+  "t": "Berada di area pemakaman Tionghoa dan dipakai untuk sembahyang",
+  "x": [
+   "Berada di area pemakaman Tionghoa"
+  ],
+  "alt": [
+   "Asal usul nama Gedung Setan di Surabaya berkaitan dengan ..."
+  ],
+  "c": "makna",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Gedung Setan di Surabaya terdiri dari berapa ruang?",
+  "t": "40 ruang",
+  "x": [
+   "40"
+  ],
+  "alt": [
+   "Jumlah ruang yang terdapat di Gedung Setan adalah ..."
+  ],
+  "c": "angka",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Apa nama resmi Gereja Katedral Surabaya?",
+  "t": "Gereja Hati Kudus Yesus",
+  "x": [
+   "Katedral Hati Kudus Yesus"
+  ],
+  "alt": [
+   "Gereja Katedral Surabaya memiliki nama resmi ..."
+  ],
+  "c": "tempat",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Kapan Gereja Katedral Hati Kudus Yesus Surabaya diresmikan dan diberkati?",
+  "t": "21 Juli 1921",
+  "alt": [
+   "Gereja Hati Kudus Yesus Surabaya diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Kapan peletakan batu pertama Gereja Katedral Surabaya?",
+  "t": "11 Agustus 1920",
+  "alt": [
+   "Batu pertama Gereja Hati Kudus Yesus Surabaya diletakkan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Siapa yang melakukan peresmian dan pemberkatan Gereja Hati Kudus Yesus Surabaya pada 21 Juli 1921?",
+  "t": "Mgr. Edmundus Luypen, S.J.",
+  "x": [
+   "Edmundus Luypen",
+   "Mgr. Luypen"
+  ],
+  "alt": [
+   "Pemberkatan Gereja Katedral Surabaya pada 21 Juli 1921 dilakukan oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Berapa biaya pembangunan Gereja Katedral Surabaya?",
+  "t": "216.000 Gulden Belanda",
+  "x": [
+   "216.000 gulden"
+  ],
+  "alt": [
+   "Pembangunan Gereja Hati Kudus Yesus Surabaya menelan biaya ..."
+  ],
+  "c": "angka",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Lokasi Gereja Katedral Surabaya dipilih di jalan yang dulu bernama apa?",
+  "t": "Anita Boulevard (kini Jalan Polisi Istimewa)",
+  "x": [
+   "Anita Boulevard",
+   "Jalan Polisi Istimewa"
+  ],
+  "alt": [
+   "Gereja Katedral Surabaya didirikan di jalan yang kini bernama Jalan Polisi Istimewa, dahulu disebut ..."
+  ],
+  "c": "lokasi",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Gereja Katedral Surabaya ditetapkan sebagai bangunan cagar budaya pada tahun berapa?",
+  "t": "2013",
+  "alt": [
+   "Pemerintah Kota Surabaya menetapkan Gereja Katedral sebagai cagar budaya pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Gereja Katedral Surabaya menjadi kedudukan siapa?",
+  "t": "Uskup Surabaya",
+  "x": [
+   "Keuskupan Surabaya"
+  ],
+  "alt": [
+   "Karena memiliki katedra, Gereja Katedral Surabaya menjadi kedudukan ..."
+  ],
+  "c": "fungsi",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Gereja apa yang sudah tidak mampu menampung umat sehingga memicu pendirian Gereja Hati Kudus Yesus Surabaya?",
+  "t": "Gereja Kelahiran Santa Perawan Maria",
+  "x": [
+   "Gereja Kelahiran Santa Perawan Maria"
+  ],
+  "alt": [
+   "Pendirian Gereja Hati Kudus Yesus terkait dengan penuhnya gereja ..."
+  ],
+  "c": "sejarah",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Patung Sura dan Baya terdiri dari dua jenis binatang apa?",
+  "t": "Hiu (ikan sura) dan buaya",
+  "x": [
+   "Ikan sura dan buaya",
+   "Hiu dan buaya"
+  ],
+  "alt": [
+   "Binatang apa saja yang digambarkan pada Patung Sura dan Baya?"
+  ],
+  "c": "istilah",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Apa arti kata \"sura\" dan \"baya\" dalam nama Surabaya menurut sejarah?",
+  "t": "Sura berarti keberanian dan baya berarti bahaya",
+  "x": [
+   "Sura = berani, baya = bahaya",
+   "Keberanian dan bahaya"
+  ],
+  "alt": [
+   "Menurut penafsiran sejarah, nama Surabaya berasal dari kata \"sura\" dan \"baya\" yang masing-masing berarti ..."
+  ],
+  "c": "makna",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Patung Sura dan Baya melambangkan apa?",
+  "t": "Mereka yang berani menghadapi bahaya",
+  "x": [
+   "Berani menghadapi bahaya"
+  ],
+  "alt": [
+   "Makna filosofis Patung Sura dan Baya adalah ..."
+  ],
+  "c": "makna",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Siapa pemimpin tentara Jawa yang mengusir pasukan Tar-Tar (Mongol) dan dilambangkan sebagai pejuang pemberani pada kisah Sura dan Baya?",
+  "t": "Raden Wijaya",
+  "x": [
+   "Raden Wijaya pendiri Majapahit"
+  ],
+  "alt": [
+   "Dalam kisah asal nama Surabaya, tokoh yang mengusir tentara Mongol dan dilambangkan sebagai pemberani adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Patung Sura dan Baya yang disebut terindah berada di depan tempat apa di Surabaya?",
+  "t": "Kebun Binatang Surabaya",
+  "x": [
+   "KBS"
+  ],
+  "alt": [
+   "Patung Sura dan Baya terindah terletak di depan ..."
+  ],
+  "c": "lokasi",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Pada tahun berapa Patung Sura dan Baya di depan Kebun Binatang Surabaya dibangun?",
+  "t": "1988",
+  "alt": [
+   "Patung Sura dan Baya di depan KBS dibangun pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Siapa arsitek Patung Sura dan Baya di depan Kebun Binatang Surabaya?",
+  "t": "Sutomo Kusnadi",
+  "alt": [
+   "Arsitek Patung Sura dan Baya di depan KBS adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Siapa pematung Patung Sura dan Baya di depan Kebun Binatang Surabaya?",
+  "t": "Sigit Margono",
+  "alt": [
+   "Pematung Patung Sura dan Baya di depan KBS adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Berapa tinggi patung Sura dan Baya terbesar di Taman Surabaya (Kenjeran)?",
+  "t": "25,6 meter",
+  "x": [
+   "25,6 m"
+  ],
+  "alt": [
+   "Patung Sura dan Baya terbesar di Kenjeran memiliki tinggi ..."
+  ],
+  "c": "angka",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Di negara mana selain Indonesia terdapat Patung Sura dan Baya?",
+  "t": "Korea Selatan (Busan)",
+  "x": [
+   "Korea Selatan",
+   "Busan"
+  ],
+  "alt": [
+   "Satu Patung Sura dan Baya di luar negeri terletak di negara ..."
+  ],
+  "c": "lokasi",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Siapa seniman pembuat Patung Sura dan Baya di Busan?",
+  "t": "Agung Tato",
+  "alt": [
+   "Patung Sura dan Baya di Busan, Korea Selatan, dibuat oleh seniman ..."
+  ],
+  "c": "sejarah",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Kapan Patung Sura dan Baya di Busan diresmikan oleh Tri Rismaharini?",
+  "t": "1 Juli 2014",
+  "alt": [
+   "Patung Sura dan Baya di Busan Indonesian Center diresmikan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Sejak tahun berapa kerja sama Pemkot Surabaya dan Pemkot Busan dimulai?",
+  "t": "1994",
+  "alt": [
+   "Kolaborasi Surabaya dan Busan dalam bidang budaya, pendidikan, ekonomi, dan mode dimulai tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Apa arti semboyan Jalesveva Jayamahe?",
+  "t": "Di laut kita jaya",
+  "x": [
+   "Di Laut Kita Jaya"
+  ],
+  "alt": [
+   "Jalesveva Jayamahe, semboyan TNI Angkatan Laut, berarti ..."
+  ],
+  "c": "istilah",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Monumen Jalesveva Jayamahe (Monjaya) berlokasi di kawasan mana di Surabaya?",
+  "t": "Tanjung Perak",
+  "alt": [
+   "Monjaya terletak di kawasan ... Surabaya."
+  ],
+  "c": "lokasi",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Berapa tinggi patung Monumen Jalesveva Jayamahe?",
+  "t": "33 meter",
+  "x": [
+   "33 m"
+  ],
+  "alt": [
+   "Patung perwira TNI AL pada Monumen Jalesveva Jayamahe mencapai ketinggian ..."
+  ],
+  "c": "angka",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Pada tahun berapa Monumen Jalesveva Jayamahe dibangun?",
+  "t": "1993",
+  "alt": [
+   "Monumen Jalesveva Jayamahe dibangun tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Siapa seniman perancang Monumen Jalesveva Jayamahe?",
+  "t": "I Nyoman Nuarta",
+  "x": [
+   "Nyoman Nuarta"
+  ],
+  "alt": [
+   "Monumen Jalesveva Jayamahe dirancang oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Siapa KSAL yang membangun Monumen Jalesveva Jayamahe pada tahun 1993?",
+  "t": "Laksamana TNI Muhamad Arifin",
+  "x": [
+   "Muhamad Arifin"
+  ],
+  "alt": [
+   "Pada tahun 1993, Monumen Jalesveva Jayamahe dibangun oleh Kepala Staf TNI Angkatan Laut ..."
+  ],
+  "c": "tokoh",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Monumen Jalesveva Jayamahe menggambarkan sosok siapa?",
+  "t": "Perwira TNI AL berbusana dinas upacara dengan pedang kehormatan",
+  "x": [
+   "Perwira TNI AL"
+  ],
+  "alt": [
+   "Patung pada Monjaya Surabaya menggambarkan ..."
+  ],
+  "c": "bentuk",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Selain sebagai monumen, Monumen Jalesveva Jayamahe juga berfungsi sebagai apa?",
+  "t": "Mercusuar",
+  "x": [
+   "Mercusuar bagi kapal"
+  ],
+  "alt": [
+   "Fungsi tambahan Monjaya bagi kapal yang berlayar adalah sebagai ..."
+  ],
+  "c": "fungsi",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Alun-Alun Surabaya berada di jalan apa?",
+  "t": "Jalan Gubernur Suryo",
+  "x": [
+   "Jl. Gubernur Suryo"
+  ],
+  "alt": [
+   "Alun-Alun Surabaya terletak di jalan ..."
+  ],
+  "c": "lokasi",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Alun-Alun Surabaya berada di kecamatan apa?",
+  "t": "Kecamatan Genteng",
+  "x": [
+   "Genteng"
+  ],
+  "alt": [
+   "Kecamatan lokasi Alun-Alun Surabaya di Embong Kaliasin adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Alun-Alun Surabaya dibangun di atas kompleks bangunan bersejarah apa?",
+  "t": "Balai Pemuda",
+  "x": [
+   "Gedung Balai Pemuda"
+  ],
+  "alt": [
+   "Alun-Alun Surabaya sebelumnya dikenal sebagai ..."
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Apa nama awal Balai Pemuda pada masa kolonial Belanda?",
+  "t": "Simpangsche Societeit",
+  "x": [
+   "De Simpangsche Societeit"
+  ],
+  "alt": [
+   "Balai Pemuda semula bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Kapan Alun-Alun Surabaya diresmikan?",
+  "t": "17 Agustus 2020",
+  "alt": [
+   "Alun-Alun Surabaya diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Siapa wali kota yang meresmikan Alun-Alun Surabaya pada 17 Agustus 2020?",
+  "t": "Tri Rismaharini",
+  "x": [
+   "Risma"
+  ],
+  "alt": [
+   "Alun-Alun Surabaya diresmikan pada 17 Agustus 2020 oleh Wali Kota ..."
+  ],
+  "c": "tokoh",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Gedung De Simpangsche Societeit dibangun pada tahun berapa?",
+  "t": "1907",
+  "alt": [
+   "De Simpangsche Societeit, kini bagian dari Alun-Alun Surabaya, dibangun tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Siapa arsitek Belanda gedung Balai Pemuda?",
+  "t": "Westmaes",
+  "alt": [
+   "Gedung Balai Pemuda dirancang oleh arsitek Belanda bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Gedung Simpangsche Societeit berganti nama menjadi Balai Pemuda pada tahun berapa?",
+  "t": "1957",
+  "x": [
+   "Desember 1957"
+  ],
+  "alt": [
+   "Pada tahun berapa gedung Simpangsche Societeit diserahkan kepada Pemerintah Kota Praja Surabaya dan menjadi Balai Pemuda?"
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Pada tahun 1945 gedung Simpangsche Societeit dikuasai pemuda dari organisasi apa?",
+  "t": "Pemuda Republik Indonesia (PRI)",
+  "x": [
+   "PRI"
+  ],
+  "alt": [
+   "Setelah Proklamasi, organisasi pemuda apa yang menguasai gedung Simpangsche Societeit pada 1945?"
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Gaya arsitektur gedung Balai Pemuda adalah ...",
+  "t": "Eklektisisme (Neo-Gotik, Renaissance, Romanik Klasik)",
+  "x": [
+   "Eklektisisme"
+  ],
+  "alt": [
+   "Gedung Balai Pemuda mengusung gaya arsitektur ..."
+  ],
+  "c": "bentuk",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Berapa luas ruang multifungsi bawah tanah Alun-Alun Surabaya?",
+  "t": "Sekitar 3.000 meter persegi",
+  "x": [
+   "3.000 m2",
+   "3.000 meter persegi"
+  ],
+  "alt": [
+   "Ruang bawah tanah Alun-Alun Surabaya seluas ..."
+  ],
+  "c": "angka",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Apa nama lain Jembatan Merah dalam bahasa Belanda?",
+  "t": "Roode Brug",
+  "alt": [
+   "Nama Belanda untuk Jembatan Merah Surabaya adalah ..."
+  ],
+  "c": "istilah",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Jembatan Merah Surabaya melintasi sungai apa?",
+  "t": "Kali Mas",
+  "x": [
+   "Kalimas"
+  ],
+  "alt": [
+   "Sungai yang dilintasi Jembatan Merah adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Pada tahun berapa Jembatan Merah dibangun?",
+  "t": "1743",
+  "alt": [
+   "Jembatan Merah dibangun tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Jembatan Merah dibangun sebagai bagian dari perjanjian antara pihak mana?",
+  "t": "Kesultanan Mataram dan VOC",
+  "x": [
+   "Mataram dan VOC"
+  ],
+  "alt": [
+   "Pembangunan Jembatan Merah terkait perjanjian antara ... dan VOC."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Jembatan Merah Surabaya terbuat dari bahan baku apa?",
+  "t": "Baja",
+  "alt": [
+   "Bahan baku Jembatan Merah adalah ..."
+  ],
+  "c": "bahan",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Jembatan bersejarah di pusat kota Surabaya yang diresmikan pada 11 November 1743 adalah ...",
+  "t": "Jembatan Merah",
+  "alt": [
+   "Jembatan apa yang tercatat diresmikan pada tanggal 11 November 1743?"
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Apa arti Kali Mas dalam bahasa Jawa?",
+  "t": "Sungai Emas",
+  "alt": [
+   "Kalimas berarti ... dalam bahasa Jawa."
+  ],
+  "c": "istilah",
+  "s": "Kalimas"
+ },
+ {
+  "q": "Kali Mas juga dikenal dengan nama lain apa?",
+  "t": "Kali Surabaya",
+  "alt": [
+   "Kalimas dikenal pula dengan sebutan ..."
+  ],
+  "c": "istilah",
+  "s": "Kalimas"
+ },
+ {
+  "q": "Kali Mas merupakan anak sungai dari sungai apa?",
+  "t": "Sungai Brantas",
+  "x": [
+   "Brantas"
+  ],
+  "alt": [
+   "Kali Mas adalah anak sungai ..."
+  ],
+  "c": "lokasi",
+  "s": "Kalimas"
+ },
+ {
+  "q": "Kali Mas mengalir menuju selat apa?",
+  "t": "Selat Madura",
+  "alt": [
+   "Sungai Kali Mas bermuara ke ..."
+  ],
+  "c": "lokasi",
+  "s": "Kalimas"
+ },
+ {
+  "q": "Muara Kali Mas pada masa lalu menjadi pintu gerbang menuju ibu kota kerajaan mana?",
+  "t": "Majapahit (Trowulan)",
+  "x": [
+   "Kerajaan Majapahit",
+   "Trowulan"
+  ],
+  "alt": [
+   "Pada masa lalu, muara Kali Mas menjadi gerbang menuju ibu kota kerajaan ..."
+  ],
+  "c": "sejarah",
+  "s": "Kalimas"
+ },
+ {
+  "q": "Kali Mas mengalir hingga daerah Kayun yang sekarang menjadi lokasi bangunan apa?",
+  "t": "Plaza Surabaya",
+  "alt": [
+   "Daerah Kayun di tepi Kali Mas kini menjadi lokasi ..."
+  ],
+  "c": "sejarah",
+  "s": "Kalimas"
+ },
+ {
+  "q": "Pembangunan Pintu Air Jagir selesai pada tahun berapa?",
+  "t": "1917",
+  "alt": [
+   "Pintu Air Jagir selesai dibangun pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Pintu_Air_Jagir"
+ },
+ {
+  "q": "Apa tujuan didirikannya Pintu Air Jagir?",
+  "t": "Pengendali banjir dan penahan intrusi air laut",
+  "x": [
+   "Pengendali banjir",
+   "Penahan intrusi air laut"
+  ],
+  "alt": [
+   "Pintu Air Jagir dibangun untuk ..."
+  ],
+  "c": "fungsi",
+  "s": "Pintu_Air_Jagir"
+ },
+ {
+  "q": "Pertempuran antara Majapahit dan pasukan Tar-Tar di lokasi Pintu Air Jagir terjadi tahun berapa?",
+  "t": "1293",
+  "alt": [
+   "Pada tahun berapa terjadi pertempuran Raden Wijaya melawan pasukan Tar-Tar di lokasi Pintu Air Jagir?"
+  ],
+  "c": "sejarah",
+  "s": "Pintu_Air_Jagir"
+ },
+ {
+  "q": "Pintu Air Jagir ditetapkan sebagai cagar budaya pada tahun berapa?",
+  "t": "1996",
+  "alt": [
+   "Penetapan Pintu Air Jagir sebagai cagar budaya dilakukan tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Pintu_Air_Jagir"
+ },
+ {
+  "q": "Pada tahun berapa Pintu Air Jagir mengalami perombakan dengan ornamen bergaya arsitektur Belanda?",
+  "t": "1978",
+  "alt": [
+   "Perombakan ornamen Pintu Air Jagir ke gaya Belanda dilakukan pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Pintu_Air_Jagir"
+ },
+ {
+  "q": "Apa arti kata \"kya-kya\" dalam salah satu dialek bahasa Tionghoa?",
+  "t": "Jalan-jalan",
+  "alt": [
+   "Kya-kya dalam dialek Tionghoa berarti ..."
+  ],
+  "c": "istilah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Kya-Kya Surabaya berada di jalan apa?",
+  "t": "Jalan Kembang Jepun",
+  "x": [
+   "Kembang Jepun"
+  ],
+  "alt": [
+   "Pasar malam pecinan Kya-Kya terletak di ..."
+  ],
+  "c": "lokasi",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Kapan Kya-Kya Surabaya dibuka pertama kali?",
+  "t": "31 Mei 2003",
+  "alt": [
+   "Kya-Kya Kembang Jepun secara resmi dibuka pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Kya-Kya Surabaya dibuka bertepatan dengan hari apa?",
+  "t": "Hari ulang tahun Kota Surabaya",
+  "x": [
+   "HUT Kota Surabaya"
+  ],
+  "alt": [
+   "Pembukaan Kya-Kya Surabaya bertepatan dengan peringatan apa?"
+  ],
+  "c": "sejarah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Siapa Wali Kota Surabaya saat proyek Kya-Kya dirancang tahun 2003?",
+  "t": "Bambang D. Hartono",
+  "x": [
+   "Bambang Dwi Hartono"
+  ],
+  "alt": [
+   "Proyek Kya-Kya tahun 2003 dipimpin oleh Wali Kota Surabaya ..."
+  ],
+  "c": "tokoh",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Siapa pemimpin PT Kya-Kya Kembang Jepun?",
+  "t": "Dahlan Iskan",
+  "alt": [
+   "PT Kya-Kya Kembang Jepun dipimpin oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Berapa panjang jalan pusat Kya-Kya yang dirancang?",
+  "t": "730 meter",
+  "x": [
+   "730 m"
+  ],
+  "alt": [
+   "Pusat Kya-Kya dirancang di jalan sepanjang ..."
+  ],
+  "c": "angka",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Berapa panjang dua naga di gapura Kya-Kya?",
+  "t": "9 meter",
+  "x": [
+   "9 m"
+  ],
+  "alt": [
+   "Dua naga di atas Gapura Naga Kya-Kya memiliki panjang ..."
+  ],
+  "c": "angka",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Kya-Kya dibuka kembali pada tahun berapa?",
+  "t": "2022",
+  "alt": [
+   "Kya-Kya Kembang Jepun dibuka kembali pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Kembang Jepun dahulu dinamakan apa pada zaman Belanda?",
+  "t": "Handelstraat",
+  "alt": [
+   "Nama Belanda untuk Jalan Kembang Jepun adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Chinatown di negara mana yang dijadikan studi banding dalam perancangan Kya-Kya?",
+  "t": "Singapura",
+  "alt": [
+   "Studi banding perancangan Kya-Kya dilakukan ke Chinatown di ..."
+  ],
+  "c": "sejarah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Kya-Kya Surabaya berada di kawasan apa?",
+  "t": "Pecinan",
+  "x": [
+   "Kawasan pecinan"
+  ],
+  "alt": [
+   "Pasar malam Kya-Kya terletak di kawasan ..."
+  ],
+  "c": "kawasan",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Berapa panjang Jalan Tunjungan Surabaya?",
+  "t": "863 meter",
+  "x": [
+   "863 m"
+  ],
+  "alt": [
+   "Jalan Tunjungan memiliki panjang ..."
+  ],
+  "c": "angka",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Pada tahun 2021 Jalan Tunjungan diresmikan sebagai kawasan wisata dengan nama apa?",
+  "t": "Tunjungan Romansa",
+  "alt": [
+   "Kawasan wisata Jalan Tunjungan yang diresmikan pada 2021 bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Gedung Siola di Jalan Tunjungan dahulu adalah toko serba ada Inggris bernama apa?",
+  "t": "Whiteaway",
+  "alt": [
+   "Sebelum menjadi Toko Siola, gedung tersebut bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Pada tahun 1940-an Gedung Siola dipakai sebagai toko apa?",
+  "t": "Toko Chiyoda",
+  "x": [
+   "Chiyoda"
+  ],
+  "alt": [
+   "Nama toko yang menjual barang dari Jepang di Gedung Siola pada 1940-an adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Lagu daerah Surabaya yang memuat Jalan Tunjungan dalam liriknya adalah ...",
+  "t": "Rèk Ayo Rèk",
+  "x": [
+   "Rek Ayo Rek"
+  ],
+  "alt": [
+   "Lagu daerah Surabaya ciptaan Is Haryanto berjudul ..."
+  ],
+  "c": "budaya",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Siapa pencipta lagu \"Rèk Ayo Rèk\"?",
+  "t": "Is Haryanto",
+  "alt": [
+   "Lagu daerah Surabaya \"Rèk Ayo Rèk\" diciptakan oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Siapa perancang bangunan pertokoan dan restoran Hellendorn di pojok Jalan Kenari dan Jalan Tunjungan?",
+  "t": "Ir. Th. Van Oyen",
+  "x": [
+   "Van Oyen"
+  ],
+  "alt": [
+   "Bangunan Hellendorn di Jalan Tunjungan dirancang oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Jalan_Tunjungan"
+ },
+ {
+  "q": "Klenteng Sanggar Agung berada di jalan apa?",
+  "t": "Jalan Sukolilo No. 100",
+  "x": [
+   "Jl. Sukolilo No. 100",
+   "Jalan Sukolilo"
+  ],
+  "alt": [
+   "Alamat Kelenteng Sanggar Agung adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Kelenteng Sanggar Agung berada di kecamatan apa?",
+  "t": "Kecamatan Bulak",
+  "x": [
+   "Bulak"
+  ],
+  "alt": [
+   "Kecamatan lokasi Kelenteng Sanggar Agung adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Apa ciri khas Kelenteng Sanggar Agung Surabaya?",
+  "t": "Patung Kwan Im setinggi 20 meter di tepi laut",
+  "x": [
+   "Patung Kwan Im raksasa",
+   "Patung Kwan Im"
+  ],
+  "alt": [
+   "Ikon utama Kelenteng Sanggar Agung berupa ..."
+  ],
+  "c": "ciri",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Berapa tinggi patung Kwan Im di Kelenteng Sanggar Agung menurut kebanyakan sumber?",
+  "t": "Sekitar 20 meter",
+  "x": [
+   "20 meter",
+   "20 m"
+  ],
+  "alt": [
+   "Patung Dewi Kwan Im di Sanggar Agung memiliki tinggi sekitar ..."
+  ],
+  "c": "angka",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Kapan Kelenteng Sanggar Agung dibuka dan diresmikan?",
+  "t": "1999",
+  "alt": [
+   "Kelenteng Sanggar Agung dibuka pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Keluarga siapa yang mendirikan Kelenteng Sanggar Agung?",
+  "t": "Keluarga Soetiadji Yudho",
+  "x": [
+   "Soetiadji Yudho"
+  ],
+  "alt": [
+   "Kelenteng Sanggar Agung didirikan oleh keluarga ..."
+  ],
+  "c": "tokoh",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Kelenteng Sanggar Agung merupakan tempat ibadah bagi pemeluk agama apa?",
+  "t": "Tridharma (Buddha, Konghucu, Taoisme)",
+  "x": [
+   "Tridharma",
+   "Tri Dharma"
+  ],
+  "alt": [
+   "Umat apa yang beribadah di Kelenteng Sanggar Agung?"
+  ],
+  "c": "agama",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Kelenteng Sanggar Agung dibangun di atas apa sehingga berbentuk teluk kecil?",
+  "t": "Di atas laut",
+  "x": [
+   "Laut"
+  ],
+  "alt": [
+   "Keunikan lokasi Kelenteng Sanggar Agung adalah dibangun ..."
+  ],
+  "c": "ciri",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Siapa dewi yang dipersembahkan di Kelenteng Sanggar Agung?",
+  "t": "Nan Hai Guan Shi Yin Pu Sa (Kwan Im Laut Selatan)",
+  "x": [
+   "Kwan Im",
+   "Dewi Kwan Im"
+  ],
+  "alt": [
+   "Kelenteng Sanggar Agung dipersembahkan kepada ..."
+  ],
+  "c": "istilah",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Patung Four Face Buddha di Sanggar Agung dikenal dengan nama apa?",
+  "t": "Maha Brahma (She Mien Fo)",
+  "x": [
+   "Maha Brahma",
+   "She Mien Fo",
+   "Stupa Maha Brahma"
+  ],
+  "alt": [
+   "Patung berwajah empat di bagian belakang Sanggar Agung bernama ..."
+  ],
+  "c": "ciri",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Stupa Maha Brahma di Sanggar Agung diresmikan pada tanggal berapa?",
+  "t": "9 November 2004",
+  "alt": [
+   "Stupa Maha Brahma Sanggar Agung diresmikan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Berapa tinggi keseluruhan Stupa Maha Brahma di Sanggar Agung?",
+  "t": "36 meter",
+  "x": [
+   "36 m"
+  ],
+  "alt": [
+   "Tinggi total Stupa Maha Brahma adalah ..."
+  ],
+  "c": "angka",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Berapa karat emas pelapis patung Maha Brahma di Sanggar Agung?",
+  "t": "22 karat",
+  "x": [
+   "22"
+  ],
+  "alt": [
+   "Patung Maha Brahma dilapisi kertas emas ... karat dari Thailand."
+  ],
+  "c": "angka",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Berapa luas area Kelenteng Sanggar Agung?",
+  "t": "Sekitar 4000 meter persegi",
+  "x": [
+   "4000 m2",
+   "4.000 meter persegi"
+  ],
+  "alt": [
+   "Kelenteng Sanggar Agung dibangun di atas area seluas ..."
+  ],
+  "c": "angka",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Kelenteng Kwan Kong Bio, cikal bakal Sanggar Agung, dibangun pada tahun berapa?",
+  "t": "1978",
+  "alt": [
+   "Tahun berapa Klenteng Kwan Kong Bio mulai dibangun?"
+  ],
+  "c": "sejarah",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Museum Bank Indonesia Surabaya berlokasi di jalan apa?",
+  "t": "Jalan Garuda Nomor 1",
+  "x": [
+   "Jl. Garuda No. 1",
+   "Jalan Garuda"
+  ],
+  "alt": [
+   "Alamat Museum (Cagar Budaya) Bank Indonesia di Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Kapan Museum Bank Indonesia Surabaya dibuka setelah direstorasi?",
+  "t": "27 Januari 2012",
+  "alt": [
+   "Cagar Budaya Bank Indonesia Surabaya dibuka pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Gedung Museum Bank Indonesia Surabaya dahulu dikenal sebagai bank apa?",
+  "t": "De Javasche Bank",
+  "alt": [
+   "Gedung yang kini menjadi Museum Bank Indonesia Surabaya sebelumnya adalah kantor ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Kapan De Javasche Bank membuka cabang di Surabaya?",
+  "t": "14 September 1829",
+  "alt": [
+   "De Javasche Bank membuka kantor cabang Surabaya pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa bangunan asli De Javasche Bank Surabaya dihancurkan dan dibangun kembali?",
+  "t": "1904",
+  "alt": [
+   "De Javasche Bank Surabaya dibangun ulang pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Arsitektur gedung De Javasche Bank Surabaya bergaya apa?",
+  "t": "Neo-Renaissance dengan perhiasan Jawa",
+  "x": [
+   "Neo-Renaissance"
+  ],
+  "alt": [
+   "Gaya arsitektur bekas gedung De Javasche Bank di Surabaya adalah ..."
+  ],
+  "c": "bentuk",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Museum Bank Indonesia Surabaya memiliki berapa lantai?",
+  "t": "Tiga lantai",
+  "x": [
+   "3 lantai"
+  ],
+  "alt": [
+   "Jumlah lantai Museum Bank Indonesia Surabaya adalah ..."
+  ],
+  "c": "angka",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Museum HOS Tjokroaminoto berada di jalan apa?",
+  "t": "Jalan Peneleh Gang VII No. 29",
+  "x": [
+   "Peneleh Gang VII",
+   "Jl. Peneleh Gg. VII No. 29"
+  ],
+  "alt": [
+   "Alamat Museum HOS Tjokroaminoto di Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "Museum HOS Tjokroaminoto berada di kecamatan apa?",
+  "t": "Kecamatan Genteng",
+  "x": [
+   "Genteng"
+  ],
+  "alt": [
+   "Kecamatan lokasi Museum HOS Tjokroaminoto adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "Museum HOS Tjokroaminoto dahulu merupakan kediaman siapa?",
+  "t": "HOS Tjokroaminoto",
+  "x": [
+   "H.O.S. Tjokroaminoto"
+  ],
+  "alt": [
+   "Rumah yang kini menjadi Museum HOS Tjokroaminoto di Peneleh dahulu dihuni oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "HOS Tjokroaminoto adalah pendiri organisasi politik apa?",
+  "t": "Sarekat Islam",
+  "alt": [
+   "Organisasi politik yang didirikan HOS Tjokroaminoto adalah ..."
+  ],
+  "c": "organisasi",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "Tokoh besar apa yang pernah indekos di rumah HOS Tjokroaminoto di Surabaya dan kelak menjadi presiden pertama RI?",
+  "t": "Ir. Soekarno",
+  "x": [
+   "Soekarno",
+   "Bung Karno"
+  ],
+  "alt": [
+   "Presiden pertama RI yang pernah tinggal di asrama rumah HOS Tjokroaminoto adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "Museum HOS Tjokroaminoto didirikan pada tahun berapa?",
+  "t": "1974",
+  "alt": [
+   "Tahun pendirian Museum HOS Tjokroaminoto adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "Siapa pendiri museum yang kini menjadi Museum Negeri Mpu Tantular (Stedelijk Historisch Museum Soerabaia)?",
+  "t": "Godfried von Faber",
+  "x": [
+   "Von Faber",
+   "G.H. von Faber"
+  ],
+  "alt": [
+   "Museum Negeri Mpu Tantular awalnya didirikan oleh orang Jerman bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Apa nama awal Museum Negeri Mpu Tantular?",
+  "t": "Stedelijk Historisch Museum Soerabaia",
+  "x": [
+   "Stedelijk Historisch Museum"
+  ],
+  "alt": [
+   "Museum Negeri Mpu Tantular dahulu bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Kapan Stedelijk Historisch Museum Soerabaia diresmikan?",
+  "t": "25 Juli 1937",
+  "alt": [
+   "Stedelijk Historisch Museum diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Museum Negeri Mpu Tantular sekarang berlokasi di kabupaten apa?",
+  "t": "Kabupaten Sidoarjo (Kecamatan Buduran)",
+  "x": [
+   "Sidoarjo",
+   "Buduran"
+  ],
+  "alt": [
+   "Museum Negeri Mpu Tantular kini berada di Kecamatan Buduran, kabupaten ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Kapan Museum Negeri Mpu Tantular menempati lokasi tetap di Jalan Raya Buduran, Sidoarjo?",
+  "t": "14 Mei 2004",
+  "alt": [
+   "Museum Mpu Tantular pindah ke lokasi tetap di Buduran pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Nama Mpu Tantular diambil dari siapa?",
+  "t": "Pujangga Majapahit, pengarang Kakawin Arjunawijaya dan Sotasoma",
+  "x": [
+   "Pujangga Majapahit",
+   "Mpu Tantular"
+  ],
+  "alt": [
+   "Nama museum negeri provinsi Jawa Timur Mpu Tantular dipakai untuk mengabadikan ..."
+  ],
+  "c": "makna",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Pada pertengahan 1975 museum Mpu Tantular dipindahkan ke jalan apa di Surabaya?",
+  "t": "Jalan Taman Mayangkara No. 6",
+  "x": [
+   "Taman Mayangkara"
+  ],
+  "alt": [
+   "Museum Mpu Tantular dipindahkan pada pertengahan 1975 ke jalan ... di Surabaya."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Apa nama pertama museum ketika dibuka umum pada 23 Mei 1972?",
+  "t": "Museum Jawa Timur",
+  "alt": [
+   "Pada 23 Mei 1972 museum itu diresmikan dengan nama ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Godfried von Faber, pendiri museum cikal bakal Mpu Tantular, berkebangsaan apa?",
+  "t": "Jerman",
+  "alt": [
+   "Von Faber, pendiri Stedelijk Historisch Museum di Surabaya, adalah warga negara ..."
+  ],
+  "c": "kebangsaan",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Museum Olahraga Surabaya berada di jalan apa?",
+  "t": "Jalan Indragiri No. 6",
+  "x": [
+   "Jl. Indragiri No. 6",
+   "Jalan Indragiri"
+  ],
+  "alt": [
+   "Alamat Museum Olahraga Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Museum Olahraga Surabaya berada di kompleks apa?",
+  "t": "Kompleks GOR Pancasila dan Lapangan THOR",
+  "x": [
+   "GOR Pancasila",
+   "Gelora Pancasila"
+  ],
+  "alt": [
+   "Museum Olahraga Surabaya terletak di komplek ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Kapan Museum Olahraga Surabaya diresmikan?",
+  "t": "8 Mei 2021",
+  "alt": [
+   "Museum Olahraga Surabaya diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Siapa yang meresmikan Museum Olahraga Surabaya pada 8 Mei 2021?",
+  "t": "Tri Rismaharini (Menteri Sosial)",
+  "x": [
+   "Tri Rismaharini",
+   "Risma"
+  ],
+  "alt": [
+   "Peresmian Museum Olahraga Surabaya pada 8 Mei 2021 dilakukan oleh Menteri Sosial ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Berapa luas gedung Museum Olahraga Surabaya?",
+  "t": "600 meter persegi",
+  "x": [
+   "600 m2",
+   "600 m²"
+  ],
+  "alt": [
+   "Museum Olahraga Surabaya menempati gedung seluas ..."
+  ],
+  "c": "angka",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Berapa jumlah koleksi Museum Olahraga Surabaya?",
+  "t": "235 koleksi",
+  "x": [
+   "235"
+  ],
+  "alt": [
+   "Museum Olahraga Surabaya memiliki ... macam koleksi."
+  ],
+  "c": "angka",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Teknologi apa di Museum Olahraga Surabaya yang memungkinkan pengunjung berfoto bersama atlet legenda?",
+  "t": "Augmented Reality (AR)",
+  "x": [
+   "AR"
+  ],
+  "alt": [
+   "Pengunjung Museum Olahraga Surabaya dapat berfoto bersama atlet legenda melalui teknologi ..."
+  ],
+  "c": "teknologi",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Museum Pendidikan Surabaya berada di jalan apa?",
+  "t": "Jalan Genteng Kali No. 10",
+  "x": [
+   "Jl. Genteng Kali No. 10",
+   "Genteng Kali"
+  ],
+  "alt": [
+   "Alamat Museum Pendidikan Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Kapan Museum Pendidikan Surabaya diresmikan?",
+  "t": "25 November 2019",
+  "alt": [
+   "Museum Pendidikan Surabaya diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Gedung Museum Pendidikan Surabaya dahulu adalah bangunan sekolah apa?",
+  "t": "Sekolah Taman Siswa",
+  "x": [
+   "Taman Siswa"
+  ],
+  "alt": [
+   "Bekas sekolah pribumi yang kini menjadi Museum Pendidikan Surabaya adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Gedung Museum Pendidikan Surabaya pada zaman dahulu bernama apa?",
+  "t": "Villa Rivierzicht",
+  "x": [
+   "Rivierzicht"
+  ],
+  "alt": [
+   "Nama lama bangunan Museum Pendidikan Surabaya milik warga Belanda adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Berapa jumlah koleksi minimal Museum Pendidikan Surabaya?",
+  "t": "Sekitar 860 koleksi",
+  "x": [
+   "860"
+  ],
+  "alt": [
+   "Museum Pendidikan Surabaya menyimpan sedikitnya ... koleksi."
+  ],
+  "c": "angka",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Berapa luas lahan Museum Pendidikan Surabaya?",
+  "t": "1.452 m2",
+  "x": [
+   "1.452 meter persegi",
+   "1.452 m²"
+  ],
+  "alt": [
+   "Museum Pendidikan Surabaya dibangun pada lahan seluas ..."
+  ],
+  "c": "angka",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Tata letak Museum Pendidikan Surabaya terbagi menjadi berapa zona utama?",
+  "t": "Lima zona",
+  "x": [
+   "5 zona",
+   "lima"
+  ],
+  "alt": [
+   "Jumlah zona utama pada Museum Pendidikan Surabaya adalah ..."
+  ],
+  "c": "angka",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Museum Pusat TNI AL Jalesveva Jayamahe berlokasi di jalan apa?",
+  "t": "Jalan Raya Hang Tuah No. 1",
+  "x": [
+   "Jl. Raya Hang Tuah No.1",
+   "Hang Tuah"
+  ],
+  "alt": [
+   "Alamat Museum Pusat TNI AL Jalesveva Jayamahe adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Kapan Museum Pusat TNI AL Jalesveva Jayamahe dibuka untuk umum?",
+  "t": "20 Januari 2024",
+  "alt": [
+   "Museum Pusat TNI AL Jalesveva Jayamahe resmi dibuka untuk masyarakat pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Kapan peletakan batu pertama Museum Pusat TNI AL Jalesveva Jayamahe?",
+  "t": "17 Juni 2022",
+  "alt": [
+   "Batu pertama Museum Pusat TNI AL Jalesveva Jayamahe diletakkan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Siapa Kasal yang meresmikan Museum Pusat TNI AL Jalesveva Jayamahe pada 11 September 2023?",
+  "t": "Laksamana TNI Dr. Muhammad Ali",
+  "x": [
+   "Muhammad Ali"
+  ],
+  "alt": [
+   "Museum Pusat TNI AL Jalesveva Jayamahe diresmikan pada 11 September 2023 oleh Kasal ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Siapa Kasal yang meletakkan batu pertama Museum Pusat TNI AL Jalesveva Jayamahe pada 17 Juni 2022?",
+  "t": "Laksamana TNI Yudo Margono",
+  "x": [
+   "Yudo Margono"
+  ],
+  "alt": [
+   "Pada 17 Juni 2022, batu pertama Museum Pusat TNI AL Jalesveva Jayamahe diletakkan oleh Kasal ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Berapa luas lahan Museum Pusat TNI AL Jalesveva Jayamahe?",
+  "t": "Sekitar 3,2 hektare",
+  "x": [
+   "3,2 hektare",
+   "3,2 ha"
+  ],
+  "alt": [
+   "Museum Pusat TNI AL Jalesveva Jayamahe dibangun pada lahan seluas ..."
+  ],
+  "c": "angka",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Replika kapal perang apa yang dipamerkan di Museum Pusat TNI AL Jalesveva Jayamahe?",
+  "t": "KRI Raden Eddy Martadinata (331)",
+  "x": [
+   "KRI Raden Eddy Martadinata"
+  ],
+  "alt": [
+   "Kapal tiruan yang berada di Museum Pusat TNI AL Jalesveva Jayamahe adalah ..."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Pesawat apa yang aktif dalam Operasi Trikora dan menjadi koleksi Museum Pusat TNI AL Jalesveva Jayamahe?",
+  "t": "Pesawat Ganner AS 4",
+  "x": [
+   "Ganner AS 4"
+  ],
+  "alt": [
+   "Koleksi pesawat Operasi Trikora di Museum Pusat TNI AL adalah ..."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Museum Teknoform bertema apa?",
+  "t": "Teknologi informasi",
+  "x": [
+   "Museum Teknologi Informasi"
+  ],
+  "alt": [
+   "Tema Museum Teknoform di Surabaya adalah ..."
+  ],
+  "c": "tempat",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Museum Teknoform berada di kampus apa?",
+  "t": "Universitas Dinamika (UNDIKA)",
+  "x": [
+   "Universitas Dinamika",
+   "UNDIKA",
+   "Stikom Surabaya"
+  ],
+  "alt": [
+   "Museum Teknoform didirikan di area kampus ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Kapan Museum Teknoform diresmikan?",
+  "t": "27 November 2017",
+  "alt": [
+   "Museum Teknoform diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Siapa yang meresmikan Museum Teknoform?",
+  "t": "Tri Rismaharini",
+  "x": [
+   "Wali Kota Tri Rismaharini"
+  ],
+  "alt": [
+   "Museum Teknoform diresmikan oleh Wali Kota Surabaya ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Siapa pendiri Museum Teknoform?",
+  "t": "Listya Sidharta",
+  "alt": [
+   "Museum Teknoform didirikan oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Apa koleksi tertua di Museum Teknoform yang dibuat pada tahun 1920?",
+  "t": "Kalkulator mekanik Addiator (1920)",
+  "x": [
+   "Addiator",
+   "Mesin kalkulator mekanik Addiator"
+  ],
+  "alt": [
+   "Koleksi tertua Museum Teknoform buatan tahun 1920 adalah ..."
+  ],
+  "c": "koleksi",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Museum Surabaya berada di gedung apa?",
+  "t": "Gedung ex-Siola",
+  "x": [
+   "Siola",
+   "Gedung Siola"
+  ],
+  "alt": [
+   "Museum Surabaya menempati gedung bekas ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Alamat Museum Surabaya (Siola) adalah ...",
+  "t": "Jalan Tunjungan Nomor 1-3",
+  "x": [
+   "Jl. Tunjungan No. 1-3"
+  ],
+  "alt": [
+   "Museum Surabaya terletak di jalan ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Kapan Museum Surabaya (Siola) diresmikan?",
+  "t": "3 Mei 2015",
+  "alt": [
+   "Museum Surabaya diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Siapa wali kota yang meresmikan Museum Surabaya pada 3 Mei 2015?",
+  "t": "Tri Rismaharini",
+  "x": [
+   "Risma"
+  ],
+  "alt": [
+   "Museum Surabaya diresmikan pada 3 Mei 2015 oleh Wali Kota ..."
+  ],
+  "c": "tokoh",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Gedung ex-Siola dibangun pada tahun berapa sebagai toko serba ada?",
+  "t": "1877",
+  "alt": [
+   "Gedung Siola di Jalan Tunjungan dibangun tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Gedung ex-Siola dahulu bernama apa?",
+  "t": "Whiteaway Laidlaw",
+  "x": [
+   "Whiteaway"
+  ],
+  "alt": [
+   "Nama lama gedung Siola sebagai toko serba ada adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Museum Surabaya memiliki berapa zona?",
+  "t": "Empat zona",
+  "x": [
+   "4 zona",
+   "empat"
+  ],
+  "alt": [
+   "Jumlah pembagian zona di dalam Museum Surabaya adalah ..."
+  ],
+  "c": "angka",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Siapa arsitek Belanda yang merancang Balai Kota Surabaya (Raadhuis Soerabaja)?",
+  "t": "Cosman Citroen",
+  "x": [
+   "C. Citroen",
+   "Citroen"
+  ],
+  "alt": [
+   "Balai Kota Surabaya dirancang oleh arsitek Belanda bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Balai Kota Surabaya dirancang dalam aliran gaya apa?",
+  "t": "Hindia Baru",
+  "x": [
+   "Nieuwe Indische Stijl",
+   "Gaya Hindia Baru"
+  ],
+  "alt": [
+   "Gaya arsitektur Balai Kota Surabaya karya Citroen adalah ..."
+  ],
+  "c": "bentuk",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa Stasiun Gubeng Surabaya dibangun dengan gaya Chalet Belanda?",
+  "t": "1878",
+  "alt": [
+   "Stasiun Gubeng dan Stasiun Surabaya Kota dibangun pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Gedung Algemeene atau Gedung Singa di Surabaya dibangun pada tahun berapa?",
+  "t": "1901",
+  "alt": [
+   "Gedung Singa (Gedung Algemeene) di Surabaya selesai pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Siapa arsitek Gedung Algemeene (Gedung Singa) di Surabaya?",
+  "t": "H. P. Berlage",
+  "x": [
+   "Berlage"
+  ],
+  "alt": [
+   "Gedung Singa di Surabaya merupakan karya arsitek ..."
+  ],
+  "c": "tokoh",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Apa nama lain Gedung Algemeene di Surabaya?",
+  "t": "Gedung Singa",
+  "alt": [
+   "Gedung Algemeene di Surabaya juga dikenal sebagai ..."
+  ],
+  "c": "istilah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Pada tahun berapa Balai Pemuda (Simpangsche Societeit) mengalami kebakaran hebat?",
+  "t": "2011",
+  "alt": [
+   "Kebakaran hebat melanda Balai Pemuda Surabaya pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Gubernur Jenderal Hindia Belanda siapa yang masa pemerintahannya menandai era kolonial intensif di Surabaya?",
+  "t": "H.W. Daendels",
+  "x": [
+   "Daendels"
+  ],
+  "alt": [
+   "Era kolonial Belanda di Surabaya semakin intensif pada masa Gubernur Jenderal ..."
+  ],
+  "c": "tokoh",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Pada tanggal berapa Toko Nam berdiri di pojok Jalan Embong Malang-Tunjungan?",
+  "t": "28 Oktober 1935",
+  "alt": [
+   "Toko Nam (NV Handel Maatschappij Toko Nam) berdiri pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Sinagoge Surabaya dibongkar pengembang pada tahun berapa?",
+  "t": "2013",
+  "alt": [
+   "Tahun pembongkaran Sinagoge Surabaya oleh pengembang adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Toko Nam di Jalan Tunjungan dirobohkan penuh untuk pembangunan apa?",
+  "t": "Tunjungan Plaza 5",
+  "x": [
+   "Tunjungan Plaza"
+  ],
+  "alt": [
+   "Pembongkaran Toko Nam memberi jalan bagi pembangunan ..."
+  ],
+  "c": "sejarah",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Siapa perancang bangunan Toko Nam di Surabaya?",
+  "t": "Cor De Graff",
+  "alt": [
+   "Toko Nam dirancang oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Arsitektur_kolonial_di_Surabaya"
+ },
+ {
+  "q": "Kapan Hoogere Burgerschool (HBS) Surabaya didirikan?",
+  "t": "1 November 1875",
+  "alt": [
+   "HBS Surabaya dibuka pertama kali pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Hoogere_Burgerschool_te_Soerabaja"
+ },
+ {
+  "q": "Berapa lama masa studi di HBS Surabaya?",
+  "t": "Lima tahun",
+  "x": [
+   "5 tahun"
+  ],
+  "alt": [
+   "Masa pendidikan di Hoogere Burgerschool te Soerabaja adalah ..."
+  ],
+  "c": "angka",
+  "s": "Hoogere_Burgerschool_te_Soerabaja"
+ },
+ {
+  "q": "Pada tahun 1923 HBS Surabaya pindah ke gedung baru di daerah mana?",
+  "t": "Ketabang",
+  "alt": [
+   "Gedung HBS Surabaya yang dibangun pada 1923 berada di ..."
+  ],
+  "c": "lokasi",
+  "s": "Hoogere_Burgerschool_te_Soerabaja"
+ },
+ {
+  "q": "Siapa arsitek gedung HBS Surabaya di Ketabang yang juga merancang Gedung Sate?",
+  "t": "J. Gerber",
+  "x": [
+   "Gerber"
+  ],
+  "alt": [
+   "Gedung HBS Surabaya di Ketabang dirancang oleh arsitek yang juga merancang Gedung Sate, yaitu ..."
+  ],
+  "c": "tokoh",
+  "s": "Hoogere_Burgerschool_te_Soerabaja"
+ },
+ {
+  "q": "Gedung HBS Surabaya di Ketabang sekarang digunakan sebagai sekolah apa?",
+  "t": "SMA Kompleks (SMAN 1, 2, 5, dan 9 Surabaya)",
+  "x": [
+   "SMA Kompleks",
+   "SMAN 1, SMAN 2, SMAN 5, dan SMAN 9"
+  ],
+  "alt": [
+   "Bekas gedung HBS Surabaya di Jalan Wijayakusuma kini dipakai oleh ..."
+  ],
+  "c": "sejarah",
+  "s": "Hoogere_Burgerschool_te_Soerabaja"
+ },
+ {
+  "q": "Presiden pertama Indonesia yang merupakan alumni HBS Surabaya adalah ...",
+  "t": "Soekarno",
+  "x": [
+   "Ir. Soekarno"
+  ],
+  "alt": [
+   "Alumni HBS Surabaya yang menjadi presiden pertama Indonesia adalah ..."
+  ],
+  "c": "tokoh",
+  "s": "Hoogere_Burgerschool_te_Soerabaja"
+ },
+ {
+  "q": "Grand Inna Tunjungan berada di jalan apa?",
+  "t": "Jalan Gubernur Suryo No. 1",
+  "x": [
+   "Jl. Gubernur Suryo No.1",
+   "Jalan Gubernur Suryo"
+  ],
+  "alt": [
+   "Alamat Grand Inna Tunjungan Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Hotel apa yang dahulu menempati lahan Grand Inna Tunjungan sejak tahun 1868?",
+  "t": "Hotel Broekman",
+  "x": [
+   "Broekman",
+   "Hotel Simpang"
+  ],
+  "alt": [
+   "Pada tahun 1868, lahan Grand Inna Tunjungan ditempati hotel milik Belanda bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Hotel Broekman berganti nama menjadi Hotel Simpang pada tahun berapa?",
+  "t": "1908",
+  "alt": [
+   "Hotel Broekman diganti namanya menjadi Hotel Simpang pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Pada tanggal berapa Hotel Simpang (kini Grand Inna Tunjungan) dibuka untuk umum pada tahun 1980?",
+  "t": "25 Agustus 1980",
+  "alt": [
+   "Tanggal pembukaan Hotel Simpang untuk umum pada 1980 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Grand Inna Tunjungan mendapat nama tersebut pada tanggal berapa?",
+  "t": "1 April 2017",
+  "alt": [
+   "HIN mengganti nama Inna Simpang menjadi Grand Inna Tunjungan pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Inna dalam nama hotel Inna merupakan kependekan dari apa?",
+  "t": "Indonesia Natour",
+  "alt": [
+   "Nama jaringan hotel \"Inna\" adalah singkatan dari ..."
+  ],
+  "c": "istilah",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Sarkies Bersaudara adalah bangsa apa yang terkenal karena jaringan hotelnya di Asia Tenggara?",
+  "t": "Etnis Armenia",
+  "x": [
+   "Armenia"
+  ],
+  "alt": [
+   "Sarkies Bersaudara berasal dari keturunan etnis ..."
+  ],
+  "c": "sejarah",
+  "s": "Sarkies_Bersaudara"
+ },
+ {
+  "q": "Hotel Raffles di Singapura dibuka oleh Sarkies Bersaudara pada tanggal berapa?",
+  "t": "1 Desember 1887",
+  "alt": [
+   "Raffles Hotel Singapura mulai beroperasi pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Sarkies_Bersaudara"
+ },
+ {
+  "q": "Siapa sepupu Sarkies Bersaudara yang pada 1910 mendirikan Hotel Majapahit (Hotel Oranje) di Surabaya?",
+  "t": "Lucas Martin Sarkies",
+  "x": [
+   "Lucas Martin Sarkies dan saudaranya John"
+  ],
+  "alt": [
+   "Hotel Oranje di Surabaya didirikan pada 1910 oleh sepupu Sarkies Bersaudara bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Sarkies_Bersaudara"
+ },
+ {
+  "q": "Hotel di Lawang, Jawa Timur milik keluarga Sarkies yang masih beroperasi bernama ...",
+  "t": "The Niagara Hotel",
+  "x": [
+   "Niagara Hotel"
+  ],
+  "alt": [
+   "Hotel milik keluarga Sarkies di Lawang bernama ..."
+  ],
+  "c": "lokasi",
+  "s": "Sarkies_Bersaudara"
+ },
+ {
+  "q": "Kedai Es Krim Zangrandi berada di jalan apa?",
+  "t": "Jalan Yos Sudarso Nomor 15",
+  "x": [
+   "Jl. Yos Sudarso No. 15",
+   "Jalan Yos Sudarso"
+  ],
+  "alt": [
+   "Alamat Es Krim Zangrandi di Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Es_Krim_Zangrandi"
+ },
+ {
+  "q": "Es Krim Zangrandi berdiri sejak tahun berapa?",
+  "t": "1930",
+  "alt": [
+   "Kedai es krim legendaris Zangrandi Surabaya berdiri pada tahun ..."
+  ],
+  "c": "sejarah",
+  "s": "Es_Krim_Zangrandi"
+ },
+ {
+  "q": "Keluarga siapa yang mendirikan kedai Es Krim Zangrandi di Surabaya?",
+  "t": "Keluarga Roberto Zangrandi (Italia)",
+  "x": [
+   "Roberto Zangrandi"
+  ],
+  "alt": [
+   "Es Krim Zangrandi didirikan oleh keluarga berkebangsaan Italia bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Es_Krim_Zangrandi"
+ },
+ {
+  "q": "Siapa yang membeli kedai Es Krim Zangrandi dari keluarga Zangrandi?",
+  "t": "Adi Tanumulia",
+  "alt": [
+   "Kedai Zangrandi dibeli oleh sahabat keluarga Zangrandi bernama ..."
+  ],
+  "c": "tokoh",
+  "s": "Es_Krim_Zangrandi"
+ },
+ {
+  "q": "Hutan Kota (Tahura) Balas Klumprik berada di kecamatan apa?",
+  "t": "Kecamatan Wiyung",
+  "x": [
+   "Wiyung"
+  ],
+  "alt": [
+   "Kecamatan lokasi Tahura Balas Klumprik adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Kota_Balas_Klumprik"
+ },
+ {
+  "q": "Berapa luas total Hutan Kota Balas Klumprik?",
+  "t": "4,3 hektare",
+  "x": [
+   "4.3 hektare",
+   "4,3 ha"
+  ],
+  "alt": [
+   "Hutan Kota Balas Klumprik memiliki luas ..."
+  ],
+  "c": "angka",
+  "s": "Hutan_Kota_Balas_Klumprik"
+ },
+ {
+  "q": "Kapan Tahura Balas Klumprik dibuka oleh Wali Kota Tri Rismaharini?",
+  "t": "11 Desember 2020",
+  "alt": [
+   "Tahura Balas Klumprik dibuka secara resmi pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Hutan_Kota_Balas_Klumprik"
+ },
+ {
+  "q": "Sebelum menjadi hutan kota, kawasan Balas Klumprik berupa apa?",
+  "t": "Rawa-rawa dan lahan pertanian padi",
+  "x": [
+   "Rawa-rawa"
+  ],
+  "alt": [
+   "Hutan Kota Balas Klumprik semula merupakan kawasan ..."
+  ],
+  "c": "sejarah",
+  "s": "Hutan_Kota_Balas_Klumprik"
+ },
+ {
+  "q": "Taman Hutan Raya Lempung berada di kecamatan apa?",
+  "t": "Kecamatan Sambikerep",
+  "x": [
+   "Sambikerep"
+  ],
+  "alt": [
+   "Kecamatan lokasi Tahura Lempung adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Taman Hutan Raya Lempung berada di kelurahan apa?",
+  "t": "Kelurahan Lontar",
+  "x": [
+   "Lontar"
+  ],
+  "alt": [
+   "Tahura Lempung terletak di kelurahan ..."
+  ],
+  "c": "lokasi",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Kapan Tahura Lempung diresmikan?",
+  "t": "19 November 2020",
+  "alt": [
+   "Taman Hutan Raya Lempung diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Berapa luas Taman Hutan Raya Lempung?",
+  "t": "1,9 hektare",
+  "x": [
+   "1.9 hektare",
+   "1,9 ha"
+  ],
+  "alt": [
+   "Tahura Lempung berdiri di atas lahan seluas ..."
+  ],
+  "c": "angka",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Salah satu fungsi utama Tahura Lempung adalah untuk apa?",
+  "t": "Mengendalikan banjir",
+  "x": [
+   "Pengendali banjir",
+   "Mencegah banjir"
+  ],
+  "alt": [
+   "Tahura Lempung dibangun dengan waduk mini (boezem) untuk ..."
+  ],
+  "c": "fungsi",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Tahura Lempung merupakan tahura ke berapa di Surabaya?",
+  "t": "Ke-10",
+  "x": [
+   "Kesepuluh",
+   "10"
+  ],
+  "alt": [
+   "Tahura Lempung adalah taman hutan raya ke-... di Surabaya."
+  ],
+  "c": "angka",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Jembatan Suroboyo memiliki nama lain apa?",
+  "t": "Jembatan Kenjeran",
+  "alt": [
+   "Jembatan Suroboyo juga disebut ..."
+  ],
+  "c": "istilah",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Berapa panjang Jembatan Suroboyo?",
+  "t": "800 meter",
+  "x": [
+   "800 m"
+  ],
+  "alt": [
+   "Jembatan Suroboyo (Jembatan Kenjeran) memiliki panjang ..."
+  ],
+  "c": "angka",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Kapan Jembatan Suroboyo diresmikan?",
+  "t": "9 Juli 2016",
+  "alt": [
+   "Jembatan Suroboyo diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Siapa yang mendesain langsung Jembatan Suroboyo?",
+  "t": "Tri Rismaharini",
+  "x": [
+   "Risma",
+   "Wali Kota Tri Rismaharini"
+  ],
+  "alt": [
+   "Jembatan Suroboyo didesain langsung oleh Wali Kota Surabaya ..."
+  ],
+  "c": "tokoh",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Perusahaan apa yang mengerjakan pembangunan Jembatan Suroboyo?",
+  "t": "PT Hutama Karya",
+  "x": [
+   "Hutama Karya"
+  ],
+  "alt": [
+   "Pembangunan Jembatan Suroboyo (Kenjeran) dikerjakan oleh ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Desain Jembatan Suroboyo berbentuk apa dengan air mancur di tengahnya?",
+  "t": "Melingkar",
+  "x": [
+   "Bentuk melingkar"
+  ],
+  "alt": [
+   "Jembatan Suroboyo didesain berbentuk ..."
+  ],
+  "c": "bentuk",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Jembatan Suroboyo menghubungkan kawasan pesisir di pantai apa?",
+  "t": "Pantai Kenjeran",
+  "x": [
+   "Kenjeran"
+  ],
+  "alt": [
+   "Jembatan Suroboyo terletak di kawasan pesisir ..."
+  ],
+  "c": "lokasi",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Kapan Monumen Persahabatan Indonesia dan Korea Selatan di Surabaya diresmikan?",
+  "t": "8 Mei 2010",
+  "alt": [
+   "Monumen Persahabatan Indonesia dan Korea Selatan diresmikan pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Persahabatan_Indonesia_dan_Korea_Selatan"
+ },
+ {
+  "q": "Kapan Indonesia dan Korea Selatan secara resmi menjalin hubungan diplomatik?",
+  "t": "18 September 1973",
+  "alt": [
+   "Hubungan diplomatik resmi antara Indonesia dan Korea Selatan dimulai pada ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Persahabatan_Indonesia_dan_Korea_Selatan"
+ },
+ {
+  "q": "Kapan Indonesia secara resmi mengakui Republik Korea?",
+  "t": "17 September 1966",
+  "alt": [
+   "Indonesia secara resmi mengakui Republik Korea pada tanggal ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Persahabatan_Indonesia_dan_Korea_Selatan"
+ },
+ {
+  "q": "Siapa Ketua Asosiasi Komunitas Korea Selatan di Surabaya yang memimpin peresmian monumen persahabatan pada 8 Mei 2010?",
+  "t": "Lim Taek Sun",
+  "alt": [
+   "Peresmian Monumen Persahabatan Indonesia-Korea Selatan pada 8 Mei 2010 dipimpin oleh ..."
+  ],
+  "c": "tokoh",
+  "s": "Monumen_Persahabatan_Indonesia_dan_Korea_Selatan"
+ },
+ {
+  "q": "Tempat wisata apa yang berada di Jalan Pemuda No. 39, Embong Kaliasin, Genteng, Surabaya?",
+  "t": "Monumen Kapal Selam (Monkasel)",
+  "x": [
+   "Monumen Kapal Selam",
+   "Monkasel"
+  ],
+  "alt": [
+   "Museum kapal selam apa yang terletak di Jalan Pemuda No. 39 Surabaya?"
+  ],
+  "c": "lokasi",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Museum apa yang berada di Jalan Indragiri No. 6, Surabaya?",
+  "t": "Museum Olahraga Surabaya",
+  "x": [
+   "MOS"
+  ],
+  "alt": [
+   "Bangunan apa yang beralamat di Jalan Indragiri No. 6, komplek GOR Pancasila?"
+  ],
+  "c": "lokasi",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Museum apa yang berada di Jalan Genteng Kali No. 10, Surabaya?",
+  "t": "Museum Pendidikan Surabaya",
+  "alt": [
+   "Museum yang menempati bekas sekolah Taman Siswa di Jalan Genteng Kali No. 10 adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Museum apa yang berada di Jalan Peneleh Gang VII No. 29, Surabaya?",
+  "t": "Museum HOS Tjokroaminoto",
+  "alt": [
+   "Bekas kediaman HOS Tjokroaminoto di Jalan Peneleh Gang VII No. 29 kini menjadi ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_HOS_Tjokroaminoto"
+ },
+ {
+  "q": "Museum apa yang berada di Jalan Garuda Nomor 1, Surabaya?",
+  "t": "Museum Bank Indonesia Surabaya",
+  "x": [
+   "Cagar Budaya Bank Indonesia",
+   "De Javasche Bank"
+  ],
+  "alt": [
+   "Bangunan bekas De Javasche Bank di Jalan Garuda Nomor 1 Surabaya kini menjadi ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Kedai es krim legendaris apa yang berada di Jalan Yos Sudarso Nomor 15, Surabaya?",
+  "t": "Es Krim Zangrandi",
+  "x": [
+   "Zangrandi",
+   "Graha Es Krim Zangrandi"
+  ],
+  "alt": [
+   "Kuliner legendaris Surabaya yang beralamat di Jalan Yos Sudarso Nomor 15 adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Es_Krim_Zangrandi"
+ },
+ {
+  "q": "Hotel apa yang berada di Jalan Gubernur Suryo No. 1, Embong Kaliasin, Surabaya?",
+  "t": "Grand Inna Tunjungan",
+  "x": [
+   "Hotel Simpang",
+   "Inna Simpang"
+  ],
+  "alt": [
+   "Hotel yang beralamat di Jalan Gubernur Suryo No. 1 Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Museum apa yang berada di Jalan Raya Hang Tuah No. 1, Surabaya?",
+  "t": "Museum Pusat TNI AL Jalesveva Jayamahe",
+  "x": [
+   "Museum Pusat TNI Angkatan Laut"
+  ],
+  "alt": [
+   "Museum militer di Jalan Raya Hang Tuah No. 1 Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Kelenteng apa yang berada di Jalan Sukolilo No. 100, Kecamatan Bulak, Surabaya?",
+  "t": "Kelenteng Sanggar Agung",
+  "x": [
+   "Klenteng Sanggar Agung",
+   "Hong San Tang"
+  ],
+  "alt": [
+   "Kelenteng berpatung Kwan Im raksasa di Jalan Sukolilo No. 100 Surabaya bernama ..."
+  ],
+  "c": "lokasi",
+  "s": "Klenteng_Sanggar_Agung"
+ },
+ {
+  "q": "Masjid apa yang berada di Jalan Gading No. 2, Surabaya, di belakang Taman Makam Pahlawan Kusuma Bangsa?",
+  "t": "Masjid Muhammad Cheng Hoo",
+  "x": [
+   "Masjid Cheng Ho",
+   "Masjid Cheng Ho Surabaya"
+  ],
+  "alt": [
+   "Masjid bernuansa Tionghoa di Jalan Gading No. 2 Surabaya bernama ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Museum apa yang berada di Taman Sampoerna No. 6, Krembangan Utara, Surabaya?",
+  "t": "House of Sampoerna",
+  "x": [
+   "Museum House of Sampoerna"
+  ],
+  "alt": [
+   "Museum tembakau yang beralamat di Taman Sampoerna No. 6 Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Hotel bersejarah apa yang beralamat di Jalan Tunjungan No. 65, Genteng, Surabaya?",
+  "t": "Hotel Majapahit",
+  "alt": [
+   "Hotel yang dahulu bernama Hotel Oranje dan beralamat di Jalan Tunjungan No. 65 adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Museum apa yang berada di Jalan Tunjungan Nomor 1-3, Surabaya?",
+  "t": "Museum Surabaya (Gedung Siola)",
+  "x": [
+   "Museum Surabaya",
+   "Siola",
+   "Gedung Siola"
+  ],
+  "alt": [
+   "Museum yang menempati gedung ex-Siola di Jalan Tunjungan Nomor 1-3 adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Masjid apa yang berada di Kecamatan Jambangan, Surabaya, di samping Jalan Tol Surabaya-Gempol?",
+  "t": "Masjid Nasional Al-Akbar",
+  "x": [
+   "Masjid Al-Akbar",
+   "Masjid Agung Al Akbar"
+  ],
+  "alt": [
+   "Masjid terbesar kedua di Indonesia yang berada di Kecamatan Jambangan, Surabaya, adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Masjid kuno apa yang berada di Desa Ampel, Kecamatan Semampir, Surabaya?",
+  "t": "Masjid Agung Ampel",
+  "x": [
+   "Masjid Ampel"
+  ],
+  "alt": [
+   "Masjid yang didirikan Sunan Ampel di Kecamatan Semampir, Surabaya, adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Masjid_Ampel"
+ },
+ {
+  "q": "Masjid apa di Surabaya yang didirikan pada tahun 1421?",
+  "t": "Masjid Agung Ampel",
+  "x": [
+   "Masjid Ampel"
+  ],
+  "alt": [
+   "Masjid kuno di Surabaya yang berdiri pada 1421 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Ampel"
+ },
+ {
+  "q": "Kawasan ekowisata apa yang berada di Kelurahan Wonorejo, Kecamatan Rungkut, Surabaya?",
+  "t": "Hutan Mangrove Wonorejo",
+  "x": [
+   "Mangrove Wonorejo"
+  ],
+  "alt": [
+   "Ekosistem mangrove di Kecamatan Rungkut, Surabaya, yang berada di Kelurahan Wonorejo adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Mangrove_Wonorejo"
+ },
+ {
+  "q": "Hutan kota apa yang berada di Kelurahan Balas Klumprik, Kecamatan Wiyung, Surabaya?",
+  "t": "Hutan Kota Balas Klumprik",
+  "x": [
+   "Tahura Balas Klumprik"
+  ],
+  "alt": [
+   "Taman hutan raya di Kecamatan Wiyung, Surabaya, yang berada di Kelurahan Balas Klumprik adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Hutan_Kota_Balas_Klumprik"
+ },
+ {
+  "q": "Taman hutan raya apa yang berada di Kelurahan Lontar, Kecamatan Sambikerep, Surabaya?",
+  "t": "Taman Hutan Raya Lempung",
+  "x": [
+   "Tahura Lempung"
+  ],
+  "alt": [
+   "Tahura di Kecamatan Sambikerep, Surabaya, yang berfungsi mengendalikan banjir adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Bangunan bersejarah apa yang berada di Kecamatan Sawahan, Kelurahan Banyu Urip, Surabaya, bekas Kantor Gubernur VOC?",
+  "t": "Gedung Setan",
+  "alt": [
+   "Bekas Kantor Gubernur VOC di Banyu Urip, Sawahan, Surabaya, dikenal sebagai ..."
+  ],
+  "c": "lokasi",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "House of Sampoerna berada di kelurahan apa?",
+  "t": "Krembangan Utara",
+  "x": [
+   "Kelurahan Krembangan Utara"
+  ],
+  "alt": [
+   "Kelurahan lokasi House of Sampoerna adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Monumen apa yang menjadi markah tanah Kota Surabaya dan berdiri di Jalan Pahlawan, Kecamatan Bubutan, dengan tinggi 41,15 meter?",
+  "t": "Tugu Pahlawan",
+  "alt": [
+   "Monumen setinggi 41,15 meter di Jalan Pahlawan Surabaya adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Museum apa yang sebagian besar bangunannya berada di bawah tanah di samping Tugu Pahlawan?",
+  "t": "Museum Sepuluh Nopember",
+  "x": [
+   "Museum Sepuluh November",
+   "Museum Perjuangan 10 November"
+  ],
+  "alt": [
+   "Museum bawah tanah di dekat Tugu Pahlawan, Jalan Pahlawan, Surabaya, adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Taman kota apa di Surabaya yang diresmikan pada 21 Maret 2007?",
+  "t": "Taman Bungkul",
+  "alt": [
+   "Taman di Jalan Raya Darmo yang dibuka pada 21 Maret 2007 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Taman_Bungkul"
+ },
+ {
+  "q": "Monumen apa di Surabaya yang diresmikan pada 8 Mei 2010 sebagai proyek bersama Pemerintah Korea Selatan dan Pemkot Surabaya?",
+  "t": "Monumen Persahabatan Indonesia dan Korea Selatan",
+  "x": [
+   "Monumen Persahabatan Indonesia-Korea Selatan"
+  ],
+  "alt": [
+   "Monumen yang diresmikan pada 8 Mei 2010 oleh Lim Taek Sun dan Wali Kota Bambang D. H. adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Persahabatan_Indonesia_dan_Korea_Selatan"
+ },
+ {
+  "q": "Museum apa di Surabaya yang diresmikan pada 25 November 2019?",
+  "t": "Museum Pendidikan Surabaya",
+  "alt": [
+   "Museum yang diresmikan pada 25 November 2019 di bekas sekolah Taman Siswa adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Museum apa di Surabaya yang diresmikan pada 8 Mei 2021?",
+  "t": "Museum Olahraga Surabaya",
+  "alt": [
+   "Museum yang diresmikan Tri Rismaharini sebagai Menteri Sosial pada 8 Mei 2021 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Olahraga_Surabaya"
+ },
+ {
+  "q": "Museum apa di Surabaya yang diresmikan pada 27 November 2017?",
+  "t": "Museum Teknoform",
+  "alt": [
+   "Museum teknologi informasi yang diresmikan pada 27 November 2017 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Teknoform"
+ },
+ {
+  "q": "Museum apa di Surabaya yang diresmikan pada 3 Mei 2015?",
+  "t": "Museum Surabaya (Siola)",
+  "x": [
+   "Museum Surabaya",
+   "Museum Siola"
+  ],
+  "alt": [
+   "Museum di gedung ex-Siola yang diresmikan pada 3 Mei 2015 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Bangunan apa di Surabaya yang dibuka sebagai cagar budaya Bank Indonesia pada 27 Januari 2012?",
+  "t": "Museum Bank Indonesia Surabaya",
+  "x": [
+   "Cagar Budaya Bank Indonesia"
+  ],
+  "alt": [
+   "Bekas De Javasche Bank Surabaya yang dibuka pada 27 Januari 2012 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Bank_Indonesia_Surabaya"
+ },
+ {
+  "q": "Monumen apa di Surabaya yang diresmikan KSAL pada 27 Juni 1998?",
+  "t": "Monumen Kapal Selam",
+  "x": [
+   "Monkasel",
+   "KRI Pasopati 410"
+  ],
+  "alt": [
+   "Monumen kapal selam yang diresmikan pada 27 Juni 1998 di Surabaya adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Kapal_Selam"
+ },
+ {
+  "q": "Masjid apa di Surabaya yang diresmikan pada 13 Oktober 2002?",
+  "t": "Masjid Cheng Ho",
+  "x": [
+   "Masjid Muhammad Cheng Hoo"
+  ],
+  "alt": [
+   "Masjid bergaya Tionghoa di Jalan Gading yang diresmikan pada 13 Oktober 2002 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Cheng_Ho_Surabaya"
+ },
+ {
+  "q": "Jembatan apa di Surabaya yang diresmikan pada 9 Juli 2016?",
+  "t": "Jembatan Suroboyo",
+  "x": [
+   "Jembatan Kenjeran"
+  ],
+  "alt": [
+   "Jembatan di Pantai Kenjeran yang diresmikan pada 9 Juli 2016 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Suroboyo"
+ },
+ {
+  "q": "Ruang publik apa di Surabaya yang diresmikan pada 17 Agustus 2020 di atas kompleks Balai Pemuda?",
+  "t": "Alun-Alun Surabaya",
+  "alt": [
+   "Alun-alun yang diresmikan pada 17 Agustus 2020 di Jalan Gubernur Suryo adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Pasar malam pecinan apa di Surabaya yang dibuka pada 31 Mei 2003?",
+  "t": "Kya-Kya (Kya-Kya Kembang Jepun)",
+  "x": [
+   "Kya-Kya",
+   "Kya Kya Surabaya"
+  ],
+  "alt": [
+   "Pasar malam di Jalan Kembang Jepun yang dibuka pada 31 Mei 2003 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Gedung apa di Surabaya yang dibangun pada tahun 1795 dan kini menjadi rumah dinas Gubernur Jawa Timur?",
+  "t": "Gedung Negara Grahadi",
+  "x": [
+   "Grahadi",
+   "Gedung Grahadi"
+  ],
+  "alt": [
+   "Gedung yang dibangun tahun 1795 pada masa Residen Dirk Van Hogendorps adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Negara_Grahadi"
+ },
+ {
+  "q": "Bangunan bekas Kantor Gubernur VOC di Surabaya yang mulai dibangun tahun 1809 adalah ...",
+  "t": "Gedung Setan",
+  "alt": [
+   "Gedung Setan mulai dibangun pada tahun 1809 sebagai bekas ..."
+  ],
+  "c": "sejarah",
+  "s": "Gedung_Setan__Surabaya_"
+ },
+ {
+  "q": "Gereja apa di Surabaya yang diresmikan dan diberkati pada 21 Juli 1921?",
+  "t": "Gereja Katedral Hati Kudus Yesus",
+  "x": [
+   "Gereja Katedral Surabaya",
+   "Katedral Surabaya"
+  ],
+  "alt": [
+   "Gereja katedral Keuskupan Surabaya yang diresmikan pada 21 Juli 1921 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Gereja_Katedral_Surabaya"
+ },
+ {
+  "q": "Jembatan bersejarah apa di Surabaya yang dibangun pada tahun 1743?",
+  "t": "Jembatan Merah",
+  "x": [
+   "Roode Brug"
+  ],
+  "alt": [
+   "Jembatan di atas Kali Mas yang dibangun tahun 1743 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Pintu air bersejarah apa di Surabaya yang selesai dibangun tahun 1917?",
+  "t": "Pintu Air Jagir",
+  "alt": [
+   "Pintu air di Sungai Jagir yang selesai dibangun pada 1917 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Pintu_Air_Jagir"
+ },
+ {
+  "q": "Monumen apa di Tanjung Perak, Surabaya, yang dibangun tahun 1993 dan setinggi 33 meter?",
+  "t": "Monumen Jalesveva Jayamahe",
+  "x": [
+   "Monjaya"
+  ],
+  "alt": [
+   "Monumen berpatung perwira TNI AL setinggi 33 meter yang dibangun tahun 1993 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Monumen_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Tahura apa di Surabaya yang diresmikan pada 19 November 2020?",
+  "t": "Taman Hutan Raya Lempung",
+  "x": [
+   "Tahura Lempung"
+  ],
+  "alt": [
+   "Taman hutan raya di Sambikerep yang diresmikan pada 19 November 2020 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Taman_Hutan_Raya_Lempung"
+ },
+ {
+  "q": "Tahura apa di Surabaya yang dibuka pada 11 Desember 2020?",
+  "t": "Hutan Kota Balas Klumprik",
+  "x": [
+   "Tahura Balas Klumprik"
+  ],
+  "alt": [
+   "Hutan kota di Wiyung yang dibuka pada 11 Desember 2020 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Hutan_Kota_Balas_Klumprik"
+ },
+ {
+  "q": "Museum apa di Surabaya yang resmi dibuka untuk umum pada 20 Januari 2024?",
+  "t": "Museum Pusat TNI AL Jalesveva Jayamahe",
+  "alt": [
+   "Museum militer di Jalan Raya Hang Tuah yang dibuka untuk masyarakat pada 20 Januari 2024 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Pusat_TNI_AL_Jalesveva_Jayamahe"
+ },
+ {
+  "q": "Hotel apa di Surabaya yang pertama kali dibuka pada tahun 1911 dengan nama Hotel Oranje?",
+  "t": "Hotel Majapahit",
+  "alt": [
+   "Hotel yang dibuka tahun 1911 dengan nama Hotel Oranje kini bernama ..."
+  ],
+  "c": "sejarah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Kedai es krim legendaris apa di Surabaya yang berdiri sejak tahun 1930?",
+  "t": "Es Krim Zangrandi",
+  "x": [
+   "Zangrandi"
+  ],
+  "alt": [
+   "Kedai es krim bercita rasa Italia yang berdiri sejak 1930 di Jalan Yos Sudarso adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Es_Krim_Zangrandi"
+ },
+ {
+  "q": "Museum apa di Surabaya yang diresmikan untuk umum pada tahun 2003 bertepatan dengan HUT Sampoerna ke-90?",
+  "t": "House of Sampoerna",
+  "alt": [
+   "Museum tembakau yang diresmikan tahun 2003 pada HUT Sampoerna ke-90 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "House_of_Sampoerna"
+ },
+ {
+  "q": "Museum apa di Surabaya yang diresmikan Presiden Abdurrahman Wahid pada 19 Februari 2000?",
+  "t": "Museum Sepuluh Nopember",
+  "x": [
+   "Museum Sepuluh November"
+  ],
+  "alt": [
+   "Museum bawah tanah yang diresmikan pada 19 Februari 2000 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Museum_Sepuluh_Nopember"
+ },
+ {
+  "q": "Masjid apa di Surabaya yang diresmikan Presiden Abdurrahman Wahid pada 10 November 2000?",
+  "t": "Masjid Nasional Al-Akbar",
+  "x": [
+   "Masjid Al-Akbar"
+  ],
+  "alt": [
+   "Masjid yang diresmikan pada 10 November 2000 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Pada 10 November 1952 monumen apa di Surabaya yang diresmikan oleh Presiden Soekarno?",
+  "t": "Tugu Pahlawan",
+  "alt": [
+   "Tugu yang diresmikan Presiden Soekarno pada 10 November 1952 adalah ..."
+  ],
+  "c": "sejarah",
+  "s": "Tugu_Pahlawan"
+ },
+ {
+  "q": "Jembatan bersejarah apa di Surabaya yang dalam bahasa Belanda disebut Roode Brug?",
+  "t": "Jembatan Merah",
+  "alt": [
+   "Roode Brug adalah nama Belanda untuk ..."
+  ],
+  "c": "istilah",
+  "s": "Jembatan_Merah"
+ },
+ {
+  "q": "Bangunan apa yang dahulu bernama De Simpangsche Societeit di Surabaya?",
+  "t": "Balai Pemuda",
+  "x": [
+   "Alun-Alun Surabaya"
+  ],
+  "alt": [
+   "Societeit Belanda di Surabaya yang kini menjadi Balai Pemuda bernama ..."
+  ],
+  "c": "istilah",
+  "s": "Alun-Alun_Surabaya"
+ },
+ {
+  "q": "Gedung ex-Siola di Surabaya dahulu bernama Whiteaway Laidlaw. Apa fungsi gedung itu kini?",
+  "t": "Museum Surabaya",
+  "alt": [
+   "Fungsi gedung Siola yang dahulu bernama Whiteaway Laidlaw pada masa kini adalah ..."
+  ],
+  "c": "istilah",
+  "s": "Museum_Surabaya"
+ },
+ {
+  "q": "Kebun binatang apa di Surabaya yang pada awalnya bernama Soerabaiasche Planten-en Dierentuin?",
+  "t": "Kebun Binatang Surabaya",
+  "x": [
+   "KBS"
+  ],
+  "alt": [
+   "Soerabaiasche Planten-en Dierentuin merupakan nama awal dari ..."
+  ],
+  "c": "istilah",
+  "s": "Kebun_Binatang_Surabaya"
+ },
+ {
+  "q": "Hotel apa yang dahulu berdiri di lahan Hotel Broekman, Jalan Gubernur Suryo, Surabaya?",
+  "t": "Grand Inna Tunjungan",
+  "x": [
+   "Hotel Simpang"
+  ],
+  "alt": [
+   "Hotel Broekman adalah penginapan lama di lahan yang kini ditempati ..."
+  ],
+  "c": "istilah",
+  "s": "Grand_Inna_Tunjungan"
+ },
+ {
+  "q": "Museum apa yang dahulu bernama Stedelijk Historisch Museum Soerabaia?",
+  "t": "Museum Negeri Mpu Tantular",
+  "x": [
+   "Museum Mpu Tantular"
+  ],
+  "alt": [
+   "Stedelijk Historisch Museum Soerabaia adalah nama awal dari ..."
+  ],
+  "c": "istilah",
+  "s": "Museum_Mpu_Tantular"
+ },
+ {
+  "q": "Bangunan museum apa di Surabaya yang dahulu bernama Villa Rivierzicht?",
+  "t": "Museum Pendidikan Surabaya",
+  "alt": [
+   "Villa Rivierzicht milik warga Belanda kini menjadi ..."
+  ],
+  "c": "istilah",
+  "s": "Museum_Pendidikan_Surabaya"
+ },
+ {
+  "q": "Jalan apa di Surabaya yang pada zaman Belanda bernama Handelstraat?",
+  "t": "Jalan Kembang Jepun",
+  "x": [
+   "Kembang Jepun"
+  ],
+  "alt": [
+   "Handelstraat adalah nama Belanda untuk jalan ..."
+  ],
+  "c": "istilah",
+  "s": "Kya_Kya_Surabaya"
+ },
+ {
+  "q": "Hotel apa yang pada masa pendudukan Jepang bernama Hotel Yamato?",
+  "t": "Hotel Majapahit",
+  "alt": [
+   "Hotel Yamato yang menjadi lokasi insiden perobekan bendera kini bernama ..."
+  ],
+  "c": "istilah",
+  "s": "Hotel_Majapahit"
+ },
+ {
+  "q": "Patung apa yang berdiri di depan Kebun Binatang Surabaya dan menjadi ikon kota?",
+  "t": "Patung Sura dan Baya",
+  "alt": [
+   "Ikon Surabaya berupa patung hiu dan buaya di depan KBS adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Patung_Sura_dan_Baya"
+ },
+ {
+  "q": "Jembatan apa yang menghubungkan Surabaya dan Bangkalan di Pulau Madura sepanjang 5.438 meter?",
+  "t": "Jembatan Suramadu",
+  "x": [
+   "Jembatan Nasional Suramadu"
+  ],
+  "alt": [
+   "Jembatan sepanjang 5.438 meter yang melintasi Selat Madura adalah ..."
+  ],
+  "c": "lokasi",
+  "s": "Jembatan_Suramadu"
+ },
+ {
+  "q": "Masjid apa di Surabaya yang menaranya setinggi 99 meter?",
+  "t": "Masjid Nasional Al-Akbar",
+  "x": [
+   "Masjid Al-Akbar"
+  ],
+  "alt": [
+   "Menara setinggi 99 meter dimiliki oleh masjid ..."
+  ],
+  "c": "angka",
+  "s": "Masjid_Al-Akbar"
+ },
+ {
+  "q": "Sungai apa di Surabaya yang disebut juga Kali Surabaya dan berarti Sungai Emas?",
+  "t": "Kali Mas (Kalimas)",
+  "x": [
+   "Kalimas",
+   "Kali Mas"
+  ],
+  "alt": [
+   "Anak Sungai Brantas yang dalam bahasa Jawa berarti Sungai Emas adalah ..."
+  ],
+  "c": "istilah",
+  "s": "Kalimas"
+ }
+]

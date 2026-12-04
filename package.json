@@ -7,6 +7,7 @@
   "scripts": {
     "test": "node --test",
     "build:db": "node scripts/build-db.js",
+    "build:knowledge": "node scripts/build-knowledge-db.js",
     "lint:extension": "bash scripts/lint-extension.sh",
     "package:extension": "bash scripts/package-extension.sh"
   },

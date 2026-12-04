@@ -76,3 +76,30 @@ test("gambar inline harus memiliki signature gambar yang valid", async () => {
   assert.equal(result.images.length, 0);
   assert.equal(result.unavailable, true);
 });
+
+test("unduhan gambar server mengirim User-Agent dan Accept (Google Forms membalas 400 tanpa itu)", async () => {
+  const originalLookup = dns.promises.lookup;
+  const originalRequest = https.request;
+  let sentHeaders;
+  dns.promises.lookup = async () => [{ address: "142.250.4.102", family: 4 }];
+  https.request = (_url, options, onResponse) => {
+    sentHeaders = options.headers;
+    const request = new EventEmitter();
+    request.end = () => {
+      const response = Readable.from([Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])]);
+      response.statusCode = 200;
+      response.headers = { "content-length": "8" };
+      onResponse(response);
+    };
+    return request;
+  };
+  try {
+    const image = await fetchImage("https://docs.google.com/forms-images-rt/AMfapbx=w274");
+    assert.equal(image.mimeType, "image/png");
+    assert.match(sentHeaders["User-Agent"], /^Mozilla\/5\.0/);
+    assert.match(sentHeaders.Accept, /image\/png/);
+  } finally {
+    dns.promises.lookup = originalLookup;
+    https.request = originalRequest;
+  }
+});
