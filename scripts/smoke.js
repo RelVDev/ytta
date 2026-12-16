@@ -12,6 +12,8 @@ if (!baseUrl || !token) {
     headers: { "Content-Type": "application/json", "X-Client-Token": token },
     body: JSON.stringify({
       lang: "id",
+      // ANSWER_PROVIDER=deepseek untuk menguji DeepSeek API (butuh DEEPSEEK_API_KEY di Vercel).
+      ...(process.env.ANSWER_PROVIDER ? { answerProvider: process.env.ANSWER_PROVIDER } : {}),
       question: {
         type: "multiple_choice",
         text: "Senyawa yang merupakan asam asetat adalah ...",

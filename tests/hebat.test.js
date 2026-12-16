@@ -143,8 +143,11 @@ test("kontrol HEBAT tidak mengirim event ke form atau mengubah jawaban", () => {
   try {
     const control = global.FormHelperUI.questionControl(block, () => { answerClicks += 1; }, null, "hebat");
     const shadow = control.host.shadowRoot;
-    const buttons = shadow.querySelectorAll("button");
+    // Selain ✦ hanya ada tombol × batal (tersembunyi saat tidak memproses); tidak ada tombol upload file.
+    const buttons = shadow.querySelectorAll("button:not(.cancel)");
     assert.equal(buttons.length, 1, "tombol upload file tidak ditampilkan pada HEBAT");
+    assert.ok(![...shadow.querySelectorAll("button")].some((button) => /📎/.test(button.textContent)));
+    assert.equal(shadow.querySelector(".busy").classList.contains("on"), false, "indikator proses tersembunyi saat diam");
     buttons[0].click();
     assert.equal(buttons[0].type, "button");
     assert.match(shadow.querySelector("style").textContent, /#cbe6e9/);
@@ -269,21 +272,95 @@ test("prepareHebatQuestionAsync fallback ke fetch ber-cookie saat canvas gagal",
   }
 });
 
-test("parseHebatQuestion memprioritaskan gambar soal utama dalam batas 4 gambar", () => {
+test("parseHebatQuestion memakai batas 6 gambar (sama dengan server) dan memprioritaskan gambar soal", () => {
+  const optionRow = (letter) => `<div><input type="radio" id="o${letter}" name="o"><label for="o${letter}"><img src="https://hebat.elearning.unair.ac.id/pluginfile.php/1/${letter}.png"> ${letter}</label></div>`;
   const block = document.createElement("div");
   block.className = "que multichoice";
   block.innerHTML = `
     <div class="qtext">Soal utama <img src="https://hebat.elearning.unair.ac.id/pluginfile.php/1/q.png"></div>
-    <div class="answer">
-      <div><input type="radio" id="o1" name="o"><label for="o1"><img src="https://hebat.elearning.unair.ac.id/pluginfile.php/1/a.png"> A</label></div>
-      <div><input type="radio" id="o2" name="o"><label for="o2"><img src="https://hebat.elearning.unair.ac.id/pluginfile.php/1/b.png"> B</label></div>
-      <div><input type="radio" id="o3" name="o"><label for="o3"><img src="https://hebat.elearning.unair.ac.id/pluginfile.php/1/c.png"> C</label></div>
-      <div><input type="radio" id="o4" name="o"><label for="o4"><img src="https://hebat.elearning.unair.ac.id/pluginfile.php/1/d.png"> D</label></div>
-    </div>`;
+    <div class="answer">${["a", "b", "c", "d", "e"].map(optionRow).join("")}</div>`;
   const parsed = global.FormHelperParser.parseQuestion(block);
   assert.equal(parsed.images.length, 1);
-  assert.equal(parsed.options.filter((o) => o.image).length, 3);
-  assert.equal(parsed.imagesTruncated, true);
+  assert.equal(parsed.options.filter((o) => o.image).length, 5, "5 opsi bergambar + 1 gambar soal muat");
+  assert.equal(parsed.imagesTruncated, false);
+  block.querySelector(".answer").insertAdjacentHTML("beforeend", optionRow("f"));
+  const crowded = global.FormHelperParser.parseQuestion(block);
+  assert.equal(crowded.options.filter((o) => o.image).length, 5);
+  assert.equal(crowded.imagesTruncated, true);
+});
+
+function brokenImageBlock() {
+  const block = document.createElement("div");
+  block.className = "que multichoice";
+  block.innerHTML = '<div class="qtext">Perhatikan grafik <img src="https://hebat.elearning.unair.ac.id/pluginfile.php/9/question/questiontext/grafik.png" loading="lazy"></div><div class="answer"><div class="r0"><input type="radio" id="g1" name="g"><div data-region="answer-label">5 m/s</div></div></div>';
+  const img = block.querySelector("img");
+  Object.defineProperty(img, "complete", { configurable: true, value: true });
+  Object.defineProperty(img, "naturalWidth", { configurable: true, value: 0 });
+  return block;
+}
+
+test("gambar HEBAT: bila canvas & fetch halaman gagal, background (izin host + cookie) mengambil gambarnya", async () => {
+  const block = brokenImageBlock();
+  const previous = { fetch: global.fetch, send: global.FormHelperUtils.sendMessage };
+  const messages = [];
+  global.fetch = async () => { throw new TypeError("NetworkError when attempting to fetch resource."); };
+  global.FormHelperUtils.sendMessage = async (message) => {
+    messages.push(message);
+    return { ok: true, mimeType: "image/png", base64: "iVBORw0KGgoAAAA=" };
+  };
+  try {
+    const parsed = global.FormHelperParser.parseQuestion(block);
+    const prepared = await global.FormHelperParser.prepareHebatQuestionAsync(block, parsed);
+    assert.equal(messages.length, 1);
+    assert.equal(messages[0].type, "FETCH_IMAGE");
+    assert.equal(messages[0].url, "https://hebat.elearning.unair.ac.id/pluginfile.php/9/question/questiontext/grafik.png");
+    assert.equal(prepared.images.length, 1);
+    assert.equal(prepared.images[0].base64, "iVBORw0KGgoAAAA=");
+    assert.equal(prepared.imagesTruncated, false);
+    assert.equal(block.querySelector("img").loading === "lazy", false, "gambar lazy diminta dimuat sekarang");
+  } finally {
+    global.fetch = previous.fetch;
+    global.FormHelperUtils.sendMessage = previous.send;
+  }
+});
+
+test("gambar HEBAT: Firefox memakai content.fetch (konteks halaman) sebelum fetch ekstensi", async () => {
+  const block = brokenImageBlock();
+  const previous = { fetch: global.fetch, content: global.content };
+  const used = [];
+  const pngBytes = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0x00, 0x01]);
+  global.fetch = async () => { used.push("extension"); throw new TypeError("CORS"); };
+  global.content = {
+    fetch: async (url, options) => {
+      used.push(options === undefined ? "page" : "page-with-options");
+      return { ok: true, blob: async () => ({ type: "image/png", arrayBuffer: async () => pngBytes.buffer }) };
+    }
+  };
+  try {
+    const parsed = global.FormHelperParser.parseQuestion(block);
+    const prepared = await global.FormHelperParser.prepareHebatQuestionAsync(block, parsed);
+    assert.deepEqual(used, ["page"], "content.fetch dipanggil tanpa objek opsi dari content script");
+    assert.equal(prepared.images[0].mimeType, "image/png");
+  } finally {
+    global.fetch = previous.fetch;
+    if (previous.content === undefined) delete global.content; else global.content = previous.content;
+  }
+});
+
+test("gambar HEBAT: semua jalur gagal -> gambar dilewati dan ditandai, URL Moodle tidak dikirim ke server", async () => {
+  const block = brokenImageBlock();
+  const previous = { fetch: global.fetch, send: global.FormHelperUtils.sendMessage };
+  global.fetch = async () => ({ ok: false, status: 403 });
+  global.FormHelperUtils.sendMessage = async () => ({ ok: false, error: "Gambar gagal diunduh." });
+  try {
+    const parsed = global.FormHelperParser.parseQuestion(block);
+    const prepared = await global.FormHelperParser.prepareHebatQuestionAsync(block, parsed);
+    assert.equal(prepared.images.length, 0);
+    assert.equal(prepared.imagesTruncated, true);
+  } finally {
+    global.fetch = previous.fetch;
+    global.FormHelperUtils.sendMessage = previous.send;
+  }
 });
 
 test("shortcut dinamis Mode Pembahasan dan kontrol menu (?) HEBAT bekerja", async () => {
@@ -318,6 +395,14 @@ test("shortcut dinamis Mode Pembahasan dan kontrol menu (?) HEBAT bekerja", asyn
     await new Promise((r) => setTimeout(r, 20));
     assert.match(dbToggle.textContent, /ON/);
     assert.equal(dbSelect.disabled, false);
+
+    const directBtn = footer.querySelector('[data-form-helper-menu-item="hebat-direct"]');
+    assert.ok(directBtn, "tombol Langsung Jawab ada di popover footer");
+    assert.match(directBtn.textContent, /Langsung Jawab: OFF/);
+    directBtn.click();
+    await new Promise((r) => setTimeout(r, 20));
+    assert.match(directBtn.textContent, /Langsung Jawab: ON/);
+    assert.equal(mockStorageApi.storage.local._data.hebatDirectAnswer, true);
   } finally {
     footer.remove();
     dom.window.Element.prototype.attachShadow = originalAttachShadow;
@@ -353,5 +438,16 @@ test("Alt+Shift+O membuka pengaturan HEBAT dan tidak mengambil alih input", () =
     assert.equal(whileEditing.defaultPrevented, false);
   } finally {
     dom.window.Element.prototype.attachShadow = originalAttachShadow;
+  }
+});
+
+test("parser HEBAT membuang placeholder dropdown 'Choose...' bernilai kosong maupun '0' (qtype match)", () => {
+  for (const placeholderValue of ["", "0"]) {
+    const block = document.createElement("div");
+    block.className = "que match deferredfeedback";
+    block.innerHTML = `<div class="qtext"><p>Fungsi ribosom adalah ...</p></div><div class="answer"><select name="q1:1_sub0"><option value="${placeholderValue}">Choose...</option><option value="1">sintesis protein</option><option value="2">respirasi</option></select></div>`;
+    const parsed = global.FormHelperParser.parseQuestion(block);
+    assert.equal(parsed.type, "dropdown");
+    assert.deepEqual(parsed.options.map((option) => option.text), ["sintesis protein", "respirasi"], `placeholder value="${placeholderValue}"`);
   }
 });

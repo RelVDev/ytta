@@ -1,6 +1,7 @@
 "use strict";
 
-/* Secara default hanya meminta dan menampilkan saran; input langsung ke Google Forms (pilihan ganda, esai, dll.) hanya boleh berjalan saat mode manual diaktifkan pengguna. */
+/* Secara default hanya meminta dan menampilkan saran. Jawaban hanya diisi langsung bila pengguna menyalakan
+   modenya sendiri: "Isi langsung" (directFill) di Google Forms atau "Langsung Jawab" (hebatDirectAnswer) di HEBAT. */
 (function initMain(global) {
   const { api, getSettings, sendMessage } = global.FormHelperUtils;
   const controls = new WeakMap();
@@ -29,6 +30,13 @@
 
   function isSupportedPage() { return isRespondentPage() || isHebatQuizPage(); }
 
+  // Mode isi langsung untuk platform halaman ini (pengaturan terpisah agar pilihan di satu platform tidak memengaruhi lainnya).
+  function directModeEnabled(settings) {
+    return isHebatQuizPage() ? settings.hebatDirectAnswer === true : settings.directFill === true;
+  }
+
+  function currentPlatform() { return isHebatQuizPage() ? "hebat" : "google"; }
+
   async function handleAsk(control) {
     if (control.loading && control.requestId) {
       const requestId = control.requestId;
@@ -47,20 +55,8 @@
     control.sentRequest = false;
     control.setState("loading");
     control.removePanel();
-    let noticeHideTimer = null;
-    const pendingNotice = setTimeout(async () => {
-      if (control.requestId !== requestId || !control.loading) return;
-      control.showMessage("Masih memproses… tekan × untuk membatalkan.", false, () => handleAsk(control));
-      // Isi langsung aktif: pemberitahuan ini cukup sekilas (2 detik); membatalkan tetap bisa lewat tombol bintang.
-      const notice = control.panel;
-      try {
-        const current = await getSettings();
-        if (isHebatQuizPage() || current.directFill !== true) return;
-      } catch { return; }
-      noticeHideTimer = setTimeout(() => {
-        if (control.panel === notice && control.requestId === requestId && control.loading) control.removePanel();
-      }, 2000);
-    }, 8000);
+    // Selama memproses, ✦ menampilkan indikator kecil + tombol × di kirinya (lihat setState di 20-ui.js);
+    // tidak ada lagi panel "Masih memproses…".
     try {
       let question = global.FormHelperParser.parseQuestion(control.block);
       if (!question) throw new Error("Soal ini belum dapat dibaca.");
@@ -68,6 +64,10 @@
       if (question.type === "dropdown" && !question.options.length) throw new Error("Pilihan dropdown belum terbaca. Coba buka daftar pilihan lalu tanya lagi.");
       const settings = await getSettings();
       if (!settings.dataConsentAccepted) throw new Error("Buka pengaturan dan setujui pemrosesan data soal untuk menggunakan saran AI.");
+      const platform = currentPlatform();
+      // Mode langsung: jawaban langsung diisi tanpa panel, jadi pembahasan tidak diminta (lebih cepat & hemat token).
+      const directActive = directModeEnabled(settings)
+        && Boolean(global.FormHelperFill && global.FormHelperFill.canFill(question.type, platform));
       if (isHebatQuizPage()) {
         question = typeof global.FormHelperParser.prepareHebatQuestionAsync === "function"
           ? await global.FormHelperParser.prepareHebatQuestionAsync(control.block, question)
@@ -85,12 +85,14 @@
             harbor: settings.harborModel,
             gemini: settings.geminiModel,
             groqAnswer: "openai/gpt-oss-120b",
-            groqOcr: "qwen/qwen3.8-27b"
+            groqOcr: "qwen/qwen3.8-27b",
+            deepseek: settings.deepseekModel || "deepseek-flash"
           },
-          answerProvider: settings.answerProvider === "groq" ? "groq" : "harbor",
+          answerProvider: ["groq", "deepseek"].includes(settings.answerProvider) ? settings.answerProvider : "harbor",
+          deepseekThinking: settings.deepseekThinking || "low",
           imageToText: settings.imageToText === true,
           disableGemini: settings.onlyHarbor === true,
-          pembahasanMode: settings.pembahasanMode === true,
+          pembahasanMode: settings.pembahasanMode === true && !directActive,
           dbMode: settings.dbModeEnabled === true,
           dbName: settings.dbSelected || "fisika",
           question
@@ -105,18 +107,17 @@
         }
         throw error;
       }
-      const googleFillAvailable = !isHebatQuizPage() && settings.directFill === true
-        && global.FormHelperFill && global.FormHelperFill.canFill(question.type);
       const panelOptions = {
-        pembahasanMode: settings.pembahasanMode === true,
-        onFill: googleFillAvailable ? () => runDirectFill(control, response.result.answer) : null
+        pembahasanMode: settings.pembahasanMode === true && !directActive,
+        fillLabel: platform === "hebat" ? "Isi jawaban" : "Isi ke form",
+        onFill: directActive ? () => runDirectFill(control, response.result.answer) : null
       };
-      if (!googleFillAvailable) {
+      if (!directActive) {
         control.showAnswer(response.result, question.type, panelOptions);
         control.setState("done");
       } else {
-        // Isi langsung aktif: jawaban langsung diisi dan panel saran tidak dibuka; cukup label kecil
-        // "90% / DB" (atau NON-DB) di samping jawaban. Panel baru muncul bila pengisian gagal.
+        // Mode langsung (Isi langsung Google / Langsung Jawab HEBAT): jawaban langsung diisi dan panel saran
+        // tidak dibuka; cukup label kecil "90% / DB" (atau NON-DB) di samping jawaban. Panel muncul bila pengisian gagal.
         const fillResult = await attemptFill(control, response.result.answer);
         if (control.requestId !== requestId) return;
         if (fillResult.ok === true) {
@@ -132,19 +133,19 @@
       control.showMessage(friendlyError(error), true);
       control.setState("error");
     } finally {
-      clearTimeout(pendingNotice);
-      clearTimeout(noticeHideTimer);
       if (control.requestId === requestId) control.requestId = null;
       control.sentRequest = false;
     }
   }
 
-  // Pengisian langsung hanya Google Forms dan hanya bila pengguna mengaktifkannya (pengaturan `directFill`).
+  // Pengisian langsung hanya bila pengguna mengaktifkan mode platform ini (`directFill` / `hebatDirectAnswer`).
   // Pengaturan dibaca ulang saat eksekusi supaya mematikan toggle langsung berlaku.
   async function attemptFill(control, answer) {
     try {
       const settings = await getSettings();
-      if (isHebatQuizPage() || settings.directFill !== true) return { ok: false, message: "Isi langsung tidak aktif." };
+      if (!directModeEnabled(settings)) {
+        return { ok: false, message: isHebatQuizPage() ? "Langsung Jawab tidak aktif." : "Isi langsung tidak aktif." };
+      }
       const fillResult = await global.FormHelperFill.fillAnswer(control.block, answer);
       return control.block.isConnected ? fillResult : { ok: false, message: "Soal sudah berubah." };
     } catch (error) {
@@ -154,15 +155,18 @@
 
   // Dipakai tombol "Isi ke form" di panel (hanya muncul saat pengisian otomatis gagal).
   async function runDirectFill(control, answer) {
-    control.setFillStatus({ ok: null, message: "Mengisi ke form…" });
+    control.setFillStatus({ ok: null, message: isHebatQuizPage() ? "Mengisi jawaban…" : "Mengisi ke form…" });
     const fillResult = await attemptFill(control, answer);
     if (control.block.isConnected) control.setFillStatus(fillResult);
   }
 
   // "90% / DB": keyakinan model dan apakah DB menyetujui jawaban (cocok dengan AI); selain itu NON-DB.
+  // Bila gambar soal tidak ikut terbaca, tambahkan penanda supaya skor tidak dianggap pasti.
   function fillHintText(result) {
     const percent = Math.round(Math.max(0, Math.min(1, Number(result && result.confidence) || 0)) * 100);
-    return `${percent}% / ${result && result.dbComparison && result.dbComparison.status === "match" ? "DB" : "NON-DB"}`;
+    const warnings = new Set([result && result.warning, ...((result && Array.isArray(result.warnings)) ? result.warnings : [])]);
+    const imageNote = warnings.has("IMAGE_UNAVAILABLE") ? " · tanpa gambar" : "";
+    return `${percent}% / ${result && result.dbComparison && result.dbComparison.status === "match" ? "DB" : "NON-DB"}${imageNote}`;
   }
 
   function friendlyError(error) {

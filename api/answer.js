@@ -6,8 +6,8 @@ const { validatePayload, MAX_BODY_BYTES } = require("../lib/validate");
 const { enforceRateLimit } = require("../lib/ratelimit");
 const { prepareImages } = require("../lib/images");
 const { normalizeModelOutput } = require("../lib/normalize");
-const { callHarbor, callGemini, callGroqAnswer, callGroqImageToText, ProviderError, publicProviderError } = require("../lib/providers");
-const { HARBOR_IMAGE_MODELS } = require("../lib/constants");
+const { callHarbor, callGemini, callGroqAnswer, callGroqImageToText, callDeepSeek, ProviderError, publicProviderError } = require("../lib/providers");
+const { HARBOR_IMAGE_MODELS, DEEPSEEK_IMAGE_MODELS } = require("../lib/constants");
 const { AppError, errorResponse, MESSAGES } = require("../lib/errors");
 
 function parseBody(req) {
@@ -43,6 +43,8 @@ module.exports = async function answer(req, res) {
   let imageOcrApplied = false;
   let groqSkippedForImages = false;
   let groqUnavailable = false;
+  let deepseekSkippedForImages = false;
+  let deepseekUnavailable = false;
   let finalImageUnsupported = false;
   try {
     const declaredLength = Number(req.headers && req.headers["content-length"] || 0);
@@ -51,7 +53,9 @@ module.exports = async function answer(req, res) {
     await enforceRateLimit(req);
     const payload = validatePayload(parseBody(req));
     questionType = payload.question.type;
-    selectedModel = payload.answerProvider === "groq" ? payload.models.groqAnswer : payload.models.harbor;
+    selectedModel = payload.answerProvider === "groq" ? payload.models.groqAnswer
+      : payload.answerProvider === "deepseek" ? payload.models.deepseek
+        : payload.models.harbor;
     imageInputCount = payload.question.images.length + payload.question.options.filter((option) => option.image).length;
     fileInputCount = payload.question.files.length;
     stage = "prepare_images";
@@ -98,6 +102,14 @@ module.exports = async function answer(req, res) {
       if (groqCanAnswer) routes.push({ provider: "groq", model: payload.models.groqAnswer });
       else groqSkippedForImages = true;
       routes.push({ provider: "harbor", model: payload.models.harbor });
+    } else if (payload.answerProvider === "deepseek") {
+      // deepseek-flash menerima gambar; deepseek-v4-pro teks saja -> dilewati untuk soal bergambar (kecuali sudah di-OCR).
+      if (!hasImagesForAnswer || DEEPSEEK_IMAGE_MODELS.has(payload.models.deepseek)) {
+        routes.push({ provider: "deepseek", model: payload.models.deepseek });
+      } else {
+        deepseekSkippedForImages = true;
+      }
+      routes.push({ provider: "harbor", model: payload.models.harbor });
     } else {
       routes.push({ provider: "harbor", model: payload.models.harbor });
     }
@@ -117,6 +129,15 @@ module.exports = async function answer(req, res) {
         let routeImagesUnsupported = false;
         if (route.provider === "groq") {
           rawOutput = await callGroqAnswer({ ...args, model: route.model, timeoutMs: Math.min(30_000, timeoutBudgetMs) });
+        } else if (route.provider === "deepseek") {
+          const thinkingOn = payload.deepseekThinking !== "off";
+          rawOutput = await callDeepSeek({
+            ...args,
+            model: route.model,
+            thinking: payload.deepseekThinking,
+            // Sisakan waktu untuk cadangan Harbor bila DeepSeek gagal/terlalu lama.
+            timeoutMs: Math.max(1000, Math.min(thinkingOn ? 42_000 : 28_000, timeoutBudgetMs - 8000))
+          });
         } else if (route.provider === "harbor") {
           const imagesUnsupported = answerImages.length > 0 && (route.textOnly === true || !HARBOR_IMAGE_MODELS.has(route.model));
           routeImagesUnsupported = imagesUnsupported;
@@ -137,6 +158,10 @@ module.exports = async function answer(req, res) {
       } catch (error) {
         lastProviderError = error;
         if (route.provider === "groq" && error instanceof ProviderError && error.reason === "NOT_CONFIGURED") groqUnavailable = true;
+        if (route.provider === "deepseek" && error instanceof ProviderError && error.reason === "NOT_CONFIGURED") deepseekUnavailable = true;
+        // DeepSeek adalah provider tambahan: key salah/saldo habis/parameter ditolak tidak boleh menggagalkan
+        // permintaan selama Harbor (dan Gemini) masih tersedia sebagai cadangan.
+        if (route.provider === "deepseek" && error instanceof ProviderError && !requestController.signal.aborted) continue;
         // Model teks-saja biasanya menolak bagian gambar dengan HTTP 400/413/415/422. Jangan gagalkan
         // seluruh permintaan: coba provider berikutnya (mis. Gemini), lalu terakhir Harbor tanpa gambar.
         const imageRejected = route.provider === "harbor" && !route.textOnly && answerImages.length > 0
@@ -157,6 +182,8 @@ module.exports = async function answer(req, res) {
     else if (imageOcrFailed) warnings.push("IMAGE_OCR_FALLBACK");
     else if (groqSkippedForImages) warnings.push("GPT_IMAGE_UNSUPPORTED");
     else if (groqUnavailable) warnings.push("GROQ_UNAVAILABLE");
+    else if (deepseekSkippedForImages) warnings.push("DEEPSEEK_IMAGE_UNSUPPORTED");
+    else if (deepseekUnavailable) warnings.push("DEEPSEEK_UNAVAILABLE");
     if (payload.question.files.length && provider !== "harbor") warnings.push("FILE_UNAVAILABLE");
 
     const latencyMs = Date.now() - started;

@@ -1,14 +1,15 @@
 "use strict";
 
 /*
- * Pengisian langsung jawaban saran ke Google Forms.
+ * Pengisian langsung jawaban saran ke Google Forms dan HEBAT (Moodle).
  *
  * Aturan (MASTER-PLAN §0 dan §9.2):
- * - Hanya dipanggil dari 30-main.js setelah pengguna MENGAKTIFKAN "Isi langsung" secara manual (default mati).
- * - Hanya Google Forms. Tidak pernah dipakai di HEBAT/Moodle (fillAnswer menolak blok `.que`).
- * - Hanya mengisi kontrol soal yang diminta. Tidak menekan Berikutnya/Kembali/Kirim dan tidak
+ * - Hanya dipanggil dari 30-main.js setelah pengguna MENGAKTIFKAN mode secara manual (default mati):
+ *   "Isi langsung" (`directFill`) untuk Google Forms dan "Langsung Jawab" (`hebatDirectAnswer`) untuk HEBAT.
+ * - Blok `.que` hanya diisi di host kuis HEBAT; blok Google hanya di Google Forms.
+ * - Hanya mengisi kontrol soal yang diminta. Tidak menekan Berikutnya/Kembali/Kirim/Finish attempt dan tidak
  *   memanipulasi navigasi atau pengiriman form.
- * - Tidak ada penyamaran/anti-deteksi: aksi berjalan secara terbuka dan hasilnya ditampilkan di panel jawaban.
+ * - Tidak ada penyamaran/anti-deteksi: aksi berjalan secara terbuka dan hasilnya terlihat di soal.
  */
 (function initFill(global) {
   const SUPPORTED_TYPES = new Set([
@@ -316,7 +317,185 @@
     }
   }
 
+  // ---------------- HEBAT / Moodle ("Langsung Jawab") ----------------
+  // Input Moodle adalah elemen form asli. Radio/checkbox diubah dengan click() supaya event bawaan (change,
+  // autosave kuis, tautan "Clear my choice") berjalan seperti klik pengguna; select/teks memakai value + event.
+  // Tidak pernah menekan Next/Finish attempt dan tidak mengirim processattempt.php.
+  const HEBAT_SUPPORTED_TYPES = new Set(["multiple_choice", "checkbox", "dropdown", "short_answer", "paragraph"]);
+
+  function isHebatQuiz() {
+    return location.hostname === "hebat.elearning.unair.ac.id" && /^\/mod\/quiz\//.test(location.pathname);
+  }
+
+  function isLocked(input) {
+    return !input || input.disabled || input.readOnly;
+  }
+
+  async function setNativeChoice(input, wanted) {
+    if (input.checked === wanted) return true;
+    if (isLocked(input)) return false;
+    input.click();
+    if (input.checked !== wanted) {
+      // Cadangan bila halaman mencegat klik: atur langsung lalu kabarkan perubahan seperti input pengguna.
+      const view = input.ownerDocument.defaultView || global;
+      input.checked = wanted;
+      input.dispatchEvent(new view.Event("input", { bubbles: true }));
+      input.dispatchEvent(new view.Event("change", { bubbles: true }));
+    }
+    return input.checked === wanted;
+  }
+
+  function escapeHtml(text) {
+    return String(text).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+  }
+
+  function splitParagraphs(text) {
+    return String(text).split(/\n{2,}/).map((part) => part.trim()).filter(Boolean);
+  }
+
+  function paragraphsHtml(text) {
+    return splitParagraphs(text).map((part) => `<p>${escapeHtml(part).replace(/\n/g, "<br>")}</p>`).join("");
+  }
+
+  // Mengganti isi editor dengan paragraf <p> yang dibangun lewat DOM (tanpa innerHTML).
+  function replaceWithParagraphs(container, text) {
+    const doc = container.ownerDocument;
+    while (container.firstChild) container.firstChild.remove();
+    for (const part of splitParagraphs(text)) {
+      const paragraph = doc.createElement("p");
+      part.split("\n").forEach((line, index) => {
+        if (index) paragraph.append(doc.createElement("br"));
+        paragraph.append(doc.createTextNode(line));
+      });
+      container.append(paragraph);
+    }
+  }
+
+  // Essay Moodle: textarea biasa, editor Atto (div contenteditable) atau TinyMCE (iframe same-origin).
+  // Editor menyalin isinya ke textarea saat disimpan, jadi isi editor DAN textarea diperbarui.
+  function fillHebatEssay(block, value) {
+    const textarea = block.querySelector(".answer textarea, .qtype_essay_response textarea, textarea");
+    const html = paragraphsHtml(value);
+    let written = false;
+    const iframe = block.querySelector(".answer iframe, .tox-edit-area iframe");
+    if (iframe) {
+      try {
+        const body = iframe.contentDocument && iframe.contentDocument.body;
+        if (body && body.isContentEditable !== false) {
+          replaceWithParagraphs(body, value);
+          const view = iframe.contentWindow || global;
+          body.dispatchEvent(new view.Event("input", { bubbles: true }));
+          written = Boolean(body.textContent.trim());
+        }
+      } catch { /* iframe lintas-origin: lewati */ }
+    }
+    const editable = block.querySelector('.answer [contenteditable="true"], .editor_atto_content');
+    if (editable) {
+      replaceWithParagraphs(editable, value);
+      const view = editable.ownerDocument.defaultView || global;
+      editable.dispatchEvent(new view.Event("input", { bubbles: true }));
+      editable.dispatchEvent(new view.Event("change", { bubbles: true }));
+      written = written || Boolean(editable.textContent.trim());
+    }
+    if (textarea && !isLocked(textarea)) {
+      // Editor HTML (Atto/TinyMCE) menyimpan HTML di textarea; textarea biasa menyimpan teks polos.
+      const richEditor = Boolean(iframe || editable);
+      written = setTextValue(textarea, richEditor ? html : value) || written;
+    }
+    return written;
+  }
+
+  function numericAnswer(value) {
+    const match = String(value).replace(/\s/g, "").match(/[-+]?\d+(?:[.,]\d+)?(?:[eE][-+]?\d+)?/);
+    return match ? match[0].replace(",", ".") : "";
+  }
+
+  function hebatAnchor(block, question, optionElements) {
+    if (question.type === "multiple_choice" || question.type === "checkbox") {
+      const chosen = optionElements.find((input) => input.checked);
+      if (!chosen) return null;
+      const row = chosen.closest(".r0, .r1") || chosen.parentElement;
+      const label = row?.querySelector('[data-region="answer-label"]');
+      // Di dalam label Moodle (flex) agar teks kecil tampil di samping jawaban; parser mengabaikan elemen ini.
+      if (label && label.lastElementChild) return label.lastElementChild;
+      return label || row || chosen;
+    }
+    if (question.type === "dropdown") return block.querySelector(".answer select");
+    if (question.type === "paragraph") {
+      return block.querySelector(".answer .tox-tinymce, .answer .editor_atto, .answer textarea, .answer [contenteditable=\"true\"]")
+        || block.querySelector(".answer");
+    }
+    return block.querySelector('.answer input[type="text"], .answer input[type="number"]');
+  }
+
+  async function fillHebat(block, answer) {
+    if (!answer) return result(false, "Tidak ada jawaban untuk diisi.");
+    const analyzed = global.FormHelperParser.analyzeQuestion(block);
+    if (!analyzed) return result(false, "Soal tidak dapat dibaca ulang.");
+    const { question, optionElements } = analyzed;
+    if (!HEBAT_SUPPORTED_TYPES.has(question.type)) return result(false, "Tipe soal ini belum bisa diisi langsung.");
+    const keys = Array.isArray(answer.keys) ? answer.keys : [];
+    const texts = Array.isArray(answer.texts) ? answer.texts : [];
+    let outcome;
+    switch (question.type) {
+      case "multiple_choice": {
+        const target = optionElements[optionIndex(keys[0])];
+        if (!target) return result(false, "Pilihan jawaban tidak ditemukan di soal.");
+        if (isLocked(target)) return result(false, "Soal terkunci, tidak dapat diubah.");
+        outcome = await setNativeChoice(target, true) ? result(true, "Jawaban dipilih.") : result(false, "Pilihan gagal dipilih.");
+        break;
+      }
+      case "checkbox": {
+        const wanted = new Set(keys.map(optionIndex).filter((index) => index >= 0 && index < optionElements.length));
+        if (!wanted.size) return result(false, "Pilihan jawaban tidak ditemukan di soal.");
+        let verified = true;
+        for (let index = 0; index < optionElements.length; index += 1) {
+          verified = (await setNativeChoice(optionElements[index], wanted.has(index))) && verified;
+        }
+        outcome = verified ? result(true, "Jawaban dipilih.") : result(false, "Sebagian pilihan gagal diisi.");
+        break;
+      }
+      case "dropdown": {
+        const selects = block.querySelectorAll(".answer select");
+        if (selects.length !== 1) return result(false, "Soal dengan beberapa dropdown perlu diisi manual.");
+        const select = selects[0];
+        const target = optionElements[optionIndex(keys[0])];
+        if (!target) return result(false, "Pilihan dropdown tidak ditemukan di soal.");
+        if (isLocked(select)) return result(false, "Soal terkunci, tidak dapat diubah.");
+        outcome = setTextValue(select, target.value) ? result(true, "Jawaban dipilih.") : result(false, "Dropdown gagal diisi.");
+        break;
+      }
+      case "short_answer": {
+        const input = block.querySelector('.answer input[type="text"], .answer input[type="number"]');
+        let value = String(texts[0] ?? "").replace(/\s+/g, " ").trim();
+        if (input && input.type === "number") value = numericAnswer(value);
+        if (!input || !value) return result(false, "Kolom jawaban tidak ditemukan.");
+        if (isLocked(input)) return result(false, "Soal terkunci, tidak dapat diubah.");
+        outcome = setTextValue(input, value) ? result(true, "Jawaban terisi.") : result(false, "Jawaban gagal diisi.");
+        break;
+      }
+      case "paragraph": {
+        const value = String(texts[0] ?? "").trim();
+        if (!value) return result(false, "Jawaban esai kosong.");
+        outcome = fillHebatEssay(block, value) ? result(true, "Jawaban terisi.") : result(false, "Kolom esai tidak ditemukan.");
+        break;
+      }
+      default:
+        return result(false, "Tipe soal ini belum bisa diisi langsung.");
+    }
+    if (outcome.ok) outcome.anchor = hebatAnchor(block, question, optionElements);
+    return outcome;
+  }
+
   async function fillAnswer(block, answer) {
+    if (block && block.matches && block.matches(".que")) {
+      if (!isHebatQuiz()) return result(false, "Pengisian soal Moodle hanya tersedia di kuis HEBAT.");
+      try {
+        return await fillHebat(block, answer);
+      } catch (error) {
+        return result(false, `Pengisian gagal: ${error && error.message ? error.message : "kesalahan tak dikenal"}`);
+      }
+    }
     const outcome = await fillAnswerCore(block, answer);
     if (outcome && outcome.ok === true && block && block.isConnected) {
       try {
@@ -367,5 +546,10 @@
     }
   }
 
-  global.FormHelperFill = { fillAnswer, canFill: (type) => SUPPORTED_TYPES.has(type), pickDate, pickTime };
+  global.FormHelperFill = {
+    fillAnswer,
+    canFill: (type, platform = "google") => (platform === "hebat" ? HEBAT_SUPPORTED_TYPES : SUPPORTED_TYPES).has(type),
+    pickDate,
+    pickTime
+  };
 })(globalThis);

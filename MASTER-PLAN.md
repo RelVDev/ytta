@@ -12,10 +12,10 @@ Ekstensi browser untuk ponsel. Saat pengguna membuka Google Forms atau kuis di H
 
 1. Ekstensi membaca pertanyaan itu (teks, tipe, pilihan jawaban, gambar bila ada).
 2. Data dikirim ke **API di Vercel** (milik kita).
-3. API memakai model utama yang dipilih, **Harbor** atau **Groq GPT-OSS 120B**. Harbor menjadi fallback setelah GPT-OSS, lalu Gemini AI Studio menjadi fallback opsional.
+3. API memakai model utama yang dipilih, **Harbor**, **Groq GPT-OSS 120B**, atau **DeepSeek API**. Harbor menjadi fallback setelah GPT-OSS/DeepSeek, lalu Gemini AI Studio menjadi fallback opsional.
 4. Jawaban ditampilkan **tepat di bawah soal**, target ±3 detik, contoh: `D. CH3COOH`.
 
-Secara default, ekstensi **hanya menampilkan jawaban saran**. Pengisian langsung ke input Google Forms (pilihan ganda, kotak centang, dropdown, isian singkat, esai/paragraf, maupun tipe soal lainnya) hanya diperbolehkan dan berjalan **ketika pengguna mengaktifkannya secara manual**. Pada Moodle HEBAT, ekstensi tetap hanya menampilkan saran, tidak mengubah jawaban kuis, tidak mencegat submit/navigasi kuis, dan tidak mengirim request `processattempt.php`.
+Secara default, ekstensi **hanya menampilkan jawaban saran**. Pengisian langsung hanya diperbolehkan dan berjalan **ketika pengguna mengaktifkannya secara manual**: **Isi langsung** (`directFill`) untuk Google Forms dan **Langsung Jawab** (`hebatDirectAnswer`) untuk Moodle HEBAT. *(Diperbarui atas permintaan pemilik proyek, 2026-12-16: sebelumnya HEBAT dibatasi saran saja.)* Di kedua platform ekstensi tidak mencegat submit/navigasi, tidak menekan Next/Kirim/Finish attempt, dan tidak mengirim request `processattempt.php` sendiri.
 
 ### Batasan penggunaan (wajib dipatuhi)
 
@@ -69,7 +69,7 @@ Pemilik mengembangkan dari **ponsel (Termux)**, jadi:
 │        • kirim pesan ke background             │
 │ Background (event page / service worker)       │
 │   • Google: fetch gambar → base64              │
-│   • HEBAT: baca gambar yang sudah dirender      │
+│   • HEBAT: unduh gambar ber-cookie (izin host)  │
 │   • POST ke Vercel API (bebas CSP halaman)     │
 └───────────────────────┬────────────────────────┘
                         │ HTTPS  POST /api/answer
@@ -171,9 +171,11 @@ X-Client-Token: <token statis dari env CLIENT_TOKEN>
     "harbor": "deepseek-v4.1-flash",
     "gemini": "gemini-3.8-flash",
     "groqAnswer": "openai/gpt-oss-120b",
-    "groqOcr": "qwen/qwen3.8-27b"
+    "groqOcr": "qwen/qwen3.8-27b",
+    "deepseek": "deepseek-flash"
   },
   "answerProvider": "harbor",
+  "deepseekThinking": "low",
   "imageToText": true,
   "disableGemini": false,
   "question": {
@@ -207,7 +209,7 @@ Aturan:
 - `rows` / `columns`: array string untuk grid.
 - `images[]`: pakai `base64` bila ekstensi berhasil mengambil gambar; jika tidak, kirim `url` saja dan server mencoba mengambilnya (lihat §8).
 - `files[]`: opsional; maksimal dua lampiran lokal PDF/teks, masing-masing ≤500 KB. Hanya diterima untuk `claude-haiku-5.5` melalui Harbor. Jangan mengambil tautan file dari Moodle.
-- `models.harbor`, `models.gemini`, `models.groqAnswer`, dan `models.groqOcr` opsional; jika diberikan harus cocok dengan allowlist §7. `answerProvider` memilih Harbor atau Groq GPT-OSS. `imageToText` menyalakan OCR Qwen; `disableGemini` mematikan fallback Gemini. Field `onlyHarbor` tetap diterima untuk kompatibilitas versi ekstensi lama.
+- `models.harbor`, `models.gemini`, `models.groqAnswer`, dan `models.groqOcr` opsional; jika diberikan harus cocok dengan allowlist §7. `answerProvider` memilih Harbor, Groq GPT-OSS, atau DeepSeek (`harbor | groq | deepseek`); `models.deepseek` ∈ `deepseek-flash | deepseek-v4-pro`; `deepseekThinking` ∈ `off | low | high`. `imageToText` menyalakan OCR Qwen; `disableGemini` mematikan fallback Gemini. Field `onlyHarbor` tetap diterima untuk kompatibilitas versi ekstensi lama.
 - Batas: payload ≤ **3,5 MB** total (batas body Vercel ±4,5 MB), maksimal **6 gambar** (5 opsi bergambar + 1 gambar soal) dan **2 file** per soal.
 
 **Response sukses (200)**
@@ -276,6 +278,8 @@ Model yang tersedia untuk pilihan manual:
 | Gemini fallback | `gemini-3.8-flash` |
 | Groq OCR gambar | `qwen/qwen3.8-27b` |
 | Groq jawaban teks | `openai/gpt-oss-120b` |
+| DeepSeek (utama opsional) | `deepseek-flash` (V4.1 Flash, menerima gambar) |
+| DeepSeek (utama opsional) | `deepseek-v4-pro` (teks saja) |
 
 Ketentuan:
 
@@ -285,6 +289,7 @@ Ketentuan:
 - Allowlist di `lib/constants.js` adalah sumber kebenaran daftar model; tabel di atas mengikutinya. Semua model Harbor diperlakukan menerima gambar. Bila sebuah model menolak bagian gambar (HTTP 400/413/415/422), API tidak gagal total: ia lanjut ke provider berikutnya (Gemini, bila aktif, dengan gambar) lalu terakhir Harbor tanpa gambar dengan `warning: "IMAGE_UNAVAILABLE"`.
 - Harbor menjadi provider utama secara default. Jika Groq GPT-OSS dipilih sebagai utama, Harbor dicoba sebagai fallback. Kegagalan jaringan, timeout, HTTP 408/429/5xx, dan output jawaban yang tidak valid dapat memicu provider berikutnya; error autentikasi langsung dilaporkan.
 - OCR Groq Qwen adalah opsi terpisah. Saat aktif, Qwen menyalin gambar menjadi teks bersih sebelum dikirim ke model jawaban. Qwen memproses maksimal tiga gambar per permintaan, sehingga lebih dari tiga gambar dibagi menjadi beberapa kelompok paralel. Jika OCR gagal, backend kembali mencoba gambar langsung dengan model jawaban yang mendukungnya.
+- DeepSeek memakai API resmi `POST https://api.deepseek.com/chat/completions` (`DEEPSEEK_API_KEY`) dengan `response_format: json_object` (prompt memuat kata "json"), `thinking: {type: enabled|disabled}` dan `reasoning_effort` (`low`/`high`); `temperature` hanya dikirim saat thinking mati. `deepseek-v4-pro` tidak menerima gambar sehingga dilewati untuk soal bergambar (`DEEPSEEK_IMAGE_UNSUPPORTED`) kecuali sudah di-OCR. Semua kegagalan DeepSeek (401/402/timeout/JSON kosong) beralih ke Harbor lalu Gemini; key kosong menghasilkan `DEEPSEEK_UNAVAILABLE`.
 - GPT-OSS 120B hanya menerima teks. Jika dipilih pada soal bergambar dan OCR tidak aktif/gagal, GPT-OSS dilewati; Harbor dan Gemini (bila aktif) menjadi jalur jawaban.
 - Harbor, Groq GPT-OSS, dan Gemini mengirim prompt untuk menghasilkan objek JSON. Respons dinormalisasi di server sebelum dikirim ke ekstensi.
 - Gunakan temperatur rendah dan thinking minimal di Gemini. Batasi output untuk soal biasa; sediakan output lebih panjang untuk mode esai/paragraf. Retry Gemini paling banyak satu kali untuk 429/5xx.
@@ -364,7 +369,7 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
 
 ### 9.2 Content script
 
-**Aktivasi:** pada halaman respondent Google Forms (`/forms/d/e/.../viewform`) atau semua route kuis HEBAT (`/mod/quiz/*` pada host yang diizinkan). Shortcut model ringkas **Alt+Shift+M** aktif di kedua platform; shortcut pengaturan **Alt+Shift+O** dan tautan pengaturan di popover footer HEBAT aktif di semua route kuis. Pemindaian dan tombol saran soal hanya aktif di attempt (`/mod/quiz/attempt.php` dengan `#responseform`). Tombol muat ulang soal hanya ditampilkan di popover attempt. Google Forms editor dan halaman Moodle di luar modul kuis tidak diaktifkan. Saat toggle saran mati, hilangkan tombol per soal; launcher pengaturan tetap terlihat pada attempt.
+**Aktivasi:** pada halaman respondent Google Forms (`/forms/d/e/.../viewform`) atau semua route kuis HEBAT (`/mod/quiz/*` pada host yang diizinkan). Shortcut model ringkas **Alt+Shift+M** aktif di kedua platform, begitu pula shortcut ganti cepat **Alt+Shift+H** (Harbor `claude-haiku-5.5`) dan **Alt+Shift+D** (DeepSeek `deepseek-flash`) yang hanya mengubah `answerProvider` + model terkait lalu menampilkan notifikasi kecil ✓ + nama model di kiri bawah (kombinasi ini tidak boleh dipakai untuk shortcut pembahasan); shortcut pengaturan **Alt+Shift+O** dan tautan pengaturan di popover footer HEBAT aktif di semua route kuis. Pemindaian dan tombol saran soal hanya aktif di attempt (`/mod/quiz/attempt.php` dengan `#responseform`). Tombol muat ulang soal hanya ditampilkan di popover attempt. Google Forms editor dan halaman Moodle di luar modul kuis tidak diaktifkan. Saat toggle saran mati, hilangkan tombol per soal; launcher pengaturan tetap terlihat pada attempt.
 
 **Orkestrasi (`30-main.js`):**
 1. Ambil pengaturan (`enabled`, `lang`) dari `storage.local`.
@@ -384,9 +389,9 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
 
 - Parser mengambil blok `#responseform .que`, prompt dari `.qtext`, dan opsi dari label kontrol di `.answer`. Tipe essay Moodle dikenali dari `.que.essay`/`.qtype_essay_response` dan editor textarea/contenteditable; hasilnya memakai mode paragraf yang sama dengan kolom panjang Google Forms.
 - Pagination pada snapshot HEBAT memakai navigasi penuh ke `attempt.php` dengan parameter `page`; manifest mencakup route tersebut dan content script memindai DOM halaman yang dimuat berikutnya secara mandiri.
-- Gambar soal diserialisasi dari elemen same-origin yang sudah selesai dimuat di halaman menggunakan canvas. Jangan `fetch` ulang `pluginfile.php` dan jangan kirim URL Moodle ke backend. Jika canvas tidak bisa membaca gambar, lewati gambar dan tandai `imagesTruncated`.
+- Gambar soal (maks. 6 per soal, sama dengan server) dibaca berurutan: paksa muat gambar lazy → canvas dari elemen yang sudah dirender → unduh ulang dari konteks halaman (`content.fetch` di Firefox, lalu `fetch` ber-cookie) → background `FETCH_IMAGE` dengan izin host HEBAT dan cookie pengguna. *(Diperbarui 2026-12-16 atas permintaan pemilik: hanya-canvas selalu gagal di Firefox sehingga jawaban soal bergambar salah.)* URL Moodle tidak dikirim ke backend (server tidak punya sesi); bila semua jalur gagal, gambar dilewati dan ditandai `imagesTruncated`.
 - File hanya dilampirkan setelah pengguna menekan tombol klip dan memilih file lokal PDF/TXT/MD/CSV. File tidak diambil dari halaman kuis atau Moodle. Kirim file hanya ke model Harbor Claude Haiku 5.5.
-- Launcher HEBAT menyediakan pemindaian halaman dan pengaturan. Tombol bintang/klip serta tombol launcher bertipe `button`; parser hanya membaca DOM. Dilarang mengubah nilai input, menekan kontrol quiz, mencegat submit, atau menulis ke `processattempt.php`.
+- Launcher HEBAT menyediakan pemindaian halaman dan pengaturan. Tombol bintang/klip serta tombol launcher bertipe `button`; parser hanya membaca DOM. Nilai input hanya diubah modul `25-fill.js` saat **Langsung Jawab** aktif (pengaturan `hebatDirectAnswer`, default mati, checkbox di panel pengaturan HEBAT atau tombol di popover footer). Saat aktif: pembahasan tidak diminta, jawaban dipilih (radio/checkbox `click()`, dropdown tunggal `value`+`change`, isian/angka, esai textarea + Atto/TinyMCE), lalu hanya label abu-abu `90% / DB|NON-DB` di samping jawaban (5 detik). Gagal → panel dengan alasan + tombol **Isi jawaban**. Tetap dilarang menekan Next/Finish attempt, mencegat submit, atau menulis ke `processattempt.php`.
 - Popover footer di `[data-region="footer-container-popover"]` menyediakan **Pengaturan Form Helper** dan **Ganti model**; shortcut Alt+Shift+M tetap bekerja saat fokus ada di kolom jawaban.
 - Moodle akan tetap menerima request halaman dan gambar yang dilakukan browser normal. Ekstensi hanya mengirim permintaan jawaban ke API Vercel setelah tombol bintang ditekan; API mencatat metadata, bukan isi soal.
 - Grid: baris dari label baris, kolom dari header tabel.
@@ -402,8 +407,8 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
   - Animasi muncul halus ≤ 200 ms
 - Mode gelap mengikuti `prefers-color-scheme`.
 - Pesan galat ramah: "Koneksi gagal, coba lagi", "Terlalu banyak permintaan, tunggu sebentar", "Tipe soal ini belum didukung".
-- Secara default, ekstensi tidak mengubah/mengisi input form; pengisian langsung ke input Google Forms (pilihan ganda, kotak centang, dropdown, isian singkat, esai/paragraf, dsb.) **hanya boleh** berjalan ketika diaktifkan secara manual oleh pengguna. Pada Moodle HEBAT, ekstensi dilarang mengubah/mengisi nilai input form.
-- **Isi langsung (`content/25-fill.js`)**: pengaturan `directFill`, default `false`, hanya diubah pengguna (checkbox di panel pengaturan Google Forms atau item menu **Isi langsung** di menu Bantuan). Saat aktif, setelah saran muncul `30-main.js` memanggil `FormHelperFill.fillAnswer(block, answer)`; bila berhasil panel saran tidak dibuka dan `control.showFillHint` hanya menyisipkan satu `<span>` abu-abu (`90% / DB` atau `NON-DB`) tepat setelah baris jawaban terpilih (di luar elemen opsi supaya tidak terbaca parser), otomatis hilang dalam 5 detik; bila gagal, panel saran dibuka dengan status `⚠ alasan` dan tombol **Isi ke form**. Aturan keras: (1) tidak pernah di HEBAT/Moodle (dicek di `handleAsk`, `runDirectFill`, dan `fillAnswer`; opsi disembunyikan dan tidak disimpan dari HEBAT); (2) pengaturan dibaca ulang saat eksekusi sehingga mematikan toggle langsung berlaku; (3) tidak menekan tombol Berikutnya/Kembali/Kirim dan tidak memanipulasi navigasi; (4) opsi *Lainnya* tidak diisi otomatis; (5) hasil diverifikasi dari keadaan DOM, tanpa pura-pura sukses; (6) tanpa penyamaran atau anti-deteksi. Teknik per tipe yang terverifikasi di Google Forms sungguhan: teks/paragraf = set `value` + event `input`/`change`; radio/kotak centang = satu `click()` lalu cek `aria-checked`; dropdown = klik opsi yang sedang terpilih untuk membuka daftar (klik pada elemen listbox tidak membukanya; rangkaian pointer/mouse + click membuka lalu menutup lagi), cari ulang opsi karena Google membuat ulang elemennya, klik opsi target, cek `aria-selected`.
+- Secara default, ekstensi tidak mengubah/mengisi input form; pengisian langsung ke input Google Forms (pilihan ganda, kotak centang, dropdown, isian singkat, esai/paragraf, dsb.) **hanya boleh** berjalan ketika diaktifkan secara manual oleh pengguna. Pada Moodle HEBAT, nilai input hanya diubah saat **Langsung Jawab** diaktifkan manual oleh pengguna (lihat §9.3).
+- **Isi langsung (`content/25-fill.js`)**: pengaturan `directFill`, default `false`, hanya diubah pengguna (checkbox di panel pengaturan Google Forms atau item menu **Isi langsung** di menu Bantuan). Saat aktif, setelah saran muncul `30-main.js` memanggil `FormHelperFill.fillAnswer(block, answer)`; bila berhasil panel saran tidak dibuka dan `control.showFillHint` hanya menyisipkan satu `<span>` abu-abu (`90% / DB` atau `NON-DB`) tepat setelah baris jawaban terpilih (di luar elemen opsi supaya tidak terbaca parser), otomatis hilang dalam 5 detik; bila gagal, panel saran dibuka dengan status `⚠ alasan` dan tombol **Isi ke form**. Aturan keras: (1) `directFill` hanya untuk Google Forms; HEBAT memakai pengaturan terpisah `hebatDirectAnswer` (lihat §9.3), dan tiap platform hanya menyimpan pengaturan miliknya sendiri; (2) pengaturan dibaca ulang saat eksekusi sehingga mematikan toggle langsung berlaku; (3) tidak menekan tombol Berikutnya/Kembali/Kirim dan tidak memanipulasi navigasi; (4) opsi *Lainnya* tidak diisi otomatis; (5) hasil diverifikasi dari keadaan DOM, tanpa pura-pura sukses; (6) tanpa penyamaran atau anti-deteksi. Teknik per tipe yang terverifikasi di Google Forms sungguhan: teks/paragraf = set `value` + event `input`/`change`; radio/kotak centang = satu `click()` lalu cek `aria-checked`; dropdown = klik opsi yang sedang terpilih untuk membuka daftar (klik pada elemen listbox tidak membukanya; rangkaian pointer/mouse + click membuka lalu menutup lagi), cari ulang opsi karena Google membuat ulang elemennya, klik opsi target, cek `aria-selected`.
 
 ### 9.3 Background (`background.js`)
 
@@ -418,6 +423,7 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
 - Tidak ada popup toolbar. Tombol ⚙ yang terlihat pada halaman respondent membuka panel Shadow DOM.
 - Panel mengatur toggle saran, Base URL API, token klien, bahasa, model Harbor, model jawaban utama Harbor/GPT-OSS, OCR Qwen, dan model Gemini cadangan.
 - Tombol "Cek konfigurasi" memanggil `/api/health`; simpanan konfigurasi berada di `storage.local`.
+- Tombol ✦ tidak berubah posisi/warna. Saat memproses: ikon putar kecil + tombol × berwarna teks soal ditempel di kiri ✦ (posisi absolut); × membatalkan. Panel "Masih memproses…" dihapus atas permintaan pemilik (2026-12-16).
 - Shortcut **Alt+Shift+M** membuka popup kecil sesuai tema platform untuk mengganti provider jawaban, model Harbor, dan model Gemini cadangan. Di HEBAT, opsi **Ganti model** juga tersedia di popover footer. Popup hanya menyimpan ketiga pilihan model dan tidak mengubah pengaturan lain.
 - Pengguna memberi izin host API HTTPS yang dimasukkan. Tombol pengaturan tetap tampil saat saran dimatikan agar fitur dapat diaktifkan kembali.
 - Tampilkan catatan penggunaan sesuai §0.
@@ -433,6 +439,9 @@ Catatan: popup toolbar tidak dipakai. Panel halaman meminta izin host HTTPS sesu
   TOKENHARBOR_API_KEY=
   GEMINI_API_KEY=
   GROQ_API_KEY=
+  DEEPSEEK_API_KEY=
+  DEEPSEEK_MODEL=deepseek-flash
+  DEEPSEEK_THINKING=low
   HARBOR_MODEL=deepseek-v4.1-flash
   GEMINI_MODEL=gemini-3.8-flash
   GROQ_ANSWER_MODEL=openai/gpt-oss-120b
@@ -557,6 +566,13 @@ Taktik:
 - [x] Tes: `tests/series-solver.test.js`, `tests/knowledge-db.test.js` (struktur, self-match, tanpa false positive pada soal fisika)
 - [ ] Verifikasi sampel entri DB terhadap sumber oleh manusia; fakta FST terbatas karena situs FST tidak dapat dibaca otomatis
 
+### Fase 9 — HEBAT setara Google Forms + DeepSeek
+- [x] Gambar HEBAT: jalur bertingkat (lazy → canvas → `content.fetch`/fetch ber-cookie → background `FETCH_IMAGE` dengan izin host HEBAT), batas 6 gambar
+- [x] **Langsung Jawab** HEBAT (`hebatDirectAnswer`, default mati): pilih/isi jawaban tanpa panel & pembahasan, label skor kecil, gagal → panel
+- [x] Provider DeepSeek API resmi (`deepseek-flash` bergambar, `deepseek-v4-pro` teks), thinking off/low/high, cadangan Harbor/Gemini
+- [x] Tes: `tests/background.test.js`, HEBAT fill & Langsung Jawab di `tests/direct-fill.test.js`, DeepSeek di `tests/api.test.js`/`tests/validate.test.js`
+- [ ] Verifikasi di HEBAT sungguhan (Firefox Android): soal bergambar terkirim, Langsung Jawab tercatat oleh autosave Moodle, essay TinyMCE
+
 ---
 
 ## 14. Checklist Penerimaan Akhir
@@ -569,8 +585,8 @@ Taktik:
 - [ ] Jawaban esai pada HEBAT dan Google Forms mengikuti panjang soal dan tidak dipotong menjadi tiga kalimat
 - [ ] Soal bergambar dan opsi bergambar terkirim dan terjawab
 - [ ] Waktu rata-rata ≤ ±3 dtk pada soal teks saat warm
-- [ ] Secara default ekstensi tidak mengubah/mengisi input form; input langsung pada Google Forms (pilihan ganda, esai, dll.) hanya aktif saat diaktifkan secara manual oleh pengguna (HEBAT tetap saran saja)
-- [ ] Isi langsung tidak pernah menekan Berikutnya/Kembali/Kirim dan tidak pernah aktif di HEBAT, termasuk setelah menyimpan pengaturan dari HEBAT
+- [ ] Secara default ekstensi tidak mengubah/mengisi input form; pengisian langsung (Google Forms: Isi langsung, HEBAT: Langsung Jawab) hanya aktif saat diaktifkan secara manual oleh pengguna
+- [ ] Isi langsung / Langsung Jawab tidak pernah menekan Berikutnya/Kembali/Kirim/Finish attempt; menyimpan pengaturan dari satu platform tidak mengubah mode langsung platform lain
 - [ ] API key tidak ada di repo/ekstensi/log; token salah → 401
 - [ ] Payload terlalu besar / URL gambar bukan HTTPS atau mengarah ke jaringan privat → ditolak
 - [ ] Toggle di panel pengaturan benar-benar mematikan tombol soal

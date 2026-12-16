@@ -80,3 +80,15 @@ test("soal dengan lima opsi bergambar plus gambar soal (6 gambar) diterima, tuju
   seven.question.options = ["A", "B", "C", "D", "E"].map((key) => ({ key, text: `Opsi ${key}`, image: { mimeType: "image/png", base64: png } }));
   assert.throws(() => validatePayload(seven), { code: "BAD_REQUEST" });
 });
+
+test("provider DeepSeek, model resmi, dan level thinking divalidasi", () => {
+  const payload = { ...validPayload(), answerProvider: "deepseek", deepseekThinking: "high", models: { ...validPayload().models, deepseek: "deepseek-v4-pro" } };
+  const result = validatePayload(payload);
+  assert.equal(result.answerProvider, "deepseek");
+  assert.equal(result.models.deepseek, "deepseek-v4-pro");
+  assert.equal(result.deepseekThinking, "high");
+  assert.equal(validatePayload(validPayload()).models.deepseek, "deepseek-flash", "default deepseek-flash");
+  assert.throws(() => validatePayload({ ...payload, models: { ...payload.models, deepseek: "deepseek-chat" } }), /Model/);
+  assert.throws(() => validatePayload({ ...payload, deepseekThinking: "max" }), /thinking/);
+  assert.throws(() => validatePayload({ ...payload, answerProvider: "openai" }), /Provider/);
+});

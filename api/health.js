@@ -16,7 +16,8 @@ module.exports = function health(req, res) {
       providers: {
         harbor: Boolean(process.env.TOKENHARBOR_API_KEY),
         gemini: Boolean(process.env.GEMINI_API_KEY),
-        groq: Boolean(process.env.GROQ_API_KEY)
+        groq: Boolean(process.env.GROQ_API_KEY),
+        deepseek: Boolean(process.env.DEEPSEEK_API_KEY)
       }
     });
   } catch (error) {

@@ -39,7 +39,25 @@ function isAllowedImageUrl(value) {
 }
 
 function isHebatImageUrl(value) {
-  try { return new URL(value).hostname === "hebat.elearning.unair.ac.id"; } catch { return false; }
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && url.hostname === "hebat.elearning.unair.ac.id";
+  } catch { return false; }
+}
+
+// Gambar soal HEBAT (pluginfile.php, filter TeX, ikon tema) hanya bisa dibaca dengan cookie sesi Moodle; server
+// Vercel tidak punya sesi itu. Background mengunduhnya dengan izin host HEBAT (host_permissions) dan cookie pengguna.
+function isFetchableImageUrl(value) {
+  return isAllowedImageUrl(value) || isHebatImageUrl(value);
+}
+
+// URL akhir setelah redirect. Host Google tetap harus di allowlist. Untuk HEBAT, URL yang diminta sudah pasti host HEBAT;
+// Moodle dengan object storage (mis. tool_objectfs) me-redirect pluginfile ke S3/CDN, dan redirect itu ditentukan
+// server HEBAT, jadi host https apa pun diterima. Isinya tetap wajib lolos sniff sebagai gambar (detectImageMimeType).
+function isAcceptedFinalUrl(requested, finalUrl) {
+  if (isFetchableImageUrl(finalUrl)) return true;
+  if (!isHebatImageUrl(requested)) return false;
+  try { return new URL(finalUrl).protocol === "https:"; } catch { return false; }
 }
 
 function bytesToBase64(buffer) {
@@ -94,30 +112,34 @@ async function readImageBlob(response) {
   return new Blob(chunks, { type: response.headers.get("content-type") || "" });
 }
 
-async function convertImage(image, budget) {
-  if (!image || image.base64 || !image.url || !isAllowedImageUrl(image.url)) return image;
-  if (budget && budget.used >= MAX_TOTAL_IMAGE_BASE64) return image;
+async function fetchImageBytes(url) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), IMAGE_FETCH_TIMEOUT_MS);
   try {
-    const response = await fetch(image.url, { credentials: "include", signal: controller.signal });
-    if (!response.ok || !isAllowedImageUrl(response.url || image.url)) return image;
+    const response = await fetch(url, { credentials: "include", signal: controller.signal });
+    if (!response.ok || !isAcceptedFinalUrl(url, response.url || url)) return null;
     const blob = await readImageBlob(response);
-    if (!blob) return image;
-    if (blob.size > MAX_IMAGE_BYTES) return image;
+    if (!blob || blob.size > MAX_IMAGE_BYTES) return null;
     const bytes = new Uint8Array(await blob.arrayBuffer());
     const mimeType = detectImageMimeType(bytes);
-    if (!mimeType) return image;
-    const base64 = bytesToBase64(bytes);
-    // Lewati inline bila melebihi anggaran; URL tetap dikirim dan diambil server.
-    if (budget && budget.used + base64.length > MAX_TOTAL_IMAGE_BASE64) return image;
-    if (budget) budget.used += base64.length;
-    return { ...image, mimeType, base64 };
+    if (!mimeType) return null;
+    return { mimeType, base64: bytesToBase64(bytes) };
   } catch {
-    return image;
+    return null;
   } finally {
     clearTimeout(timeout);
   }
+}
+
+async function convertImage(image, budget) {
+  if (!image || image.base64 || !image.url || !isFetchableImageUrl(image.url)) return image;
+  if (budget && budget.used >= MAX_TOTAL_IMAGE_BASE64) return image;
+  const fetched = await fetchImageBytes(image.url);
+  if (!fetched) return image;
+  // Lewati inline bila melebihi anggaran; URL tetap dikirim dan diambil server.
+  if (budget && budget.used + fetched.base64.length > MAX_TOTAL_IMAGE_BASE64) return image;
+  if (budget) budget.used += fetched.base64.length;
+  return { ...image, mimeType: fetched.mimeType, base64: fetched.base64 };
 }
 
 async function prepareQuestionImages(question) {
@@ -128,23 +150,20 @@ async function prepareQuestionImages(question) {
   for (const image of [...(question.images || []), ...(question.options || []).map((option) => option.image)]) {
     if (image && image.base64) budget.used += image.base64.length;
   }
-  const questionImages = (question.images || []).filter((image) => {
-    if (!image?.base64 && isHebatImageUrl(image?.url)) { hebatImageSkipped = true; return false; }
-    return true;
-  });
-  // Paralel agar latensi tetap rendah; pengecekan + penambahan anggaran terjadi sinkron sehingga tidak ada race.
+  // Paralel agar latensi tetap rendah; penambahan anggaran terjadi sinkron setelah tiap unduhan sehingga tidak ada race.
+  // URL HEBAT yang tetap gagal diunduh dibuang (server tidak bisa mengambilnya tanpa sesi Moodle) dan ditandai.
   const [convertedImages, convertedOptions] = await Promise.all([
-    Promise.all(questionImages.map((image) => convertImage(image, budget))),
-    Promise.all((question.options || []).map(async (option) => {
-      if (option.image && !option.image.base64 && isHebatImageUrl(option.image.url)) {
-        hebatImageSkipped = true;
-        return { ...option, image: null };
-      }
-      return { ...option, image: option.image ? await convertImage(option.image, budget) : null };
-    }))
+    Promise.all((question.images || []).map((image) => convertImage(image, budget))),
+    Promise.all((question.options || []).map(async (option) => (
+      { ...option, image: option.image ? await convertImage(option.image, budget) : null }
+    )))
   ]);
-  prepared.images = convertedImages;
-  prepared.options = convertedOptions;
+  const dropUnreadableHebat = (image) => {
+    if (image && !image.base64 && isHebatImageUrl(image.url)) { hebatImageSkipped = true; return null; }
+    return image;
+  };
+  prepared.images = convertedImages.map(dropUnreadableHebat).filter(Boolean);
+  prepared.options = convertedOptions.map((option) => ({ ...option, image: dropUnreadableHebat(option.image) }));
   if (hebatImageSkipped) prepared.imagesTruncated = true;
   return prepared;
 }
@@ -270,6 +289,12 @@ extensionApi.runtime.onMessage.addListener((message, _sender, sendResponse) => {
       finally { pendingRequests.delete(message.requestId); cancelledRequests.delete(message.requestId); }
     }
     if (message.type === "PING") return { ok: true, result: await ping() };
+    if (message.type === "FETCH_IMAGE") {
+      // Dipakai content script bila canvas/fetch halaman gagal membaca gambar soal (mis. Firefox, CORS, cookie).
+      if (typeof message.url !== "string" || !isFetchableImageUrl(message.url)) return { ok: false, error: "Host gambar tidak diizinkan." };
+      const fetched = await fetchImageBytes(message.url);
+      return fetched ? { ok: true, ...fetched } : { ok: false, error: "Gambar gagal diunduh." };
+    }
     if (message.type === "REQUEST_API_PERMISSION") return await requestHostPermission(message.apiBase);
     if (message.type === "CANCEL") {
       const controller = activeRequests.get(message.requestId);

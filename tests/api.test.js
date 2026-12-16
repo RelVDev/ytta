@@ -344,3 +344,114 @@ test("kegagalan 400 tanpa gambar tetap tidak diulang (tidak ada retry berlebihan
     assert.equal(harborCalls, 1);
   } finally { restore(); }
 });
+
+// ---------- DeepSeek API resmi ----------
+
+function deepseekGuard(key = "test-deepseek-key") {
+  const restore = envGuard();
+  const previous = process.env.DEEPSEEK_API_KEY;
+  if (key === null) delete process.env.DEEPSEEK_API_KEY; else process.env.DEEPSEEK_API_KEY = key;
+  return () => {
+    restore();
+    if (previous === undefined) delete process.env.DEEPSEEK_API_KEY; else process.env.DEEPSEEK_API_KEY = previous;
+  };
+}
+
+const chatAnswer = (keys = ["D"], texts = ["CH3COOH"]) => providerResponse(200, {
+  choices: [{ message: { content: JSON.stringify({ keys, texts, rows: [], confidence: 0.92, explanation: "Asam asetat.", discussion: "" }) } }]
+});
+
+test("DeepSeek Flash menjadi provider utama: endpoint resmi, JSON mode, thinking, dan gambar terkirim", async () => {
+  const restore = deepseekGuard();
+  const calls = [];
+  global.fetch = async (url, options) => {
+    calls.push({ url: String(url), headers: options.headers, body: JSON.parse(options.body) });
+    return chatAnswer();
+  };
+  try {
+    const req = request();
+    req.body.answerProvider = "deepseek";
+    req.body.models.deepseek = "deepseek-flash";
+    req.body.deepseekThinking = "low";
+    req.body.question.images = [{ mimeType: "image/png", base64: "iVBORw0KGgo=" }];
+    const res = fakeResponse();
+    await answerHandler(req, res);
+    assert.equal(res.statusCode, 200);
+    assert.equal(res.body.provider, "deepseek");
+    assert.equal(res.body.model, "deepseek-flash");
+    assert.equal(res.body.answer.display, "D. CH3COOH");
+    assert.equal(calls.length, 1);
+    const [call] = calls;
+    assert.equal(call.url, "https://api.deepseek.com/chat/completions");
+    assert.equal(call.headers.Authorization, "Bearer test-deepseek-key");
+    assert.deepEqual(call.body.response_format, { type: "json_object" });
+    assert.deepEqual(call.body.thinking, { type: "enabled" });
+    assert.equal(call.body.reasoning_effort, "low");
+    assert.equal(call.body.temperature, undefined, "temperature tidak dikirim saat thinking aktif");
+    assert.match(JSON.stringify(call.body.messages), /json/, "kata json wajib ada untuk JSON mode");
+    assert.ok(call.body.messages[1].content.some((part) => part.type === "image_url"), "gambar dikirim ke DeepSeek Flash");
+  } finally { restore(); }
+});
+
+test("DeepSeek thinking off mengirim thinking disabled + temperature rendah", async () => {
+  const restore = deepseekGuard();
+  let body = null;
+  global.fetch = async (_url, options) => { body = JSON.parse(options.body); return chatAnswer(); };
+  try {
+    const req = request();
+    req.body.answerProvider = "deepseek";
+    req.body.deepseekThinking = "off";
+    const res = fakeResponse();
+    await answerHandler(req, res);
+    assert.equal(res.statusCode, 200);
+    assert.deepEqual(body.thinking, { type: "disabled" });
+    assert.equal(body.reasoning_effort, undefined);
+    assert.equal(body.temperature, 0.1);
+    assert.equal(typeof body.messages[1].content, "string", "tanpa gambar dikirim sebagai teks biasa");
+  } finally { restore(); }
+});
+
+test("DeepSeek V4 Pro (teks saja) dilewati untuk soal bergambar -> Harbor dengan peringatan", async () => {
+  const restore = deepseekGuard();
+  const urls = [];
+  global.fetch = async (url) => { urls.push(String(url)); return chatAnswer(); };
+  try {
+    const req = request();
+    req.body.answerProvider = "deepseek";
+    req.body.models.deepseek = "deepseek-v4-pro";
+    req.body.question.images = [{ mimeType: "image/png", base64: "iVBORw0KGgo=" }];
+    const res = fakeResponse();
+    await answerHandler(req, res);
+    assert.equal(res.statusCode, 200);
+    assert.equal(res.body.provider, "harbor");
+    assert.equal(res.body.warning, "DEEPSEEK_IMAGE_UNSUPPORTED");
+    assert.ok(urls.every((url) => !url.includes("deepseek.com")));
+  } finally { restore(); }
+});
+
+test("DeepSeek gagal (401/402/kosong) atau key belum diatur -> cadangan Harbor tetap menjawab", async () => {
+  for (const scenario of ["401", "402", "blank", "missing-key"]) {
+    const restore = deepseekGuard(scenario === "missing-key" ? null : "test-deepseek-key");
+    const urls = [];
+    global.fetch = async (url) => {
+      urls.push(String(url));
+      if (String(url).includes("deepseek.com")) {
+        if (scenario === "blank") return providerResponse(200, { choices: [{ message: { content: "   " }, finish_reason: "stop" }] });
+        return providerResponse(Number(scenario), { error: { message: "fail" } });
+      }
+      return chatAnswer();
+    };
+    try {
+      const req = request();
+      req.body.answerProvider = "deepseek";
+      const res = fakeResponse();
+      await answerHandler(req, res);
+      assert.equal(res.statusCode, 200, scenario);
+      assert.equal(res.body.provider, "harbor", scenario);
+      if (scenario === "missing-key") {
+        assert.equal(res.body.warning, "DEEPSEEK_UNAVAILABLE");
+        assert.ok(urls.every((url) => !url.includes("deepseek.com")));
+      }
+    } finally { restore(); }
+  }
+});

@@ -1,6 +1,6 @@
 "use strict";
 
-/* Parser bersifat read-only terhadap DOM soal; pengisian input Google Forms hanya boleh dilakukan modul pengisian bila diaktifkan manual oleh pengguna. */
+/* Parser bersifat read-only terhadap DOM soal; pengisian input (Google Forms maupun HEBAT) hanya dilakukan modul pengisian bila diaktifkan manual oleh pengguna. */
 (function initParser(global) {
   const SELECTORS = {
     questionBlocks: '[role="listitem"]',
@@ -19,6 +19,9 @@
   };
   // Selaras dengan MAX_QUESTION_IMAGES di lib/constants.js (5 opsi bergambar + 1 gambar soal).
   const MAX_GOOGLE_IMAGES = 6;
+  // HEBAT memakai batas yang sama dengan server (sebelumnya 4, sehingga opsi bergambar terakhir terpotong).
+  const MAX_HEBAT_IMAGES = 6;
+  const HINT_SELECTOR = "[data-form-helper-hint]";
   const OPTION_SELECTOR = '[role="radio"], [role="checkbox"], [role="option"]';
   const PLACEHOLDER_OPTION = /^(select|choose|pilih)(\b|$)/i;
   const IMAGE_TYPES = new Set(["image/png", "image/jpeg", "image/webp", "image/gif"]);
@@ -118,10 +121,7 @@
   // optionElements sejajar dengan question.options (indeks ke-i = kunci huruf ke-i).
   function analyzeQuestion(block) {
     if (!block || !block.querySelector) return null;
-    if (block.matches(".que")) {
-      const question = parseHebatQuestion(block);
-      return question ? { question, optionElements: [] } : null;
-    }
+    if (block.matches(".que")) return analyzeHebatQuestion(block);
     const heading = block.querySelector(SELECTORS.heading);
     const headingText = textOf(heading);
     const questionImages = imagesIn(block);
@@ -226,6 +226,20 @@
       || input.parentElement;
   }
 
+  // Teks elemen tanpa label kecil "90% / DB" yang disisipkan mode Langsung Jawab (agar tidak terbaca sebagai teks opsi).
+  function textWithoutHints(element) {
+    if (!element) return "";
+    if (!element.querySelector || !element.querySelector(HINT_SELECTOR)) return element.textContent || "";
+    const clone = element.cloneNode(true);
+    for (const hint of clone.querySelectorAll(HINT_SELECTOR)) hint.remove();
+    return clone.textContent || "";
+  }
+
+  function moodleOptionImage(input) {
+    const label = moodleInputLabel(input);
+    return label?.querySelector("img") || null;
+  }
+
   function moodleOption(input, index) {
     const label = moodleInputLabel(input);
     if (!label) return null;
@@ -233,11 +247,30 @@
     const image = label.querySelector("img");
     const imgUrl = image ? (image.currentSrc || image.src || image.getAttribute("data-src") || "") : "";
     const optionImage = imgUrl ? { url: imgUrl, mimeType: "image/jpeg", base64: null } : null;
-    const text = global.FormHelperUtils.cleanText(labelText.textContent);
+    const text = global.FormHelperUtils.cleanText(textWithoutHints(labelText));
     return { key: String.fromCharCode(65 + index), text, image: optionImage, isOther: false };
   }
 
+  // Opsi beserta elemen input-nya (sejajar, setelah opsi kosong disaring) agar modul pengisian HEBAT
+  // memakai urutan yang sama persis dengan huruf kunci yang dikirim ke API.
+  function moodleOptionSet(inputs) {
+    const options = [];
+    const elements = [];
+    for (const input of inputs) {
+      const option = moodleOption(input, options.length);
+      if (!option || (!option.text && !option.image)) continue;
+      options.push(option);
+      elements.push(input);
+    }
+    return { options, elements };
+  }
+
   function parseHebatQuestion(block) {
+    const analyzed = analyzeHebatQuestion(block);
+    return analyzed ? analyzed.question : null;
+  }
+
+  function analyzeHebatQuestion(block) {
     const qtext = block.querySelector(".qtext");
     if (!qtext) return null;
     const text = global.FormHelperUtils.cleanText(qtext.textContent) || "Soal bergambar tanpa teks.";
@@ -245,23 +278,27 @@
       url: img.currentSrc || img.src || img.getAttribute("data-src") || "",
       mimeType: "image/jpeg",
       base64: null
-    })).filter((image) => image.url).slice(0, 4);
+    })).filter((image) => image.url).slice(0, MAX_HEBAT_IMAGES);
     const allQuestionImages = qtext.querySelectorAll("img").length;
     const radioInputs = [...block.querySelectorAll('.answer input[type="radio"]')];
     const checkboxInputs = [...block.querySelectorAll('.answer input[type="checkbox"]')];
     let type;
     let options = [];
+    let optionElements = [];
     let scale = null;
     if (checkboxInputs.length) {
       type = "checkbox";
-      options = checkboxInputs.map(moodleOption).filter((option) => option && (option.text || option.image));
+      ({ options, elements: optionElements } = moodleOptionSet(checkboxInputs));
     } else if (radioInputs.length) {
       type = "multiple_choice";
-      options = radioInputs.map(moodleOption).filter((option) => option && (option.text || option.image));
+      ({ options, elements: optionElements } = moodleOptionSet(radioInputs));
     } else if (block.querySelector(".answer select")) {
       type = "dropdown";
       const select = block.querySelector(".answer select");
-      options = [...select.options].filter((option) => option.value !== "").map((option, index) => ({
+      // Placeholder Moodle "Choose..."/"Pilih..." bernilai "" (gapselect) atau "0" (match); keduanya bukan pilihan.
+      optionElements = [...select.options].filter((option) => option.value !== ""
+        && !PLACEHOLDER_OPTION.test(global.FormHelperUtils.cleanText(option.textContent)));
+      options = optionElements.map((option, index) => ({
         key: String.fromCharCode(65 + index), text: global.FormHelperUtils.cleanText(option.textContent), image: null, isOther: false
       }));
     } else if (block.querySelector(".answer textarea, .answer [contenteditable=\"true\"], .answer .editor_atto_content, .answer .qtype_essay_response")
@@ -275,8 +312,8 @@
     }
     if (["multiple_choice", "checkbox", "dropdown"].includes(type) && !options.length) return null;
     const optionImages = options.filter((option) => option.image).length;
-    const allowedQuestionImages = questionImages.slice(0, 4);
-    const optionBudget = Math.max(0, 4 - allowedQuestionImages.length);
+    const allowedQuestionImages = questionImages.slice(0, MAX_HEBAT_IMAGES);
+    const optionBudget = Math.max(0, MAX_HEBAT_IMAGES - allowedQuestionImages.length);
     let usedOptionImages = 0;
     options = options.map((option) => {
       if (!option.image) return option;
@@ -284,16 +321,19 @@
       return { ...option, image: null };
     });
     return {
-      id: block.id || "",
-      type,
-      text,
-      required: block.classList.contains("required") || Boolean(block.querySelector('[aria-required="true"]')),
-      options,
-      scale,
-      rows: null,
-      columns: null,
-      images: allowedQuestionImages,
-      imagesTruncated: allQuestionImages > allowedQuestionImages.length || optionImages > optionBudget
+      question: {
+        id: block.id || "",
+        type,
+        text,
+        required: block.classList.contains("required") || Boolean(block.querySelector('[aria-required="true"]')),
+        options,
+        scale,
+        rows: null,
+        columns: null,
+        images: allowedQuestionImages,
+        imagesTruncated: allQuestionImages > allowedQuestionImages.length || optionImages > optionBudget
+      },
+      optionElements
     };
   }
 
@@ -389,75 +429,185 @@
     return "";
   }
 
-  async function fetchImageFallback(img, maxBytes) {
+  function base64ToBytes(base64) {
+    const binary = atob(base64);
+    const bytes = new Uint8Array(binary.length);
+    for (let index = 0; index < binary.length; index += 1) bytes[index] = binary.charCodeAt(index);
+    return bytes;
+  }
+
+  // Mengubah blob gambar menjadi { mimeType, base64 } dalam batas ukuran: utamakan decode + kompres lewat canvas
+  // (memperkecil gambar besar), lalu byte mentah bila masih muat, terakhir SVG yang dirender ke canvas.
+  async function blobToCaptured(blob, maxBytes, pathname = "") {
+    if (!blob) return null;
+    if (typeof createImageBitmap === "function" && typeof document !== "undefined") {
+      try {
+        const bitmap = await createImageBitmap(blob);
+        const canvas = document.createElement("canvas");
+        const ratio = Math.min(1, 1600 / Math.max(bitmap.width || 1, bitmap.height || 1));
+        canvas.width = Math.max(16, Math.round(bitmap.width * ratio));
+        canvas.height = Math.max(16, Math.round(bitmap.height * ratio));
+        const ctx = canvas.getContext("2d", { alpha: false });
+        if (ctx) {
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+          bitmap.close?.();
+          for (const quality of [0.88, 0.72, 0.55]) {
+            const base64 = canvas.toDataURL("image/jpeg", quality).split(",")[1] || "";
+            if (base64 && base64.length <= maxBytes) return { mimeType: "image/jpeg", base64, url: null };
+          }
+        }
+      } catch {
+        // Lanjut ke byte mentah.
+      }
+    }
+    try {
+      const bytes = new Uint8Array(await blob.arrayBuffer());
+      const mimeType = sniffImageMime(bytes) || (IMAGE_TYPES.has(blob.type) ? blob.type : "");
+      if (mimeType && bytes.length > 0 && bytes.length <= 2 * 1024 * 1024) {
+        const base64 = bytesToBase64(bytes);
+        if (base64.length <= maxBytes) return { mimeType, base64, url: null };
+      }
+    } catch {
+      // Lanjut ke SVG.
+    }
+    const isSvg = blob.type === "image/svg+xml" || pathname.toLowerCase().endsWith(".svg");
+    if (isSvg && typeof Image === "function" && typeof URL.createObjectURL === "function") {
+      const objUrl = URL.createObjectURL(blob);
+      try {
+        const svgImg = new Image();
+        await new Promise((resolve) => {
+          svgImg.onload = resolve;
+          svgImg.onerror = resolve;
+          setTimeout(resolve, 3000);
+          svgImg.src = objUrl;
+        });
+        const captured = encodeCanvasWithBudget(svgImg, maxBytes);
+        if (captured) return captured;
+      } finally {
+        URL.revokeObjectURL(objUrl);
+      }
+    }
+    return null;
+  }
+
+  // Firefox: `fetch` biasa di content script berjalan dengan principal ekstensi, sehingga permintaan ke
+  // pluginfile.php Moodle bisa diperlakukan lintas-origin (CORS gagal / cookie sesi tidak terkirim).
+  // `content.fetch` (khusus Firefox) mengirim permintaan sebagai halaman itu sendiri. Opsi tidak diteruskan
+  // karena objek dari content script tidak boleh dibaca kode halaman; default-nya sudah membawa cookie same-origin.
+  function pageContextFetch() {
+    try {
+      // eslint-disable-next-line no-undef
+      if (typeof content !== "undefined" && content && typeof content.fetch === "function") return (url) => content.fetch(url);
+    } catch {
+      // Bukan Firefox.
+    }
+    return null;
+  }
+
+  async function fetchAsCaptured(fetcher, url, maxBytes, pathname) {
+    try {
+      const res = await fetcher(url);
+      if (!res || !res.ok) return null;
+      return await blobToCaptured(await res.blob(), maxBytes, pathname);
+    } catch {
+      return null;
+    }
+  }
+
+  // Lapis terakhir di perangkat: background mengunduh gambar memakai izin host (cookie sesi ikut terkirim),
+  // bebas dari CORS/CSP halaman. Hanya untuk host yang diizinkan background (HEBAT dan CDN gambar Google).
+  async function backgroundCapture(url, maxBytes) {
+    const send = global.FormHelperUtils && global.FormHelperUtils.sendMessage;
+    if (typeof send !== "function") return null;
+    let response = null;
+    try {
+      response = await Promise.race([
+        Promise.resolve(send({ type: "FETCH_IMAGE", url })),
+        new Promise((resolve) => setTimeout(() => resolve(null), 10_000))
+      ]);
+    } catch {
+      return null;
+    }
+    if (!response || response.ok !== true || !response.base64 || !IMAGE_TYPES.has(response.mimeType)) return null;
+    if (response.base64.length <= maxBytes) return { mimeType: response.mimeType, base64: response.base64, url: null };
+    // Terlalu besar: perkecil lewat canvas.
+    try {
+      const blob = new Blob([base64ToBytes(response.base64)], { type: response.mimeType });
+      return await blobToCaptured(blob, maxBytes);
+    } catch {
+      return null;
+    }
+  }
+
+  async function fetchImageFallback(img, maxBytes, { background = false } = {}) {
     const rawSrc = img?.currentSrc || img?.src || img?.getAttribute?.("data-src") || "";
     if (!rawSrc) return null;
     let parsedUrl;
     try { parsedUrl = new URL(rawSrc, location.href); } catch { return null; }
-    const sameOrigin = parsedUrl.origin === location.origin || parsedUrl.protocol === "data:" || parsedUrl.protocol === "blob:";
+    const href = parsedUrl.href;
+    const pathname = parsedUrl.pathname;
+    const inline = parsedUrl.protocol === "data:" || parsedUrl.protocol === "blob:";
+    const sameOrigin = parsedUrl.origin === location.origin || inline;
     // CDN gambar Google mengizinkan origin docs.google.com lewat CORS, jadi gambar form yang di-host di sana
-    // dapat dibaca langsung dari halaman tanpa izin host tambahan. Tidak berlaku untuk HEBAT.
+    // dapat dibaca langsung dari halaman tanpa izin host tambahan.
     const googleCdn = location.hostname === "docs.google.com"
       && /(^|\.)(googleusercontent\.com|ggpht\.com|gstatic\.com)$/i.test(parsedUrl.hostname);
-    if ((sameOrigin || googleCdn) && typeof fetch === "function") {
-      try {
-        const res = await fetch(parsedUrl.href, { credentials: googleCdn ? "omit" : "include" });
-        if (res.ok) {
-          const blob = await res.blob();
-          if (typeof createImageBitmap === "function" && typeof document !== "undefined") {
-            try {
-              const bitmap = await createImageBitmap(blob);
-              const pseudoImg = { naturalWidth: bitmap.width, naturalHeight: bitmap.height, width: bitmap.width, height: bitmap.height };
-              const canvas = document.createElement("canvas");
-              const ratio = Math.min(1, 1600 / Math.max(bitmap.width || 1, bitmap.height || 1));
-              canvas.width = Math.max(16, Math.round(bitmap.width * ratio));
-              canvas.height = Math.max(16, Math.round(bitmap.height * ratio));
-              const ctx = canvas.getContext("2d", { alpha: false });
-              if (ctx) {
-                ctx.fillStyle = "#ffffff";
-                ctx.fillRect(0, 0, canvas.width, canvas.height);
-                ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
-                bitmap.close?.();
-                const jpgUrl = canvas.toDataURL("image/jpeg", 0.88);
-                const base64 = jpgUrl.split(",")[1] || "";
-                if (base64 && base64.length <= maxBytes) return { mimeType: "image/jpeg", base64, url: null };
-              }
-              void pseudoImg;
-            } catch {
-              // Fall back to raw bytes
-            }
-          }
-          const bytes = new Uint8Array(await blob.arrayBuffer());
-          const mimeType = sniffImageMime(bytes) || (IMAGE_TYPES.has(blob.type) ? blob.type : "");
-          if (mimeType && bytes.length > 0 && bytes.length <= 2 * 1024 * 1024) {
-            const base64 = bytesToBase64(bytes);
-            if (base64.length <= maxBytes) return { mimeType, base64, url: null };
-          }
-          const isSvg = blob.type === "image/svg+xml" || parsedUrl.pathname.toLowerCase().endsWith(".svg");
-          if (isSvg && typeof Image === "function" && typeof URL.createObjectURL === "function") {
-            const objUrl = URL.createObjectURL(blob);
-            try {
-              const svgImg = new Image();
-              await new Promise((resolve) => {
-                svgImg.onload = resolve;
-                svgImg.onerror = resolve;
-                svgImg.src = objUrl;
-              });
-              const captured = encodeCanvasWithBudget(svgImg, maxBytes);
-              if (captured) return captured;
-            } finally {
-              URL.revokeObjectURL(objUrl);
-            }
-          }
-        }
-      } catch {
-        // Fall through
-      }
+    const plainFetch = typeof fetch === "function" ? fetch : null;
+    const attempts = [];
+    if (sameOrigin) {
+      const pageFetch = !inline ? pageContextFetch() : null;
+      if (pageFetch) attempts.push(pageFetch);
+      if (plainFetch) attempts.push((url) => plainFetch(url, { credentials: "include" }));
+    } else if (googleCdn && plainFetch) {
+      attempts.push((url) => plainFetch(url, { credentials: "omit" }));
+    } else if (parsedUrl.protocol === "https:" && plainFetch) {
+      // Gambar eksternal (mis. imgur/Drive) yang mengizinkan CORS dapat dibaca langsung.
+      attempts.push((url) => plainFetch(url, { mode: "cors", credentials: "omit" }));
+    }
+    for (const attempt of attempts) {
+      const captured = await fetchAsCaptured(attempt, href, maxBytes, pathname);
+      if (captured) return captured;
+    }
+    if (background && parsedUrl.protocol === "https:") {
+      const captured = await backgroundCapture(href, maxBytes);
+      if (captured) return captured;
     }
     if (parsedUrl.protocol === "https:" && parsedUrl.origin !== location.origin) {
-      return { mimeType: "image/jpeg", base64: null, url: parsedUrl.href };
+      return { mimeType: "image/jpeg", base64: null, url: href };
     }
     return null;
+  }
+
+  // Gambar lazy (loading="lazy") di luar layar belum dimuat browser sehingga canvas kosong; minta browser memuatnya
+  // sekarang. Hanya atribut pemuatan yang berubah, isi soal dan jawaban tidak disentuh.
+  async function ensureImageLoaded(img, timeoutMs = 3000) {
+    if (!img) return;
+    if (!(img.complete && img.naturalWidth > 0)) {
+      try { if (img.getAttribute("loading") === "lazy" || img.loading === "lazy") img.loading = "eager"; } catch { /* abaikan */ }
+    }
+    await waitForImageReady(img, timeoutMs);
+  }
+
+  const HEBAT_IMAGE_TOTAL_BUDGET = 1_800_000;
+  const HEBAT_IMAGE_MIN_REMAINING = 150_000;
+
+  // Urutan HEBAT: (1) salin <img> yang sudah dirender lewat canvas; (2) unduh ulang dari halaman
+  // (Firefox: content.fetch, lalu fetch ber-cookie); (3) background dengan izin host HEBAT; (4) gambar
+  // eksternal dikirim sebagai URL agar diambil server. Mengembalikan null bila semua gagal.
+  async function captureHebatImage(img, budget) {
+    if (!img) return null;
+    const remaining = HEBAT_IMAGE_TOTAL_BUDGET - budget.used;
+    if (remaining < HEBAT_IMAGE_MIN_REMAINING) return null;
+    await ensureImageLoaded(img);
+    const captured = captureRenderedImage(img, remaining) || await fetchImageFallback(img, remaining, { background: true });
+    if (!captured) return null;
+    if (captured.base64) {
+      if (budget.used + captured.base64.length > HEBAT_IMAGE_TOTAL_BUDGET) return null;
+      budget.used += captured.base64.length;
+    }
+    return captured;
   }
 
   function prepareHebatQuestion(block, question) {
@@ -465,7 +615,7 @@
     const qtextImages = [...block.querySelector(".qtext").querySelectorAll("img")];
     let truncated = question.imagesTruncated;
     let totalImageBytes = 0;
-    const maxTotalBase64 = 1_800_000;
+    const maxTotalBase64 = HEBAT_IMAGE_TOTAL_BUDGET;
     for (const img of qtextImages.slice(0, question.images.length)) {
       const remaining = Math.max(200_000, maxTotalBase64 - totalImageBytes);
       const captured = captureRenderedImage(img, remaining);
@@ -474,15 +624,10 @@
         totalImageBytes += captured.base64.length;
       } else truncated = true;
     }
-    const inputImages = [...block.querySelectorAll('.answer input[type="radio"], .answer input[type="checkbox"]')]
-      .map((input) => {
-        const label = moodleInputLabel(input);
-        return label?.querySelector("img") || null;
-      });
-    prepared.options = question.options.map((option) => {
+    const { optionElements } = analyzeHebatQuestion(block) || { optionElements: [] };
+    prepared.options = question.options.map((option, index) => {
       if (!option.image) return option;
-      const optionIndex = option.key.charCodeAt(0) - 65;
-      const img = inputImages[optionIndex];
+      const img = optionElements[index] ? moodleOptionImage(optionElements[index]) : null;
       const remaining = Math.max(200_000, maxTotalBase64 - totalImageBytes);
       const captured = captureRenderedImage(img, remaining);
       if (!captured || totalImageBytes + captured.base64.length > maxTotalBase64) { truncated = true; return { ...option, image: null }; }
@@ -494,47 +639,27 @@
   }
 
   async function prepareHebatQuestionAsync(block, question) {
-    const prepared = { ...question, images: [], options: question.options.map((option) => ({ ...option, image: null })) };
-    const qtextImages = [...block.querySelector(".qtext").querySelectorAll("img")];
+    const prepared = { ...question, images: [], options: [] };
+    const qtextImages = [...block.querySelector(".qtext").querySelectorAll("img")]
+      .filter((img) => img.currentSrc || img.src || img.getAttribute("data-src"));
     let truncated = question.imagesTruncated;
-    let totalImageBytes = 0;
-    const maxTotalBase64 = 1_800_000;
+    const budget = { used: 0 };
     for (const img of qtextImages.slice(0, question.images.length)) {
-      await waitForImageReady(img);
-      const remaining = Math.max(200_000, maxTotalBase64 - totalImageBytes);
-      let captured = captureRenderedImage(img, remaining);
-      if (!captured) captured = await fetchImageFallback(img, remaining);
-      if (captured && (!captured.base64 || totalImageBytes + captured.base64.length <= maxTotalBase64)) {
-        prepared.images.push(captured);
-        if (captured.base64) totalImageBytes += captured.base64.length;
-      } else {
-        truncated = true;
-      }
+      const captured = await captureHebatImage(img, budget);
+      if (captured) prepared.images.push(captured);
+      else truncated = true;
     }
-    const inputImages = [...block.querySelectorAll('.answer input[type="radio"], .answer input[type="checkbox"]')]
-      .map((input) => {
-        const label = moodleInputLabel(input);
-        return label?.querySelector("img") || null;
-      });
-    prepared.options = [];
-    for (const option of question.options) {
+    const { optionElements } = analyzeHebatQuestion(block) || { optionElements: [] };
+    for (let index = 0; index < question.options.length; index += 1) {
+      const option = question.options[index];
       if (!option.image) {
         prepared.options.push(option);
         continue;
       }
-      const optionIndex = option.key.charCodeAt(0) - 65;
-      const img = inputImages[optionIndex];
-      await waitForImageReady(img);
-      const remaining = Math.max(200_000, maxTotalBase64 - totalImageBytes);
-      let captured = captureRenderedImage(img, remaining);
-      if (!captured) captured = await fetchImageFallback(img, remaining);
-      if (!captured || (captured.base64 && totalImageBytes + captured.base64.length > maxTotalBase64)) {
-        truncated = true;
-        prepared.options.push({ ...option, image: null });
-        continue;
-      }
-      if (captured.base64) totalImageBytes += captured.base64.length;
-      prepared.options.push({ ...option, image: captured });
+      const img = optionElements[index] ? moodleOptionImage(optionElements[index]) : null;
+      const captured = await captureHebatImage(img, budget);
+      if (!captured) truncated = true;
+      prepared.options.push({ ...option, image: captured || null });
     }
     prepared.imagesTruncated = truncated;
     return prepared;

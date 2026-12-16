@@ -238,14 +238,80 @@ test("fill: kisi pilihan ganda dicocokkan per baris dan kolom", async () => {
   } finally { await env.close(); }
 });
 
-test("fill: menolak HEBAT/Moodle dan host selain Google Forms", async () => {
-  const hebat = boot('<form id="responseform"><div class="que" id="q"><div class="qtext">Soal?</div><div class="answer"><input type="radio" id="a0" name="a"><label for="a0">Ya</label></div></div></form>',
-    { url: "https://hebat.elearning.unair.ac.id/mod/quiz/attempt.php?attempt=1" });
+// Markup Moodle 4.x asli (lihat HEBAT.md): radio berlabel aria-labelledby + div data-region="answer-label",
+// serta radio tersembunyi "Clear my choice" di luar .answer.
+const HEBAT_URL = "https://hebat.elearning.unair.ac.id/mod/quiz/attempt.php?attempt=1";
+const moodleRadios = (labels, { type = "radio", id = "q1" } = {}) => `
+  <form id="responseform"><div id="${id}" class="que multichoice deferredfeedback notyetanswered">
+    <div class="content"><div class="formulation clearfix">
+      <div class="qtext"><div class="clearfix">Soal Moodle?</div></div>
+      <fieldset class="ablock"><div class="answer">${labels.map((label, index) => `
+        <div class="r${index % 2}"><input type="${type}" name="${id}_answer${type === "checkbox" ? index : ""}" value="${index}" id="${id}_answer${index}" aria-labelledby="${id}_answer${index}_label">
+          <div class="d-flex w-auto" id="${id}_answer${index}_label" data-region="answer-label"><span class="answernumber">${String.fromCharCode(97 + index)}. </span><div class="flex-fill ms-1">${label}</div></div>
+        </div>`).join("")}
+      </div>
+      <div id="${id}_clearchoice" class="qtype_multichoice_clearchoice visually-hidden"><input type="radio" name="${id}_answer" id="${id}_answer-1" value="-1" checked="checked"></div>
+      </fieldset>
+    </div></div>
+  </div></form>
+  <input type="submit" id="mod_quiz-next-nav" value="Next page">`;
+
+test("fill HEBAT: pilihan ganda Moodle memilih radio sesuai huruf dan memicu event change", async () => {
+  const env = boot(moodleRadios(["Serikat", "Kesatuan", "Federasi"]), { url: HEBAT_URL });
   try {
-    const out = await global.FormHelperFill.fillAnswer(hebat.document.getElementById("q"), { keys: ["A"], texts: ["Ya"] });
+    let changes = 0;
+    env.document.getElementById("responseform").addEventListener("change", () => { changes += 1; });
+    const out = await global.FormHelperFill.fillAnswer(env.document.getElementById("q1"), { keys: ["B"], texts: ["Kesatuan"] });
+    assert.equal(out.ok, true, out.message);
+    assert.deepEqual([0, 1, 2].map((index) => env.document.getElementById(`q1_answer${index}`).checked), [false, true, false]);
+    assert.equal(env.document.getElementById("q1_answer-1").checked, false, "radio 'Clear my choice' ikut lepas secara alami");
+    assert.ok(changes >= 1, "event change terkirim untuk autosave Moodle");
+    assert.ok(out.anchor && out.anchor.closest('[data-region="answer-label"]'), "label kecil ditaruh di label jawaban terpilih");
+  } finally { await env.close(); }
+});
+
+test("fill HEBAT: checkbox, dropdown tunggal, isian angka, dan esai (textarea + Atto)", async () => {
+  const env = boot(`${moodleRadios(["A1", "B1", "C1"], { type: "checkbox", id: "qc" })}
+    <div class="que gapselect" id="qd"><div class="qtext">Pilih</div><div class="answer"><select><option value="">Pilih...</option><option value="1">Satu</option><option value="2">Dua</option></select></div></div>
+    <div class="que numerical" id="qn"><div class="qtext">Hitung</div><div class="answer"><input type="number"></div></div>
+    <div class="que essay" id="qe"><div class="qtext">Jelaskan</div><div class="answer"><div class="editor_atto"><div class="editor_atto_content" contenteditable="true"></div></div><textarea hidden></textarea></div></div>`,
+  { url: HEBAT_URL });
+  try {
+    const doc = env.document;
+    doc.getElementById("qc_answer0").checked = true;
+    let out = await global.FormHelperFill.fillAnswer(doc.getElementById("qc"), { keys: ["B", "C"], texts: [] });
+    assert.equal(out.ok, true, out.message);
+    assert.deepEqual([0, 1, 2].map((index) => doc.getElementById(`qc_answer${index}`).checked), [false, true, true], "himpunan persis");
+    out = await global.FormHelperFill.fillAnswer(doc.getElementById("qd"), { keys: ["B"], texts: ["Dua"] });
+    assert.equal(out.ok, true, out.message);
+    assert.equal(doc.querySelector("#qd select").value, "2");
+    out = await global.FormHelperFill.fillAnswer(doc.getElementById("qn"), { keys: [], texts: ["v = 12,5 m/s"] });
+    assert.equal(out.ok, true, out.message);
+    assert.equal(doc.querySelector("#qn input").value, "12.5");
+    out = await global.FormHelperFill.fillAnswer(doc.getElementById("qe"), { keys: [], texts: ["Paragraf satu.\n\nParagraf <dua>."] });
+    assert.equal(out.ok, true, out.message);
+    assert.equal(doc.querySelectorAll("#qe .editor_atto_content p").length, 2);
+    assert.match(doc.querySelector("#qe textarea").value, /<p>Paragraf &lt;dua&gt;\.<\/p>/);
+  } finally { await env.close(); }
+});
+
+test("fill HEBAT: soal terkunci tidak diubah dan blok Moodle di luar HEBAT ditolak", async () => {
+  const env = boot(moodleRadios(["Ya", "Tidak"]), { url: HEBAT_URL });
+  try {
+    for (const input of env.document.querySelectorAll(".answer input")) input.disabled = true;
+    const out = await global.FormHelperFill.fillAnswer(env.document.getElementById("q1"), { keys: ["B"], texts: ["Tidak"] });
     assert.equal(out.ok, false);
-    assert.equal(hebat.document.getElementById("a0").checked, false, "HEBAT tidak boleh diubah");
-  } finally { await hebat.close(); }
+    assert.equal(env.document.getElementById("q1_answer1").checked, false);
+  } finally { await env.close(); }
+  const elsewhere = boot(moodleRadios(["Ya", "Tidak"]), { url: "https://moodle.example.ac.id/mod/quiz/attempt.php" });
+  try {
+    const out = await global.FormHelperFill.fillAnswer(elsewhere.document.getElementById("q1"), { keys: ["A"], texts: ["Ya"] });
+    assert.equal(out.ok, false);
+    assert.equal(elsewhere.document.getElementById("q1_answer0").checked, false);
+  } finally { await elsewhere.close(); }
+});
+
+test("fill: menolak blok Google di host selain Google Forms", async () => {
   const other = boot(radios(["Ya", "Tidak"]), { url: "https://example.com/forms/x/viewform" });
   try {
     const out = await global.FormHelperFill.fillAnswer(other.document.getElementById("q"), { keys: ["A"], texts: ["Ya"] });
@@ -334,22 +400,50 @@ test("integrasi: mematikan Isi langsung berlaku segera pada tombol Isi ke form d
   } finally { await env.close(); }
 });
 
-test("integrasi: pemberitahuan 'Masih memproses…' hilang sendiri 2 detik setelah muncul saat Isi langsung aktif", async () => {
-  const env = boot(radios(["H2O", "CO2"]), { store: { directFill: true }, answer: null, hang: true });
+test("integrasi: saat memproses hanya indikator kecil + tombol × di kiri ✦ (tanpa panel 'Masih memproses'); × membatalkan", async () => {
+  const env = boot(radios(["H2O", "CO2"]), { answer: null, hang: true });
   try {
     env.start();
     await ask(env);
-    assert.ok(await waitFor(() => env.document.querySelector(".fh-answer-host"), 9500), "pemberitahuan muncul setelah 8 detik");
-    assert.match(env.document.querySelector(".fh-answer-host").testShadowRoot.textContent, /Masih memproses/);
-    assert.ok(await waitFor(() => !env.document.querySelector(".fh-answer-host"), 3000), "pemberitahuan hilang sekitar 2 detik kemudian");
+    const root = env.document.querySelector(".fh-question-host").testShadowRoot;
+    assert.ok(await waitFor(() => root.querySelector(".busy.on")), "indikator proses tampil");
+    assert.equal(root.querySelector("button").textContent, "✦", "tombol ✦ tetap tombol pertama dan tidak berubah");
+    assert.equal(root.querySelector(".busy").parentElement.className, "star", "indikator menempel di samping ✦");
+    assert.match(root.querySelector("style").textContent, /\.busy \{ position: absolute; right: 100%/, "indikator di kiri ✦ tanpa menggeser ✦");
+    await new Promise((resolve) => setTimeout(resolve, 8500));
+    assert.equal(env.document.querySelector(".fh-answer-host"), null, "tidak ada panel 'Masih memproses…'");
+    root.querySelector(".busy button.cancel").click();
+    assert.ok(await waitFor(() => !root.querySelector(".busy.on")), "× membatalkan dan indikator hilang");
+    assert.ok(env.requests.some((message) => message.type === "CANCEL"));
   } finally { await env.close(); }
 });
 
-test("integrasi: di HEBAT tidak pernah mengisi walau directFill tersimpan true", async () => {
+test("shortcut Alt+Shift+H / Alt+Shift+D langsung mengganti model dan menampilkan notifikasi kecil di kiri bawah", async () => {
+  for (const url of [undefined, HEBAT_URL]) {
+    const env = boot(url ? moodleRadios(["Ya", "Tidak"]) : radios(["Ya", "Tidak"]), url ? { url } : {});
+    try {
+      env.start();
+      await waitFor(() => env.document.querySelector(".fh-question-host"));
+      const press = (code, key) => env.document.body.dispatchEvent(new env.dom.window.KeyboardEvent("keydown", { code, key, altKey: true, shiftKey: true, bubbles: true }));
+      const toast = () => env.document.getElementById("fh-model-toast-host")?.testShadowRoot.querySelector(".toast");
+      press("KeyH", "H");
+      assert.ok(await waitFor(() => env.settings.answerProvider === "harbor" && env.settings.harborModel === "claude-haiku-5.5"), `Haiku (${url || "Google"})`);
+      assert.ok(await waitFor(() => toast() && !toast().hidden));
+      assert.equal(toast().textContent, "✓Claude Haiku 5.5");
+      assert.match(env.document.getElementById("fh-model-toast-host").testShadowRoot.querySelector("style").textContent, /left: 12px; bottom: 12px/);
+      press("KeyD", "D");
+      assert.ok(await waitFor(() => env.settings.answerProvider === "deepseek" && env.settings.deepseekModel === "deepseek-flash"), `DeepSeek (${url || "Google"})`);
+      assert.ok(await waitFor(() => toast().textContent === "✓DeepSeek V4.1 Flash"));
+      assert.equal(env.settings.harborModel, "claude-haiku-5.5", "pengaturan lain tidak disentuh");
+    } finally { await env.close(); }
+  }
+});
+
+test("integrasi: di HEBAT tidak mengisi bila Langsung Jawab mati, walau Isi langsung Google aktif", async () => {
   const html = '<form id="responseform"><div class="que multichoice" id="q1"><div class="qtext">Soal?</div><div class="answer"><div class="r0"><input type="radio" id="a0" name="a"><label for="a0">Ya</label></div><div class="r1"><input type="radio" id="a1" name="a"><label for="a1">Tidak</label></div></div></div></form>';
   const env = boot(html, {
-    url: "https://hebat.elearning.unair.ac.id/mod/quiz/attempt.php?attempt=1",
-    store: { directFill: true }, answer: { keys: ["B"], texts: ["Tidak"], display: "B. Tidak", rows: null }
+    url: HEBAT_URL,
+    store: { directFill: true, hebatDirectAnswer: false }, answer: { keys: ["B"], texts: ["Tidak"], display: "B. Tidak", rows: null }
   });
   try {
     let fillCalls = 0;
@@ -365,6 +459,58 @@ test("integrasi: di HEBAT tidak pernah mengisi walau directFill tersimpan true",
   } finally { await env.close(); }
 });
 
+test("integrasi: Langsung Jawab HEBAT memilih jawaban tanpa panel/pembahasan, hanya label skor kecil", async () => {
+  const env = boot(moodleRadios(["Serikat", "Kesatuan", "Federasi"]), {
+    url: HEBAT_URL,
+    store: { hebatDirectAnswer: true, pembahasanMode: true },
+    answer: { keys: ["B"], texts: ["Kesatuan"], display: "B. Kesatuan", rows: null },
+    dbComparison: { status: "match", dbName: "Pengetahuan" }
+  });
+  try {
+    let nextClicks = 0;
+    env.document.getElementById("mod_quiz-next-nav").addEventListener("click", () => { nextClicks += 1; });
+    const before = JSON.stringify(global.FormHelperParser.parseQuestion(env.document.getElementById("q1")));
+    env.start();
+    await ask(env);
+    assert.ok(await waitFor(() => hintOf(env)), "label kecil tampil");
+    assert.equal(hintOf(env).textContent, "90% / DB");
+    assert.ok(hintOf(env).closest("#q1_answer1_label"), "label berada di samping jawaban terpilih");
+    assert.equal(env.document.getElementById("q1_answer1").checked, true);
+    assert.equal(env.document.querySelector(".fh-answer-host"), null, "tidak ada panel saran/pembahasan");
+    assert.equal(nextClicks, 0, "Next page tidak pernah ditekan");
+    const request = env.requests.find((message) => message.type === "ANSWER");
+    assert.equal(request.payload.pembahasanMode, false, "pembahasan tidak diminta saat Langsung Jawab");
+    assert.equal(JSON.stringify(global.FormHelperParser.parseQuestion(env.document.getElementById("q1"))), before, "label tidak terbaca sebagai teks opsi");
+  } finally { await env.close(); }
+});
+
+test("integrasi: Langsung Jawab HEBAT gagal -> panel dengan alasan dan tombol Isi jawaban", async () => {
+  const env = boot(moodleRadios(["Ya", "Tidak"]), {
+    url: HEBAT_URL, store: { hebatDirectAnswer: true }, answer: { keys: ["Z"], texts: [""], display: "Z", rows: null }
+  });
+  try {
+    env.start();
+    const panel = await askAndWait(env);
+    assert.ok(await waitFor(() => /tidak ditemukan/.test(panel.querySelector(".fillstatus")?.textContent || "")));
+    assert.ok([...panel.querySelectorAll("button")].some((b) => /Isi jawaban/.test(b.textContent)));
+  } finally { await env.close(); }
+});
+
+test("integrasi: provider DeepSeek dan thinking dikirim ke background", async () => {
+  const env = boot(radios(["H2O", "CO2"]), {
+    store: { answerProvider: "deepseek", deepseekModel: "deepseek-v4-pro", deepseekThinking: "high" },
+    answer: { keys: ["A"], texts: ["H2O"], display: "A. H2O", rows: null }
+  });
+  try {
+    env.start();
+    await askAndWait(env);
+    const request = env.requests.find((message) => message.type === "ANSWER");
+    assert.equal(request.payload.answerProvider, "deepseek");
+    assert.equal(request.payload.models.deepseek, "deepseek-v4-pro");
+    assert.equal(request.payload.deepseekThinking, "high");
+  } finally { await env.close(); }
+});
+
 test("menyimpan pengaturan dari HEBAT tidak me-reset directFill milik Google Forms", async () => {
   const html = '<form id="responseform"><div class="que multichoice" id="q1"><div class="qtext">Soal?</div><div class="answer"><div class="r0"><input type="radio" id="a0" name="a"><label for="a0">Ya</label></div></div></div></form>';
   const env = boot(html, { url: "https://hebat.elearning.unair.ac.id/mod/quiz/attempt.php?attempt=1", store: { directFill: true } });
@@ -376,8 +522,26 @@ test("menyimpan pengaturan dari HEBAT tidak me-reset directFill milik Google For
     env.document.dispatchEvent(new env.dom.window.KeyboardEvent("keydown", { altKey: true, shiftKey: true, code: "KeyO", key: "O", bubbles: true }));
     assert.ok(await waitFor(() => root.querySelector(".panel").hidden === false));
     assert.ok(await waitFor(() => root.querySelector("#directFillGroup").hidden === true), "opsi isi langsung disembunyikan di HEBAT");
+    assert.equal(root.querySelector("#hebatDirectGroup").hidden, false, "opsi Langsung Jawab tampil di HEBAT");
+    root.querySelector("#hebatDirectAnswer").checked = true;
     root.querySelector("#save").click();
     assert.ok(await waitFor(() => /tersimpan/i.test(root.querySelector("#status").textContent)));
     assert.equal(env.settings.directFill, true, "directFill dari Google Forms tidak boleh berubah");
+    assert.equal(env.settings.hebatDirectAnswer, true, "Langsung Jawab tersimpan");
+  } finally { await env.close(); }
+});
+
+test("menyimpan pengaturan dari Google Forms tidak me-reset Langsung Jawab HEBAT", async () => {
+  const env = boot(radios(["Ya", "Tidak"]), { store: { hebatDirectAnswer: true } });
+  try {
+    env.start();
+    assert.ok(await waitFor(() => env.document.getElementById("fh-settings-host")));
+    const root = env.document.getElementById("fh-settings-host").testShadowRoot;
+    root.querySelector(".panel").hidden = false;
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    root.querySelector("#hebatDirectAnswer").checked = false;
+    root.querySelector("#save").click();
+    assert.ok(await waitFor(() => /tersimpan/i.test(root.querySelector("#status").textContent)));
+    assert.equal(env.settings.hebatDirectAnswer, true);
   } finally { await env.close(); }
 });

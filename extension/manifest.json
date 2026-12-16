@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Form Helper",
-  "version": "0.2.0",
-  "description": "Saran jawaban untuk Google Forms dan HEBAT saat belajar.",
+  "version": "0.3.0",
+  "description": "Saran dan isi jawaban (opsional) untuk Google Forms dan HEBAT saat belajar.",
   "permissions": ["storage"],
   "host_permissions": [
     "https://docs.google.com/forms/*",
@@ -11,7 +11,8 @@
     "https://drive.usercontent.google.com/*",
     "https://*.googleusercontent.com/*",
     "https://*.ggpht.com/*",
-    "https://*.gstatic.com/*"
+    "https://*.gstatic.com/*",
+    "https://hebat.elearning.unair.ac.id/*"
   ],
   "optional_host_permissions": ["https://*/*"],
   "background": {

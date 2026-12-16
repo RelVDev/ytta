@@ -20,7 +20,18 @@
   ];
   const ANSWER_PROVIDERS = [
     ["harbor", "Harbor AI — model pilihan di atas"],
-    ["groq", "Groq — OpenAI GPT-OSS 120B (teks saja)"]
+    ["groq", "Groq — OpenAI GPT-OSS 120B (teks saja)"],
+    ["deepseek", "DeepSeek API — model DeepSeek pilihan"]
+  ];
+  // Model resmi DeepSeek API (api-docs.deepseek.com). Hanya Flash yang menerima gambar.
+  const DEEPSEEK_MODELS = [
+    ["deepseek-flash", "DeepSeek Flash (V4.1, bisa gambar)"],
+    ["deepseek-v4-pro", "DeepSeek V4 Pro (teks saja)"]
+  ];
+  const DEEPSEEK_THINKING = [
+    ["off", "Mati — paling cepat"],
+    ["low", "Rendah — seimbang (disarankan)"],
+    ["high", "Tinggi — paling teliti, lebih lambat"]
   ];
   const DB_OPTIONS = [
     ["fisika", "Fisika Dasar"],
@@ -39,6 +50,7 @@
   let cachedDbModeEnabled = false;
   let cachedDbSelected = DEFAULTS.dbSelected || "fisika";
   let cachedDirectFill = false;
+  let cachedHebatDirect = false;
   let cacheEpoch = 0;
   let toastTimer = null;
 
@@ -84,6 +96,64 @@
     toastTimer = setTimeout(() => { box.hidden = true; }, 1900);
   }
 
+  // Shortcut ganti model cepat. Hanya mengubah provider/model; pengaturan lain tidak disentuh.
+  const QUICK_MODELS = {
+    KeyH: { shortcut: "Alt+Shift+H", label: "Claude Haiku 5.5", values: { answerProvider: "harbor", harborModel: "claude-haiku-5.5" } },
+    KeyD: { shortcut: "Alt+Shift+D", label: "DeepSeek V4.1 Flash", values: { answerProvider: "deepseek", deepseekModel: "deepseek-flash" } }
+  };
+  const QUICK_MODEL_KEYS = { h: "KeyH", d: "KeyD" };
+  let modelToastTimer = null;
+
+  // Notifikasi kecil di kiri bawah: ikon centang + nama model.
+  function showModelToast(label) {
+    let host = document.getElementById("fh-model-toast-host");
+    if (!host) {
+      host = document.createElement("div");
+      host.id = "fh-model-toast-host";
+      host.className = "fh-ui-host";
+      document.documentElement.append(host);
+      const root = host.attachShadow({ mode: "closed" });
+      const theme = isHebatHost()
+        ? "border:1px solid #8bbcc4;background:#cce6ea;color:#163036;"
+        : "border:1px solid #dadce0;background:#ffffff;color:#202124;";
+      addStyle(root, `
+        :host { all: initial; }
+        .toast { position: fixed; left: 12px; bottom: 12px; z-index: 2147483647; display: flex; align-items: center; gap: 5px; padding: 4px 9px; border-radius: 999px; ${theme} font: 600 12px/1.3 system-ui, sans-serif; box-shadow: 0 2px 8px #0002; pointer-events: none; }
+        .toast[hidden] { display: none; }
+        .check { color: #188038; font-size: 13px; }
+      `);
+      const box = document.createElement("div");
+      box.className = "toast";
+      box.setAttribute("role", "status");
+      box.setAttribute("aria-live", "polite");
+      const check = document.createElement("span");
+      check.className = "check";
+      check.textContent = "✓";
+      const text = document.createElement("span");
+      box.append(check, text);
+      root.append(box);
+      host._box = box;
+      host._text = text;
+    }
+    host._text.textContent = label;
+    host._box.hidden = false;
+    clearTimeout(modelToastTimer);
+    modelToastTimer = setTimeout(() => { host._box.hidden = true; }, 1600);
+  }
+
+  async function switchQuickModel(code) {
+    const preset = QUICK_MODELS[code];
+    if (!preset || !api?.storage?.local?.set) return;
+    try {
+      await api.storage.local.set(preset.values);
+      global.FormHelperMain?.refresh?.();
+      if (modelPickerActions?.isOpen()) void modelPickerActions.open();
+      showModelToast(preset.label);
+    } catch {
+      showToast("Model gagal diganti.");
+    }
+  }
+
   function syncSettingsCacheFromStorage() {
     if (!api?.storage?.local?.get) return;
     const epoch = cacheEpoch;
@@ -94,6 +164,7 @@
       cachedDbModeEnabled = settings.dbModeEnabled === true;
       cachedDbSelected = settings.dbSelected || "fisika";
       cachedDirectFill = settings.directFill === true;
+      cachedHebatDirect = settings.hebatDirectAnswer === true;
       refreshFooterModeControls();
     }).catch(() => {});
   }
@@ -106,6 +177,7 @@
       if (changes.dbModeEnabled) cachedDbModeEnabled = changes.dbModeEnabled.newValue === true;
       if (changes.dbSelected) cachedDbSelected = changes.dbSelected.newValue || "fisika";
       if (changes.directFill) cachedDirectFill = changes.directFill.newValue === true;
+      if (changes.hebatDirectAnswer) cachedHebatDirect = changes.hebatDirectAnswer.newValue === true;
       refreshFooterModeControls();
     });
   }
@@ -226,6 +298,10 @@
     for (const item of document.querySelectorAll('[data-form-helper-menu-item="google-direct-fill"] span')) {
       setTextIfChanged(item, `Isi langsung: ${cachedDirectFill ? "ON" : "OFF"}`);
     }
+    for (const btn of document.querySelectorAll('[data-form-helper-menu-item="hebat-direct"]')) {
+      setTextIfChanged(btn, `Langsung Jawab: ${cachedHebatDirect ? "ON" : "OFF"}`);
+      setAttrIfChanged(btn, "aria-pressed", cachedHebatDirect ? "true" : "false");
+    }
     for (const btn of document.querySelectorAll('[data-form-helper-menu-item="hebat-db-toggle"]')) {
       setTextIfChanged(btn, dbText);
       setAttrIfChanged(btn, "aria-pressed", dbPressed);
@@ -264,6 +340,19 @@
     if (announce) showToast(`Isi langsung: ${next ? "Aktif" : "Nonaktif"}`);
   }
 
+  // "Langsung Jawab" HEBAT: jawaban langsung dipilih tanpa panel/pembahasan. Hanya berubah lewat aksi manual pengguna.
+  async function toggleHebatDirect(announce = true) {
+    cacheEpoch += 1;
+    const next = !cachedHebatDirect;
+    cachedHebatDirect = next;
+    refreshFooterModeControls();
+    await api.storage.local.set({ hebatDirectAnswer: next });
+    const settingsHost = document.getElementById("fh-settings-host");
+    const panelCheckbox = settingsHost?.shadowRoot?.querySelector("#hebatDirectAnswer");
+    if (panelCheckbox) panelCheckbox.checked = next;
+    if (announce) showToast(`Langsung Jawab: ${next ? "Aktif" : "Nonaktif"}`);
+  }
+
   function syncHebatFooterMenu() {
     if (!isHebatHost()) return;
     for (const region of document.querySelectorAll('[data-region="footer-container-popover"]')) {
@@ -296,7 +385,7 @@
         modelPicker.className = "btn btn-link p-0 ms-3";
         modelPicker.type = "button";
         modelPicker.textContent = "Ganti model";
-        modelPicker.title = "Ganti model · Alt+Shift+M";
+        modelPicker.title = "Ganti model · Alt+Shift+M (Haiku: Alt+Shift+H, DeepSeek: Alt+Shift+D)";
         modelPicker.dataset.formHelperMenuItem = "hebat-model-picker";
         modelPicker.addEventListener("click", (event) => {
           event.preventDefault();
@@ -367,7 +456,18 @@
           await api.storage.local.set({ dbSelected: cachedDbSelected });
         });
 
-        modesRow.append(pembBtn, dbBtn, dbSelect);
+        const directBtn = document.createElement("button");
+        directBtn.className = "btn btn-link p-0";
+        directBtn.type = "button";
+        directBtn.title = "Langsung pilih jawaban tanpa panel & pembahasan";
+        directBtn.dataset.formHelperMenuItem = "hebat-direct";
+        directBtn.addEventListener("click", (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          void toggleHebatDirect(true);
+        });
+
+        modesRow.append(pembBtn, directBtn, dbBtn, dbSelect);
         section.append(modesRow);
       }
 
@@ -414,8 +514,17 @@
         return;
       }
       if (event.repeat || event.isComposing
-          || !event.altKey || !event.shiftKey || event.ctrlKey || event.metaKey
-          || (event.code !== "KeyM" && event.key?.toLowerCase() !== "m" && event.keyCode !== 77)) return;
+          || !event.altKey || !event.shiftKey || event.ctrlKey || event.metaKey) return;
+      // Alt+Shift+H = Claude Haiku 5.5, Alt+Shift+D = DeepSeek V4.1 Flash; aktif juga saat fokus di kolom jawaban.
+      const quickCode = QUICK_MODELS[event.code] ? event.code : QUICK_MODEL_KEYS[event.key?.toLowerCase()];
+      // Saat panel pengaturan fokus (mis. merekam shortcut pembahasan), kombinasi ini tidak mengganti model.
+      if (quickCode && document.activeElement?.id !== "fh-settings-host") {
+        event.preventDefault();
+        event.stopPropagation();
+        void switchQuickModel(quickCode);
+        return;
+      }
+      if (event.code !== "KeyM" && event.key?.toLowerCase() !== "m" && event.keyCode !== 77) return;
       event.preventDefault();
       event.stopPropagation();
       void modelPickerActions?.toggle();
@@ -491,7 +600,12 @@
       <div class="group"><label for="harborModel">Model utama — Harbor AI</label><select id="harborModel"></select></div>
       <label for="geminiModel">Model cadangan — Gemini AI</label><select id="geminiModel"></select>
       <label for="answerProvider">Model utama untuk jawaban</label><select id="answerProvider"></select>
-      <p class="note">GPT-OSS hanya menerima teks. Semua model Harbor di atas mendukung gambar langsung.</p>
+      <p class="note">GPT-OSS dan DeepSeek V4 Pro hanya menerima teks; DeepSeek Flash dan model Harbor menerima gambar. Bila provider utama gagal, Harbor menjadi cadangan.</p>
+      <div id="deepseekGroup">
+        <label for="deepseekModel">Model DeepSeek</label><select id="deepseekModel"></select>
+        <label for="deepseekThinking">Thinking DeepSeek</label><select id="deepseekThinking"></select>
+        <p class="note">Thinking membuat DeepSeek menalar dulu sebelum menjawab (lebih akurat untuk soal hitungan, tetapi lebih lambat).</p>
+      </div>
       <label class="toggle"><input id="imageToText" type="checkbox"> OCR gambar dengan Qwen 3.8 27B (Groq)</label>
       <p class="note">Opsional: jika aktif, gambar diubah jadi teks OCR oleh Qwen terlebih dahulu sebelum dikirim ke model jawaban.</p>
       <label class="toggle"><input id="onlyHarbor" type="checkbox"> Nonaktifkan fallback Gemini AI</label>
@@ -507,21 +621,27 @@
       </div>
       <div class="group" id="directFillGroup">
         <label class="toggle"><input id="directFill" type="checkbox"> Isi jawaban langsung ke Google Forms</label>
-        <p class="note">Default mati. Jika Anda aktifkan, saran AI yang muncul otomatis dimasukkan ke kolom soal tersebut (pilihan ganda, kotak centang, dropdown, isian, esai, skala, kisi, tanggal/waktu). Ekstensi tidak menekan Berikutnya/Kirim. Hanya berlaku di Google Forms, tidak pernah di HEBAT. Periksa jawaban sebelum mengirim.</p>
+        <p class="note">Default mati. Jika Anda aktifkan, saran AI yang muncul otomatis dimasukkan ke kolom soal tersebut (pilihan ganda, kotak centang, dropdown, isian, esai, skala, kisi, tanggal/waktu). Ekstensi tidak menekan Berikutnya/Kirim. Hanya berlaku di Google Forms; untuk HEBAT gunakan Langsung Jawab. Periksa jawaban sebelum mengirim.</p>
+      </div>
+      <div class="group" id="hebatDirectGroup">
+        <label class="toggle"><input id="hebatDirectAnswer" type="checkbox"> Langsung Jawab (HEBAT)</label>
+        <p class="note">Default mati. Jika aktif, menekan ✦ langsung memilih/mengisi jawaban di soal HEBAT tanpa panel dan tanpa pembahasan; hanya muncul teks kecil skor keyakinan (mis. 90% / DB). Ekstensi tidak menekan Next/Finish attempt. Periksa jawaban sebelum mengirim.</p>
       </div>
       <div class="group">
         <label class="toggle"><input id="dbModeEnabled" type="checkbox"> Aktifkan Mode DB</label>
         <label for="dbSelected">Pilih Database Soal</label><select id="dbSelected"></select>
         <p class="note">Mencocokkan soal ke database lokal lalu membandingkan hasilnya dengan jawaban AI.</p>
       </div>
-      <label class="consent"><input id="dataConsent" type="checkbox"> Saya memahami bahwa teks dan gambar soal dikirim ke API Vercel. Tergantung pengaturan, data dapat diproses oleh Harbor, Gemini, atau Groq.</label>
+      <label class="consent"><input id="dataConsent" type="checkbox"> Saya memahami bahwa teks dan gambar soal dikirim ke API Vercel. Tergantung pengaturan, data dapat diproses oleh Harbor, Gemini, Groq, atau DeepSeek.</label>
       <div class="row"><button class="primary" id="save">Simpan</button><button class="secondary" id="ping">Cek konfigurasi</button><button class="secondary" id="close">Tutup</button></div>
       <div class="status" id="status" role="status" aria-live="polite"></div>
-      <p class="note">Gunakan sesuai aturan dosen/penyelenggara ujian. Secara default ekstensi hanya menampilkan saran; input langsung ke Google Forms (pilihan ganda, isian, maupun esai) hanya berjalan jika diaktifkan manual oleh pengguna, sedangkan HEBAT tetap hanya saran. Isi pertanyaan tidak disimpan di ekstensi atau log server.</p>
+      <p class="note">Gunakan sesuai aturan dosen/penyelenggara ujian. Secara default ekstensi hanya menampilkan saran; pengisian langsung (Isi langsung di Google Forms, Langsung Jawab di HEBAT) hanya berjalan jika diaktifkan manual oleh pengguna. Isi pertanyaan tidak disimpan di ekstensi atau log server.</p>
     `;
     fillModelOptions(panel.querySelector("#harborModel"), HARBOR_MODELS, DEFAULTS.harborModel);
     fillModelOptions(panel.querySelector("#geminiModel"), GEMINI_MODELS, DEFAULTS.geminiModel);
     fillModelOptions(panel.querySelector("#answerProvider"), ANSWER_PROVIDERS, DEFAULTS.answerProvider);
+    fillModelOptions(panel.querySelector("#deepseekModel"), DEEPSEEK_MODELS, DEFAULTS.deepseekModel || "deepseek-flash");
+    fillModelOptions(panel.querySelector("#deepseekThinking"), DEEPSEEK_THINKING, DEFAULTS.deepseekThinking || "low");
     fillModelOptions(panel.querySelector("#dbSelected"), DB_OPTIONS, DEFAULTS.dbSelected);
     root.append(panel);
 
@@ -563,6 +683,7 @@
       <div class="heading"><h2>Ganti model</h2><button class="close" id="pickerClose" type="button" aria-label="Tutup">×</button></div>
       <label for="pickerProvider">Provider jawaban</label><select id="pickerProvider"></select>
       <label for="pickerHarbor">Model Harbor</label><select id="pickerHarbor"></select>
+      <label for="pickerDeepseek">Model DeepSeek</label><select id="pickerDeepseek"></select>
       <label for="pickerGemini">Model Gemini cadangan</label><select id="pickerGemini"></select>
       <p class="hint" id="pickerHint"></p>
       <div class="actions"><button class="save" id="pickerSave" type="button">Simpan model</button><button class="cancel" id="pickerCancel" type="button">Batal</button></div>
@@ -570,15 +691,20 @@
     `;
     fillModelOptions(picker.querySelector("#pickerProvider"), ANSWER_PROVIDERS, DEFAULTS.answerProvider);
     fillModelOptions(picker.querySelector("#pickerHarbor"), HARBOR_MODELS, DEFAULTS.harborModel);
+    fillModelOptions(picker.querySelector("#pickerDeepseek"), DEEPSEEK_MODELS, DEFAULTS.deepseekModel || "deepseek-flash");
     fillModelOptions(picker.querySelector("#pickerGemini"), GEMINI_MODELS, DEFAULTS.geminiModel);
     pickerRoot.append(picker);
 
     const pickerStatus = picker.querySelector("#pickerStatus");
     const pickerHint = picker.querySelector("#pickerHint");
     const updatePickerHint = () => {
-      pickerHint.textContent = picker.querySelector("#pickerProvider").value === "groq"
+      const provider = picker.querySelector("#pickerProvider").value;
+      picker.querySelector("#pickerDeepseek").disabled = provider !== "deepseek";
+      pickerHint.textContent = provider === "groq"
         ? "Groq GPT-OSS dipakai utama; Harbor menjadi cadangan."
-        : "Harbor dipakai utama; Gemini menjadi cadangan jika diaktifkan.";
+        : provider === "deepseek"
+          ? "DeepSeek dipakai utama; Harbor lalu Gemini menjadi cadangan."
+          : "Harbor dipakai utama; Gemini menjadi cadangan jika diaktifkan.";
     };
     async function openModelPicker() {
       picker.hidden = false;
@@ -586,6 +712,7 @@
       const settings = await getSettings();
       picker.querySelector("#pickerProvider").value = settings.answerProvider;
       picker.querySelector("#pickerHarbor").value = settings.harborModel;
+      picker.querySelector("#pickerDeepseek").value = settings.deepseekModel || "deepseek-flash";
       picker.querySelector("#pickerGemini").value = settings.geminiModel;
       picker.querySelector("#pickerGemini").disabled = settings.onlyHarbor === true;
       updatePickerHint();
@@ -609,6 +736,7 @@
         await api.storage.local.set({
           answerProvider: picker.querySelector("#pickerProvider").value,
           harborModel: picker.querySelector("#pickerHarbor").value,
+          deepseekModel: picker.querySelector("#pickerDeepseek").value,
           geminiModel: picker.querySelector("#pickerGemini").value
         });
         global.FormHelperMain?.refresh();
@@ -634,7 +762,7 @@
       event.preventDefault();
       event.stopPropagation();
       const formatted = utils.formatShortcutFromEvent ? utils.formatShortcutFromEvent(event) : "";
-      if (formatted === "Alt+Shift+O" || formatted === "Alt+Shift+M") {
+      if (["Alt+Shift+O", "Alt+Shift+M", "Alt+Shift+H", "Alt+Shift+D"].includes(formatted)) {
         setStatus(`Shortcut ${formatted} sudah dipakai untuk menu/model. Pilih kombinasi lain.`, true);
       } else if (formatted) {
         shortcutInput.value = formatted;
@@ -658,6 +786,9 @@
       panel.querySelector("#harborModel").value = settings.harborModel;
       panel.querySelector("#geminiModel").value = settings.geminiModel;
       panel.querySelector("#answerProvider").value = settings.answerProvider;
+      panel.querySelector("#deepseekModel").value = settings.deepseekModel || "deepseek-flash";
+      panel.querySelector("#deepseekThinking").value = settings.deepseekThinking || "low";
+      panel.querySelector("#deepseekGroup").hidden = settings.answerProvider !== "deepseek";
       panel.querySelector("#imageToText").checked = settings.imageToText === true;
       panel.querySelector("#onlyHarbor").checked = settings.onlyHarbor === true;
       panel.querySelector("#geminiModel").disabled = settings.onlyHarbor === true;
@@ -665,6 +796,8 @@
       panel.querySelector("#pembahasanShortcut").value = settings.pembahasanShortcut || "Alt+Shift+P";
       panel.querySelector("#directFill").checked = settings.directFill === true;
       panel.querySelector("#directFillGroup").hidden = isHebatHost();
+      panel.querySelector("#hebatDirectAnswer").checked = settings.hebatDirectAnswer === true;
+      panel.querySelector("#hebatDirectGroup").hidden = !isHebatHost();
       panel.querySelector("#dbModeEnabled").checked = settings.dbModeEnabled === true;
       panel.querySelector("#dbSelected").value = settings.dbSelected || "fisika";
       panel.querySelector("#dbSelected").disabled = settings.dbModeEnabled !== true;
@@ -706,6 +839,8 @@
         harborModel: panel.querySelector("#harborModel").value,
         geminiModel: panel.querySelector("#geminiModel").value,
         answerProvider: panel.querySelector("#answerProvider").value,
+        deepseekModel: panel.querySelector("#deepseekModel").value,
+        deepseekThinking: panel.querySelector("#deepseekThinking").value,
         imageToText: panel.querySelector("#imageToText").checked,
         onlyHarbor: panel.querySelector("#onlyHarbor").checked,
         pembahasanMode: panel.querySelector("#pembahasanMode").checked,
@@ -714,9 +849,10 @@
         dbSelected: panel.querySelector("#dbSelected").value,
         dataConsentAccepted: panel.querySelector("#dataConsent").checked
       };
-      // Penyimpanan dipakai bersama Google Forms dan HEBAT: dari HEBAT jangan menyentuh directFill
-      // (grup pengaturannya disembunyikan di sana) agar pilihan pengguna di Google Forms tidak ter-reset.
-      if (!isHebatHost()) values.directFill = panel.querySelector("#directFill").checked;
+      // Penyimpanan dipakai bersama Google Forms dan HEBAT: tiap platform hanya menyimpan mode langsungnya sendiri
+      // (grup milik platform lain disembunyikan) agar pilihan pengguna di platform lain tidak ter-reset.
+      if (isHebatHost()) values.hebatDirectAnswer = panel.querySelector("#hebatDirectAnswer").checked;
+      else values.directFill = panel.querySelector("#directFill").checked;
       if (values.enabled && !values.dataConsentAccepted) {
         setStatus("Setujui pemrosesan teks dan gambar soal sebelum mengaktifkan saran.", true);
         return false;
@@ -736,7 +872,8 @@
         cachedPembahasanMode = values.pembahasanMode;
         cachedDbModeEnabled = values.dbModeEnabled;
         cachedDbSelected = values.dbSelected;
-        if (!isHebatHost()) cachedDirectFill = values.directFill;
+        if (isHebatHost()) cachedHebatDirect = values.hebatDirectAnswer;
+        else cachedDirectFill = values.directFill;
         refreshFooterModeControls();
         if (!quiet) setStatus("Pengaturan tersimpan.");
         global.FormHelperMain && global.FormHelperMain.refresh();
@@ -747,6 +884,9 @@
       }
     }
     panel.querySelector("#close").addEventListener("click", () => { panel.hidden = true; });
+    panel.querySelector("#answerProvider").addEventListener("change", (event) => {
+      panel.querySelector("#deepseekGroup").hidden = event.currentTarget.value !== "deepseek";
+    });
     panel.querySelector("#onlyHarbor").addEventListener("change", (event) => {
       panel.querySelector("#geminiModel").disabled = event.currentTarget.checked;
     });
@@ -761,7 +901,7 @@
         const response = await sendMessage({ type: "PING" });
         if (!response || !response.ok) throw new Error(response && response.error || "Pemeriksaan konfigurasi gagal.");
         const providers = response.result.providers || {};
-        setStatus(`Konfigurasi ditemukan. Harbor: ${providers.harbor ? "key tersedia" : "belum diatur"}; Gemini: ${providers.gemini ? "key tersedia" : "belum diatur"}; Groq: ${providers.groq ? "key tersedia" : "belum diatur"}.`);
+        setStatus(`Konfigurasi ditemukan. Harbor: ${providers.harbor ? "key tersedia" : "belum diatur"}; Gemini: ${providers.gemini ? "key tersedia" : "belum diatur"}; Groq: ${providers.groq ? "key tersedia" : "belum diatur"}; DeepSeek: ${providers.deepseek ? "key tersedia" : "belum diatur"}.`);
       } catch (error) {
         setStatus(error.message, true);
       }
@@ -882,6 +1022,9 @@
     const isHebat = platform === "hebat";
     const starColor = isHebat ? "#cbe6e9" : "#ffffff";
     const hoverBackground = isHebat ? "#f1f3f4" : "transparent";
+    // Warna indikator proses & tombol batal = warna teks soal (hitam/abu gelap bawaan halaman).
+    const questionText = block.querySelector(".qtext, [role=\"heading\"]") || block;
+    const textColor = getComputedStyle(questionText).color || "#1d2125";
     addStyle(root, `
       * { box-sizing: border-box; font-family: system-ui, sans-serif; }
       .actions { display: flex; justify-content: flex-end; gap: 2px; padding: 0 4px; }
@@ -889,8 +1032,13 @@
       button:hover { background: ${hoverBackground}; color: ${starColor}; }
       button:focus-visible { background: ${hoverBackground}; color: ${starColor}; outline: 2px solid #1a73e8; outline-offset: 1px; }
       button[disabled] { opacity: 1; }
-      button[aria-busy="true"] { position: relative; }
-      button[aria-busy="true"]::after { content: ""; position: absolute; width: 9px; height: 9px; right: -1px; top: -1px; border: 2px solid #80868b; border-right-color: transparent; border-radius: 50%; animation: fh-spin .7s linear infinite; }
+      .star { position: relative; display: inline-grid; }
+      /* Indikator proses: di kiri tombol ✦ (posisi absolut, jadi letak ✦ tidak bergeser). */
+      .busy { position: absolute; right: 100%; top: 0; height: 34px; display: none; align-items: center; gap: 3px; padding-right: 1px; color: ${textColor}; }
+      .busy.on { display: flex; }
+      .spin { width: 10px; height: 10px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: fh-spin .7s linear infinite; }
+      .busy button.cancel { width: 18px; min-width: 18px; height: 18px; min-height: 18px; color: ${textColor}; background: transparent; font-size: 15px; line-height: 1; }
+      .busy button.cancel:hover, .busy button.cancel:focus-visible { color: ${textColor}; background: rgba(0, 0, 0, .07); }
       @keyframes fh-spin { to { transform: rotate(360deg); } }
     `);
     const row = document.createElement("div");
@@ -937,7 +1085,31 @@
       }
       row.append(attachButton, input);
     }
-    row.append(button);
+    // ✦ dibungkus agar indikator proses bisa ditempel di kirinya; ✦ tetap elemen tombol pertama di shadow root.
+    const star = document.createElement("span");
+    star.className = "star";
+    const busy = document.createElement("span");
+    busy.className = "busy";
+    busy.setAttribute("aria-hidden", "true");
+    const spin = document.createElement("span");
+    spin.className = "spin";
+    const cancelButton = document.createElement("button");
+    cancelButton.type = "button";
+    cancelButton.className = "cancel";
+    cancelButton.textContent = "×";
+    cancelButton.title = "Batalkan";
+    cancelButton.setAttribute("aria-label", "Batalkan permintaan");
+    for (const type of ["pointerdown", "mousedown", "mouseup", "touchstart", "touchend"]) {
+      cancelButton.addEventListener(type, (event) => event.stopPropagation(), { passive: true });
+    }
+    cancelButton.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      if (control.loading) onAsk(control); // saat memproses, onAsk membatalkan permintaan
+    });
+    busy.append(spin, cancelButton);
+    star.append(button, busy);
+    row.append(star);
     root.append(row);
     block.insertBefore(host, block.firstChild);
 
@@ -963,6 +1135,8 @@
         button.textContent = "✦";
         button.setAttribute("aria-label", state === "loading" ? "Batalkan permintaan" : "Tanya AI");
         button.setAttribute("aria-busy", state === "loading" ? "true" : "false");
+        busy.classList.toggle("on", state === "loading");
+        busy.setAttribute("aria-hidden", state === "loading" ? "false" : "true");
         button.title = state === "loading" ? "Batalkan permintaan" : state === "done" ? "Tanya ulang" : "Tampilkan saran jawaban";
       },
       removePanel() {
@@ -1100,7 +1274,7 @@
         });
         control.fillButton = null;
         if (typeof options?.onFill === "function") {
-          const fill = document.createElement("button"); fill.type = "button"; fill.textContent = "Isi ke form";
+          const fill = document.createElement("button"); fill.type = "button"; fill.textContent = options.fillLabel || "Isi ke form";
           fill.title = "Masukkan jawaban saran ke kolom soal ini";
           fill.addEventListener("click", async (event) => {
             event.preventDefault();
@@ -1152,6 +1326,8 @@
           IMAGE_OCR_FALLBACK: "OCR Qwen gagal; sistem mencoba memproses gambar langsung dengan model jawaban.",
           GPT_IMAGE_UNSUPPORTED: "GPT-OSS tidak menerima gambar; jawaban dialihkan ke Harbor/Gemini. Aktifkan OCR Qwen untuk memakai GPT-OSS pada soal gambar.",
           GROQ_UNAVAILABLE: "API key Groq belum dikonfigurasi; jawaban dialihkan ke Harbor/Gemini.",
+          DEEPSEEK_IMAGE_UNSUPPORTED: "DeepSeek V4 Pro tidak menerima gambar; jawaban dialihkan ke Harbor/Gemini. Pilih DeepSeek Flash atau aktifkan OCR Qwen untuk soal gambar.",
+          DEEPSEEK_UNAVAILABLE: "API key DeepSeek belum dikonfigurasi; jawaban dialihkan ke Harbor/Gemini.",
           FILE_UNAVAILABLE: "File hanya dikirim ke Claude Haiku; provider cadangan menjawab dari teks dan gambar soal."
         };
         const warningCodes = new Set([response.warning, ...(Array.isArray(response.warnings) ? response.warnings : [])]);

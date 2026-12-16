@@ -12,6 +12,9 @@
     "glm-5.3-flash",
     "qwen3.8-flash"
   ]);
+  const VALID_DEEPSEEK_MODELS = new Set(["deepseek-flash", "deepseek-v4-pro"]);
+  const VALID_DEEPSEEK_THINKING = new Set(["off", "low", "high"]);
+  const VALID_ANSWER_PROVIDERS = new Set(["harbor", "groq", "deepseek"]);
   const DEFAULTS = {
     enabled: true,
     apiBase: "",
@@ -20,6 +23,8 @@
     harborModel: "deepseek-v4.1-flash",
     geminiModel: "gemini-3.8-flash",
     answerProvider: "harbor",
+    deepseekModel: "deepseek-flash",
+    deepseekThinking: "low",
     imageToText: false,
     onlyHarbor: false,
     pembahasanMode: false,
@@ -28,6 +33,8 @@
     dbSelected: "fisika",
     // Pengisian langsung ke Google Forms: default MATI, hanya aktif bila pengguna menyalakannya sendiri.
     directFill: false,
+    // "Langsung Jawab" di HEBAT: default MATI. Saat aktif jawaban langsung dipilih tanpa panel/pembahasan.
+    hebatDirectAnswer: false,
     dataConsentAccepted: false
   };
 
@@ -113,6 +120,9 @@
       settings.harborModel = DEFAULTS.harborModel;
       await api.storage.local.set({ harborModel: settings.harborModel });
     }
+    if (!VALID_DEEPSEEK_MODELS.has(settings.deepseekModel)) settings.deepseekModel = DEFAULTS.deepseekModel;
+    if (!VALID_DEEPSEEK_THINKING.has(settings.deepseekThinking)) settings.deepseekThinking = DEFAULTS.deepseekThinking;
+    if (!VALID_ANSWER_PROVIDERS.has(settings.answerProvider)) settings.answerProvider = DEFAULTS.answerProvider;
     settings.pembahasanShortcut = normalizeShortcut(settings.pembahasanShortcut);
     return settings;
   }
@@ -133,6 +143,7 @@
     api,
     DEFAULTS,
     VALID_HARBOR_MODELS,
+    VALID_DEEPSEEK_MODELS,
     getSettings,
     cleanText,
     sendMessage,
