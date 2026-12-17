@@ -511,6 +511,42 @@ test("integrasi: provider DeepSeek dan thinking dikirim ke background", async ()
   } finally { await env.close(); }
 });
 
+test("shortcut pembahasan lama yang bentrok (Alt+Shift+H) tidak memicu dua aksi; Alt+Shift+P tetap jalan", async () => {
+  const env = boot(radios(["Ya", "Tidak"]), { store: { pembahasanShortcut: "Alt+Shift+H", pembahasanMode: false } });
+  try {
+    env.start();
+    await waitFor(() => env.document.querySelector(".fh-question-host"));
+    const press = (code, key) => env.document.body.dispatchEvent(new env.dom.window.KeyboardEvent("keydown", { code, key, altKey: true, shiftKey: true, bubbles: true }));
+    press("KeyH", "H");
+    assert.ok(await waitFor(() => env.settings.harborModel === "claude-haiku-5.5"));
+    await new Promise((resolve) => setTimeout(resolve, 150));
+    assert.equal(env.settings.pembahasanMode, false, "Alt+Shift+H hanya mengganti model");
+    press("KeyP", "P");
+    assert.ok(await waitFor(() => env.settings.pembahasanMode === true), "kembali ke default Alt+Shift+P");
+  } finally { await env.close(); }
+});
+
+test("ganti model lewat shortcut saat panel pengaturan terbuka ikut memperbarui panel; Simpan tidak mengembalikan model lama", async () => {
+  const env = boot(radios(["Ya", "Tidak"]), { store: { answerProvider: "harbor", harborModel: "deepseek-v4.1-flash" } });
+  try {
+    env.start();
+    assert.ok(await waitFor(() => env.document.getElementById("fh-settings-host")));
+    const root = env.document.getElementById("fh-settings-host").testShadowRoot;
+    const press = (code, key) => env.document.body.dispatchEvent(new env.dom.window.KeyboardEvent("keydown", { code, key, altKey: true, shiftKey: true, bubbles: true }));
+    press("KeyO", "O");
+    assert.ok(await waitFor(() => root.querySelector(".panel").hidden === false && root.querySelector("#answerProvider").value === "harbor"));
+    env.document.activeElement?.blur?.();
+    press("KeyD", "D");
+    assert.ok(await waitFor(() => env.settings.answerProvider === "deepseek"));
+    assert.equal(root.querySelector("#answerProvider").value, "deepseek");
+    assert.equal(root.querySelector("#deepseekGroup").hidden, false);
+    root.querySelector("#dataConsent").checked = true;
+    root.querySelector("#save").click();
+    assert.ok(await waitFor(() => /tersimpan/i.test(root.querySelector("#status").textContent)));
+    assert.equal(env.settings.answerProvider, "deepseek", "Simpan tidak mengembalikan provider lama");
+  } finally { await env.close(); }
+});
+
 test("menyimpan pengaturan dari HEBAT tidak me-reset directFill milik Google Forms", async () => {
   const html = '<form id="responseform"><div class="que multichoice" id="q1"><div class="qtext">Soal?</div><div class="answer"><div class="r0"><input type="radio" id="a0" name="a"><label for="a0">Ya</label></div></div></div></form>';
   const env = boot(html, { url: "https://hebat.elearning.unair.ac.id/mod/quiz/attempt.php?attempt=1", store: { directFill: true } });

@@ -102,6 +102,14 @@
     KeyD: { shortcut: "Alt+Shift+D", label: "DeepSeek V4.1 Flash", values: { answerProvider: "deepseek", deepseekModel: "deepseek-flash" } }
   };
   const QUICK_MODEL_KEYS = { h: "KeyH", d: "KeyD" };
+  // Kombinasi yang sudah dipakai menu/model; tidak boleh dipakai sebagai shortcut pembahasan.
+  const RESERVED_SHORTCUTS = ["Alt+Shift+O", "Alt+Shift+M", "Alt+Shift+H", "Alt+Shift+D"];
+  function pembahasanShortcutInUse() {
+    const fallback = DEFAULTS.pembahasanShortcut || "Alt+Shift+P";
+    const normalized = utils.normalizeShortcut ? utils.normalizeShortcut(cachedShortcut) : (cachedShortcut || fallback);
+    // Shortcut lama yang tersimpan sebelum H/D dicadangkan tidak boleh memicu dua aksi sekaligus.
+    return RESERVED_SHORTCUTS.includes(normalized) ? fallback : normalized;
+  }
   let modelToastTimer = null;
 
   // Notifikasi kecil di kiri bawah: ikon centang + nama model.
@@ -146,6 +154,8 @@
     if (!preset || !api?.storage?.local?.set) return;
     try {
       await api.storage.local.set(preset.values);
+      // Panel pengaturan yang sedang terbuka ikut diperbarui agar tombol Simpan tidak mengembalikan model lama.
+      settingsActions?.syncModelFields?.(preset.values);
       global.FormHelperMain?.refresh?.();
       if (modelPickerActions?.isOpen()) void modelPickerActions.open();
       showModelToast(preset.label);
@@ -481,7 +491,7 @@
     if (hebatShortcutInstalled) return;
     hebatShortcutInstalled = true;
     document.addEventListener("keydown", (event) => {
-      if (utils.eventMatchesShortcut && utils.eventMatchesShortcut(event, cachedShortcut)) {
+      if (utils.eventMatchesShortcut && utils.eventMatchesShortcut(event, pembahasanShortcutInUse())) {
         const activeHost = document.activeElement?.id === "fh-settings-host";
         if (!activeHost) {
           event.preventDefault();
@@ -762,7 +772,7 @@
       event.preventDefault();
       event.stopPropagation();
       const formatted = utils.formatShortcutFromEvent ? utils.formatShortcutFromEvent(event) : "";
-      if (["Alt+Shift+O", "Alt+Shift+M", "Alt+Shift+H", "Alt+Shift+D"].includes(formatted)) {
+      if (RESERVED_SHORTCUTS.includes(formatted)) {
         setStatus(`Shortcut ${formatted} sudah dipakai untuk menu/model. Pilih kombinasi lain.`, true);
       } else if (formatted) {
         shortcutInput.value = formatted;
@@ -806,6 +816,15 @@
     }
     settingsActions = {
       openSettings: async () => openSettingsPanel(),
+      syncModelFields: (values) => {
+        if (panel.hidden) return;
+        if (values.answerProvider) {
+          panel.querySelector("#answerProvider").value = values.answerProvider;
+          panel.querySelector("#deepseekGroup").hidden = values.answerProvider !== "deepseek";
+        }
+        if (values.harborModel) panel.querySelector("#harborModel").value = values.harborModel;
+        if (values.deepseekModel) panel.querySelector("#deepseekModel").value = values.deepseekModel;
+      },
       loadPage: async (item) => {
         item.setAttribute("aria-disabled", "true");
         item.textContent = "Memuat soal…";
